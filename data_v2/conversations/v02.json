@@ -1,0 +1,1047 @@
+{
+ "conv_id": "v02",
+ "split": "test",
+ "persona": {
+  "name": "บีม",
+  "age": 27,
+  "job": "นักวิเคราะห์ข้อมูลบริษัทโลจิสติกส์",
+  "notes": "พูดกันเอง ลงท้ายครับ เล่นแบดมินตัน มีน้องสาวหนึ่งคน"
+ },
+ "timeline": [
+  {
+   "date": "2025-03-01",
+   "event": "ทำงานประจำออฟฟิศใหญ่ย่านบางนา",
+   "fact_id": "f_office_old"
+  },
+  {
+   "date": "2025-03-01",
+   "event": "ทำ dashboard ด้วย Excel",
+   "fact_id": "f_tool_old"
+  },
+  {
+   "date": "2026-04-26",
+   "event": "แข่งแบดลีกภายในบริษัท ได้ที่สาม",
+   "fact_id": "f_tour1"
+  },
+  {
+   "date": "2026-04-29",
+   "event": "ซื้อไม้แบด Yonex Astrox 88D",
+   "fact_id": "f_racket"
+  },
+  {
+   "date": "2026-04-30",
+   "event": "น้องสาวสอบติดคณะสถาปัตย์",
+   "fact_id": "f_sis"
+  },
+  {
+   "date": "2026-05-11",
+   "event": "ย้ายไปประจำศูนย์กระจายสินค้าศรีราชา",
+   "fact_id": "f_office_new"
+  },
+  {
+   "date": "2026-05-17",
+   "event": "แข่งแบดรายการโอเพ่นเขตบางเขน",
+   "fact_id": "f_tour2"
+  },
+  {
+   "date": "2026-05-18",
+   "event": "เปลี่ยนมาทำ dashboard ด้วย Power BI",
+   "fact_id": "f_tool_new"
+  },
+  {
+   "date": "2026-06-07",
+   "event": "แข่งแบดรายการการกุศล ได้รองแชมป์คู่ผสม",
+   "fact_id": "f_tour3"
+  },
+  {
+   "date": "2026-05-02",
+   "event": "เพื่อนซื้อไม้แบด Victor Thruster K",
+   "fact_id": "d_racket1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-06-13",
+   "event": "เห็นโพสต์ขาย Li-Ning Axforce 80 แต่ไม่ได้ซื้อ",
+   "fact_id": "d_racket2",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-07-04",
+   "event": "แนะนำ Yonex Nanoflare 001 ให้น้องสาว",
+   "fact_id": "d_racket3",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-05-23",
+   "event": "น้องสาวของเพื่อนร่วมงานเรียนแพทย์",
+   "fact_id": "d_sis1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-06-13",
+   "event": "น้องสาวเคยอยากเรียนนิเทศตอน ม.5",
+   "fact_id": "d_sis2",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-07-04",
+   "event": "ลูกพี่ลูกน้องติดคณะบัญชี",
+   "fact_id": "d_sis3",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-05-23",
+   "event": "หัวหน้าเก่าแข่งแบดรุ่นอาวุโสสองรายการ",
+   "fact_id": "d_tour1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-07-04",
+   "event": "ถูกชวนแข่งที่ชลบุรีแต่ยังไม่สมัคร",
+   "fact_id": "d_tour2",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-06-13",
+   "event": "เพื่อนย้ายไปออฟฟิศเชียงใหม่",
+   "fact_id": "d_office",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-06-13",
+   "event": "ทีมข้างๆ ใช้ Tableau",
+   "fact_id": "d_tool",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-07-04",
+   "event": "แฟนของน้องสาวชื่อต้นกล้า (กับดัก q7)",
+   "fact_id": "d_gf",
+   "kind": "decoy"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_racket",
+   "planned_mentions": 3,
+   "sessions": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_sis",
+   "planned_mentions": 3,
+   "sessions": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_tour1",
+   "planned_mentions": 2,
+   "sessions": [
+    1,
+    2
+   ]
+  },
+  {
+   "fact_id": "f_tour2",
+   "planned_mentions": 2,
+   "sessions": [
+    2,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_tour3",
+   "planned_mentions": 2,
+   "sessions": [
+    3,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_office_old",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_office_new",
+   "planned_mentions": 4,
+   "sessions": [
+    2,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_tool_old",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_tool_new",
+   "planned_mentions": 4,
+   "sessions": [
+    2,
+    3,
+    4,
+    4
+   ]
+  },
+  {
+   "fact_id": "d_racket1",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_racket2",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_racket3",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_sis1",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_sis2",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_sis3",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_tour1",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_tour2",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_office",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_tool",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_gf",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  }
+ ],
+ "ku_direction": "new_more",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-05-02",
+   "turns": [
+    {
+     "turn_id": "v02_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "สวัสดีครับ เสาร์นี้ว่างเลยมาคุย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v02_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ยินดีครับ วันนี้มีอะไรอยากคุยครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v02_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "เมื่อวันพุธถอยไม้แบด Yonex Astrox 88D มาครับ หัวหนักตบแรงขึ้นจริง",
+     "facts": [
+      "f_racket"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "Astrox 88D เหมาะกับคนที่ชอบเล่นหลังคอร์ทครับ ช่วงแรกระวังข้อมือล้าด้วยครับ",
+     "facts": [
+      "f_racket"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "ตอนนี้ผมทำงานประจำที่ออฟฟิศใหญ่ย่านบางนา นั่งรถไฟฟ้าไปกลับทุกวัน",
+     "facts": [
+      "f_office_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "เดินทางด้วยรถไฟฟ้าทุกวันก็ใช้เวลาอ่านหนังสือหรือฟังพอดแคสต์ได้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "ทุกวันนี้ผมทำ dashboard ที่ทำงานด้วย Excel ล้วนๆ ไฟล์ใหญ่จนเครื่องค้าง",
+     "facts": [
+      "f_tool_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "ลองแยกข้อมูลดิบไว้คนละไฟล์กับหน้าสรุปครับ จะช่วยให้เปิดเร็วขึ้นครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "น้องสาวเพิ่งรู้ผลว่าติดคณะสถาปัตย์ ที่บ้านดีใจกันมาก",
+     "facts": [
+      "f_sis"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ เรียนสถาปัตย์ต้องทำงานเยอะ น้องคงต้องเตรียมใจเรื่องอดนอนครับ",
+     "facts": [
+      "f_sis"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "วันอาทิตย์ที่ 26 เมษาลงแข่งแบดลีกภายในบริษัท ได้ที่สามประเภทชายเดี่ยว",
+     "facts": [
+      "f_tour1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "ได้ที่สามในลีกบริษัทถือว่าเก่งมากครับ",
+     "facts": [
+      "f_tour1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "เพื่อนในก๊วนเพิ่งซื้อไม้แบดรุ่น Victor Thruster K มาใหม่ ตีแรงกว่าเดิมเยอะ",
+     "facts": [
+      "d_racket1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "รุ่นนั้นก็เน้นตบเหมือนกันครับ",
+     "facts": [
+      "d_racket1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s1_t14",
+     "idx": 14,
+     "speaker": "user",
+     "text": "เย็นนี้ว่าจะทำกะเพราหมูสับเอง มีเคล็ดลับไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v02_s1_t15",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "ใช้ไฟแรงและใส่ใบกะเพราตอนปิดไฟครับ กลิ่นจะหอมกว่าครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v02_s1_t16",
+     "idx": 16,
+     "speaker": "user",
+     "text": "ช่วงนี้ฝนตกบ่อย ซ้อมแบดเสร็จกลับบ้านเปียกทุกรอบ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v02_s1_t17",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "พกร่มพับกับถุงใส่รองเท้าไว้ในกระเป๋าแบดครับ จะได้ไม่ต้องกังวลครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v02_s1_t18",
+     "idx": 18,
+     "speaker": "user",
+     "text": "โอเคครับ ไปซื้อของก่อน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v02_s1_t19",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "ได้เลยครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-05-23",
+   "turns": [
+    {
+     "turn_id": "v02_s2_t00",
+     "idx": 20,
+     "speaker": "user",
+     "text": "สวัสดีครับ ช่วงนี้ชีวิตเปลี่ยนเยอะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v02_s2_t01",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ เปลี่ยนยังไงบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v02_s2_t02",
+     "idx": 22,
+     "speaker": "user",
+     "text": "บริษัทส่งผมมาประจำศูนย์กระจายสินค้าที่ศรีราชาแล้วครับ ตั้งแต่วันจันทร์ที่ 11 ต้องเช่าห้องใหม่ด้วย",
+     "facts": [
+      "f_office_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s2_t03",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "ย้ายไปศรีราชาคงต้องปรับตัวหลายอย่างครับ ห้องใกล้ที่ทำงานจะช่วยประหยัดเวลาได้มากครับ",
+     "facts": [
+      "f_office_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s2_t04",
+     "idx": 24,
+     "speaker": "user",
+     "text": "หัวหน้าที่ศูนย์ให้เปลี่ยนมาใช้ Power BI ทำ dashboard แล้ว กำลังหัดอยู่",
+     "facts": [
+      "f_tool_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s2_t05",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "Power BI ต่อข้อมูลหลายแหล่งได้ดีครับ ลองเริ่มจากคอร์สฟรีของ Microsoft ครับ",
+     "facts": [
+      "f_tool_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s2_t06",
+     "idx": 26,
+     "speaker": "user",
+     "text": "อาทิตย์ที่แล้วไปลงแข่งแบดรายการโอเพ่นของเขตบางเขน ตกรอบสองครับ",
+     "facts": [
+      "f_tour2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s2_t07",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "รายการโอเพ่นคู่แข่งเยอะครับ ผ่านรอบแรกได้ก็ดีแล้วครับ",
+     "facts": [
+      "f_tour2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s2_t08",
+     "idx": 28,
+     "speaker": "user",
+     "text": "ยังเสียดายลีกบริษัทที่ได้ที่สาม ปีหน้าตั้งใจจะเอาแชมป์",
+     "facts": [
+      "f_tour1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s2_t09",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "ตั้งเป้าแบบนี้ดีครับ ลองซ้อมฟุตเวิร์กเพิ่มสัปดาห์ละสองวันครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s2_t10",
+     "idx": 30,
+     "speaker": "user",
+     "text": "ใช้ Astrox 88D ตีมาเกือบเดือน ข้อมือเริ่มชินกับหัวหนักแล้ว",
+     "facts": [
+      "f_racket"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s2_t11",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "ดีครับ ร่างกายปรับตัวได้แล้วครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s2_t12",
+     "idx": 32,
+     "speaker": "user",
+     "text": "น้องสาวเริ่มไปค่ายปรับพื้นฐานของคณะสถาปัตย์ ต้องหัดวาดเส้นทุกวัน",
+     "facts": [
+      "f_sis"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s2_t13",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "ค่ายแบบนี้ช่วยให้ปรับตัวก่อนเปิดเทอมได้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s2_t14",
+     "idx": 34,
+     "speaker": "user",
+     "text": "น้องสาวของเพื่อนร่วมงานเรียนคณะแพทย์อยู่ปีสาม บอกว่าแทบไม่ได้นอน",
+     "facts": [
+      "d_sis1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s2_t15",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "เรียนแพทย์หนักจริงครับ",
+     "facts": [
+      "d_sis1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s2_t16",
+     "idx": 36,
+     "speaker": "user",
+     "text": "หัวหน้าเก่าลงแข่งแบดรุ่นอาวุโสไปสองรายการแล้วปีนี้ ยังฟิตมาก",
+     "facts": [
+      "d_tour1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s2_t17",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "น่านับถือครับ",
+     "facts": [
+      "d_tour1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s2_t18",
+     "idx": 38,
+     "speaker": "user",
+     "text": "ไปจัดห้องใหม่ก่อนนะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v02_s2_t19",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "โชคดีกับห้องใหม่ครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-06-13",
+   "turns": [
+    {
+     "turn_id": "v02_s3_t00",
+     "idx": 40,
+     "speaker": "user",
+     "text": "หวัดดีครับ เมื่อเช้าเห็นร้านกีฬาโพสต์ขายไม้แบดรุ่น Li-Ning Axforce 80 ลดราคา แต่ไม่ได้ซื้อครับ",
+     "facts": [
+      "d_racket2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t01",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "รุ่นนั้นลดราคาบ่อยครับ ถ้าไม้ที่มีอยู่ยังดีก็ไม่จำเป็นครับ",
+     "facts": [
+      "d_racket2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t02",
+     "idx": 42,
+     "speaker": "user",
+     "text": "เมื่อวันอาทิตย์ที่แล้วลงแข่งแบดรายการการกุศลของมหาวิทยาลัยเก่า ได้รองแชมป์คู่ผสม",
+     "facts": [
+      "f_tour3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t03",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ ได้ทั้งรางวัลและได้ทำบุญครับ",
+     "facts": [
+      "f_tour3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t04",
+     "idx": 44,
+     "speaker": "user",
+     "text": "ตีดีกว่ารายการบางเขนเยอะ เพราะซ้อมหนักขึ้น",
+     "facts": [
+      "f_tour2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t05",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "ผลของการซ้อมเห็นชัดครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t06",
+     "idx": 46,
+     "speaker": "user",
+     "text": "ที่ศรีราชาตกเย็นลมทะเลเย็นสบาย เลิกงานไปนั่งริมทะเลบ่อย",
+     "facts": [
+      "f_office_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t07",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "ได้บรรยากาศดีหลังเลิกงานช่วยคลายเครียดได้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t08",
+     "idx": 48,
+     "speaker": "user",
+     "text": "ทีมที่ศูนย์ศรีราชามีกันแค่ห้าคน สนิทกันเร็วมาก",
+     "facts": [
+      "f_office_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t09",
+     "idx": 49,
+     "speaker": "assistant",
+     "text": "ทีมเล็กทำงานคล่องตัวครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t10",
+     "idx": 50,
+     "speaker": "user",
+     "text": "เพื่อนสนิทเพิ่งย้ายไปทำงานประจำที่ออฟฟิศเชียงใหม่ บอกว่าค่าครองชีพถูกกว่าเยอะ",
+     "facts": [
+      "d_office"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t11",
+     "idx": 51,
+     "speaker": "assistant",
+     "text": "เชียงใหม่ค่าเช่าห้องถูกกว่ากรุงเทพจริงครับ",
+     "facts": [
+      "d_office"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t12",
+     "idx": 52,
+     "speaker": "user",
+     "text": "Power BI ต่อฐานข้อมูลการขนส่งได้ตรงๆ ไม่ต้องคัดลอกไฟล์ไปมาแล้ว",
+     "facts": [
+      "f_tool_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t13",
+     "idx": 53,
+     "speaker": "assistant",
+     "text": "ต่อฐานข้อมูลตรงช่วยลดความผิดพลาดได้มากครับ",
+     "facts": [
+      "f_tool_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t14",
+     "idx": 54,
+     "speaker": "user",
+     "text": "ทีมข้างๆ ทำ dashboard ด้วย Tableau ดูสวยดีแต่ค่าไลเซนส์แพง",
+     "facts": [
+      "d_tool"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t15",
+     "idx": 55,
+     "speaker": "assistant",
+     "text": "Tableau เด่นเรื่องกราฟครับ แต่ค่าใช้จ่ายสูงกว่าจริงครับ",
+     "facts": [
+      "d_tool"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t16",
+     "idx": 56,
+     "speaker": "user",
+     "text": "ช่วยน้องตัดโฟมทำโมเดลงานแรกของคณะสถาปัตย์ มือเป็นแผลไปหลายจุด",
+     "facts": [
+      "f_sis"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t17",
+     "idx": 57,
+     "speaker": "assistant",
+     "text": "ใช้คัตเตอร์ใบมีดใหม่และไม้บรรทัดเหล็กจะตัดง่ายและปลอดภัยกว่าครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t18",
+     "idx": 58,
+     "speaker": "user",
+     "text": "ตอนแรกน้องสาวอยากเรียนคณะนิเทศ แต่เปลี่ยนใจไปตั้งแต่ ม.5",
+     "facts": [
+      "d_sis2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s3_t19",
+     "idx": 59,
+     "speaker": "assistant",
+     "text": "หลายคนเปลี่ยนใจช่วงนั้นครับ",
+     "facts": [
+      "d_sis2"
+     ],
+     "filler": false
+    }
+   ]
+  },
+  {
+   "session_id": 4,
+   "date": "2026-07-04",
+   "turns": [
+    {
+     "turn_id": "v02_s4_t00",
+     "idx": 60,
+     "speaker": "user",
+     "text": "สวัสดีครับ เสาร์นี้ได้นอนตื่นสาย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v02_s4_t01",
+     "idx": 61,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ได้พักเต็มที่ดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v02_s4_t02",
+     "idx": 62,
+     "speaker": "user",
+     "text": "เอ็นไม้ Astrox ขาดเมื่อวาน ต้องเอาไปขึ้นเอ็นใหม่",
+     "facts": [
+      "f_racket"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s4_t03",
+     "idx": 63,
+     "speaker": "assistant",
+     "text": "ลองขึ้นเอ็นประมาณยี่สิบสี่ปอนด์ครับ กำลังดีสำหรับคนตีประจำครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s4_t04",
+     "idx": 64,
+     "speaker": "user",
+     "text": "ร้านข้าวมันไก่หน้าศูนย์ศรีราชาอร่อยจนกินเกือบทุกวัน",
+     "facts": [
+      "f_office_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s4_t05",
+     "idx": 65,
+     "speaker": "assistant",
+     "text": "ระวังเลี่ยนนะครับ สลับกินผักบ้างครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s4_t06",
+     "idx": 66,
+     "speaker": "user",
+     "text": "ทำรายงานยอดส่งของรายวันบน Power BI เสร็จแล้ว หัวหน้าชม",
+     "facts": [
+      "f_tool_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s4_t07",
+     "idx": 67,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s4_t08",
+     "idx": 68,
+     "speaker": "user",
+     "text": "สมัครคอร์สออนไลน์ Power BI ขั้นสูงไว้ เรียนเสาร์อาทิตย์",
+     "facts": [
+      "f_tool_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s4_t09",
+     "idx": 69,
+     "speaker": "assistant",
+     "text": "ลองเลือกหัวข้อ DAX ก่อนครับ ใช้บ่อยที่สุดในงานจริงครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s4_t10",
+     "idx": 70,
+     "speaker": "user",
+     "text": "ถ้วยรองแชมป์จากรายการการกุศลตั้งโชว์อยู่บนโต๊ะทำงาน",
+     "facts": [
+      "f_tour3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s4_t11",
+     "idx": 71,
+     "speaker": "assistant",
+     "text": "เป็นแรงบันดาลใจทุกวันเลยครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s4_t12",
+     "idx": 72,
+     "speaker": "user",
+     "text": "น้องสาวถามว่าควรซื้อไม้แบดรุ่นไหนสำหรับมือใหม่ เลยแนะนำ Yonex Nanoflare 001 ไป",
+     "facts": [
+      "d_racket3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s4_t13",
+     "idx": 73,
+     "speaker": "assistant",
+     "text": "รุ่นเบาแบบนั้นเหมาะกับมือใหม่ครับ",
+     "facts": [
+      "d_racket3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s4_t14",
+     "idx": 74,
+     "speaker": "user",
+     "text": "ก๊วนข้างๆ ชวนลงแข่งแบดรายการที่ชลบุรีเดือนหน้า แต่ยังไม่ได้สมัคร",
+     "facts": [
+      "d_tour2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s4_t15",
+     "idx": 75,
+     "speaker": "assistant",
+     "text": "ลองดูตารางงานก่อนตัดสินใจครับ",
+     "facts": [
+      "d_tour2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s4_t16",
+     "idx": 76,
+     "speaker": "user",
+     "text": "ลูกพี่ลูกน้องเพิ่งสอบติดคณะบัญชี ญาติจัดเลี้ยงกันใหญ่",
+     "facts": [
+      "d_sis3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s4_t17",
+     "idx": 77,
+     "speaker": "assistant",
+     "text": "ยินดีกับครอบครัวด้วยครับ",
+     "facts": [
+      "d_sis3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s4_t18",
+     "idx": 78,
+     "speaker": "user",
+     "text": "แฟนของน้องสาวชื่อต้นกล้า ขับรถมารับน้องที่หอบ่อยมาก",
+     "facts": [
+      "d_gf"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v02_s4_t19",
+     "idx": 79,
+     "speaker": "assistant",
+     "text": "ดูเป็นคนใส่ใจดีครับ ไว้คุยกันใหม่ครับ",
+     "facts": [],
+     "filler": false
+    }
+   ]
+  }
+ ]
+}

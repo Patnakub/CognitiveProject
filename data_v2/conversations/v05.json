@@ -1,0 +1,1109 @@
+{
+ "conv_id": "v05",
+ "split": "test",
+ "persona": {
+  "name": "ต่าย",
+  "age": 44,
+  "job": "พนักงานธนาคารในหาดใหญ่",
+  "notes": "แม่ลูกสอง ลูกสาวคนโตกำลังขึ้น ม.4 ลูกชายคนเล็กเรียนประถม เต้นซุมบ้าตอนเย็น พูดสุภาพ ลงท้ายค่ะ"
+ },
+ "timeline": [
+  {
+   "date": "2016-05-01",
+   "event": "ขับฮอนด้าแจ๊สมาสิบปี",
+   "fact_id": "f_car_old"
+  },
+  {
+   "date": "2024-06-01",
+   "event": "ทำงานธนาคารสาขาคลองแห",
+   "fact_id": "f_branch_old"
+  },
+  {
+   "date": "2025-04-01",
+   "event": "ใช้รองเท้า Reebok เต้นซุมบ้า",
+   "fact_id": "f_shoe"
+  },
+  {
+   "date": "2026-02-23",
+   "event": "ลูกชายเริ่มเรียนพิเศษคณิตที่บ้านคณิตครูโอ",
+   "fact_id": "f_tutor"
+  },
+  {
+   "date": "2026-03-01",
+   "event": "ไปงานแต่งน้องที่ทำงาน",
+   "fact_id": "f_wed1"
+  },
+  {
+   "date": "2026-03-14",
+   "event": "ไปงานแต่งหลานสาวที่สงขลา",
+   "fact_id": "f_wed2"
+  },
+  {
+   "date": "2026-03-15",
+   "event": "พาลูกไปทำบุญที่วัดคอหงส์",
+   "fact_id": "f_temple"
+  },
+  {
+   "date": "2026-03-16",
+   "event": "ย้ายไปประจำสาขาเซ็นทรัลหาดใหญ่",
+   "fact_id": "f_branch_new"
+  },
+  {
+   "date": "2026-04-04",
+   "event": "ลูกสาวสอบเข้า ม.4",
+   "fact_id": "f_exam"
+  },
+  {
+   "date": "2026-04-05",
+   "event": "ไปงานแต่งเพื่อนสมัยมัธยมที่ปัตตานี",
+   "fact_id": "f_wed3"
+  },
+  {
+   "date": "2026-04-22",
+   "event": "ออกรถใหม่โตโยต้ายาริสครอส",
+   "fact_id": "f_car_new"
+  },
+  {
+   "date": "2026-03-07",
+   "event": "เพื่อนในคลาสอวดรองเท้า Asics",
+   "fact_id": "d_shoe1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-03-21",
+   "event": "เห็นโฆษณารองเท้า Nike",
+   "fact_id": "d_shoe2",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-04-25",
+   "event": "ครูแนะนำ Skechers แต่ยังไม่ซื้อ",
+   "fact_id": "d_shoe3",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-03-21",
+   "event": "ลูกข้างบ้านเรียนสถาบันแม่นยำ",
+   "fact_id": "d_tutor1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-04-25",
+   "event": "ใบปลิวติวเตอร์ดาวเด่น",
+   "fact_id": "d_tutor2",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-03-07",
+   "event": "เกือบให้เรียนกับครูพี่โบว์แต่ยกเลิก",
+   "fact_id": "d_tutor3",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-03-19",
+   "event": "สามีไปงานแต่งเพื่อนที่ภูเก็ตคนเดียว",
+   "fact_id": "d_wed1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-04-25",
+   "event": "เพื่อนชวนไปงานแต่งที่กระบี่ปีหน้า",
+   "fact_id": "d_wed2",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-04-11",
+   "event": "เพื่อนร่วมงานย้ายไปสาขาสงขลา",
+   "fact_id": "d_branch",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-03-07",
+   "event": "น้องชายขับอีซูซุดีแมคซ์",
+   "fact_id": "d_car",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-04-25",
+   "event": "ครูชวนไปสอบเป็นครูสอนซุมบ้า แต่ยังไม่พร้อม",
+   "fact_id": "d_trap",
+   "kind": "decoy"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_shoe",
+   "planned_mentions": 3,
+   "sessions": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_tutor",
+   "planned_mentions": 3,
+   "sessions": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_wed1",
+   "planned_mentions": 2,
+   "sessions": [
+    1,
+    2
+   ]
+  },
+  {
+   "fact_id": "f_wed2",
+   "planned_mentions": 2,
+   "sessions": [
+    2,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_wed3",
+   "planned_mentions": 2,
+   "sessions": [
+    3,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_branch_old",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_branch_new",
+   "planned_mentions": 4,
+   "sessions": [
+    2,
+    3,
+    4,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_car_old",
+   "planned_mentions": 4,
+   "sessions": [
+    1,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_car_new",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "f_temple",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "f_exam",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_shoe1",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_shoe2",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_shoe3",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_tutor1",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_tutor2",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_tutor3",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_wed1",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_wed2",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_branch",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_car",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_trap",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  }
+ ],
+ "ku_direction": "mixed",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-03-07",
+   "turns": [
+    {
+     "turn_id": "v05_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ วันเสาร์ได้หยุดเลยมาคุยด้วย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v05_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ วันหยุดได้พักบ้างก็ดีครับ มีอะไรอยากคุยไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v05_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "เมื่อวันอาทิตย์ที่แล้วไปงานแต่งน้องที่ทำงานมาค่ะ ใส่ชุดไทยไปร้อนมากเลย แต่เจ้าสาวสวยจริงๆ",
+     "facts": [
+      "f_wed1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "งานแต่งช่วงหน้าร้อนใส่ชุดไทยคงเหนื่อยครับ แต่ได้รูปสวยกลับมาแน่นอนครับ",
+     "facts": [
+      "f_wed1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "ตอนนี้ฉันทำงานอยู่ธนาคารสาขาคลองแหค่ะ ลูกค้าเยอะทุกวันโดยเฉพาะช่วงต้นเดือน",
+     "facts": [
+      "f_branch_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "ช่วงต้นเดือนธนาคารคนแน่นจริงครับ อย่าลืมพักสายตาและดื่มน้ำระหว่างวันนะครับ",
+     "facts": [
+      "f_branch_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "ขับฮอนด้าแจ๊สไปทำงานทุกเช้า ช่วงนี้แอร์ในรถไม่ค่อยเย็นเลยค่ะ",
+     "facts": [
+      "f_car_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "แอร์รถไม่เย็นมักเกิดจากน้ำยาแอร์น้อยหรือฟิลเตอร์ตันครับ ลองให้ร้านแอร์รถเช็กดูครับ",
+     "facts": [
+      "f_car_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "น้องชายขับอีซูซุดีแมคซ์มาเยี่ยม บอกว่ารถที่ดีที่สุดคือกระบะแบบของเขา ให้ฉันลองขับดู",
+     "facts": [
+      "d_car"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "รถกระบะเหมาะกับการขนของครับ แต่ถ้าใช้ในเมืองเป็นหลัก รถเก๋งเล็กจะจอดง่ายและประหยัดกว่าครับ",
+     "facts": [
+      "d_car"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "เย็นนี้มีคลาสซุมบ้า เตรียม Reebok คู่ประจำใส่กระเป๋าไว้แล้วค่ะ",
+     "facts": [
+      "f_shoe"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "รองเท้าคู่ประจำควรเช็กพื้นบ้างนะครับ ถ้าดอกยางสึกจะลื่นและเสี่ยงข้อเท้าพลิกครับ",
+     "facts": [
+      "f_shoe"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "เพื่อนในคลาสบอกว่ารองเท้าเต้นซุมบ้าที่ดีที่สุดคือยี่ห้อ Asics ที่เขาใส่ หมุนตัวง่ายมาก",
+     "facts": [
+      "d_shoe1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "รองเท้าเต้นที่ดีควรมีจุดหมุนใต้ฝ่าเท้าครับ แต่ละยี่ห้อมีรุ่นสำหรับเต้นต่างกันครับ",
+     "facts": [
+      "d_shoe1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s1_t14",
+     "idx": 14,
+     "speaker": "user",
+     "text": "ลูกคนเล็กเพิ่งเริ่มไปบ้านคณิตครูโอหลังเลิกเรียนค่ะ ใกล้โรงเรียน เดินไปเองได้",
+     "facts": [
+      "f_tutor"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s1_t15",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "เรียนใกล้โรงเรียนช่วยประหยัดเวลาเดินทางครับ เด็กจะได้มีเวลาพักด้วยครับ",
+     "facts": [
+      "f_tutor"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s1_t16",
+     "idx": 16,
+     "speaker": "user",
+     "text": "ตอนแรกว่าจะให้ลูกชายเรียนพิเศษคณิตกับครูพี่โบว์ที่เพื่อนแนะนำ แต่ไกลเกินไปเลยยกเลิกค่ะ",
+     "facts": [
+      "d_tutor3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s1_t17",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "เลือกที่เดินทางสะดวกเป็นการตัดสินใจที่ดีครับ เด็กจะไม่เหนื่อยก่อนเข้าเรียนครับ",
+     "facts": [
+      "d_tutor3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s1_t18",
+     "idx": 18,
+     "speaker": "user",
+     "text": "ขอบคุณค่ะ ไปเตรียมตัวไปคลาสก่อนนะคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v05_s1_t19",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "ได้เลยครับ สนุกกับคลาสนะครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-03-21",
+   "turns": [
+    {
+     "turn_id": "v05_s2_t00",
+     "idx": 20,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ สัปดาห์นี้วุ่นมาก",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v05_s2_t01",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ วุ่นเรื่องอะไรบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v05_s2_t02",
+     "idx": 22,
+     "speaker": "user",
+     "text": "ย้ายมาประจำสาขาในเซ็นทรัลหาดใหญ่ตั้งแต่วันจันทร์ที่แล้วค่ะ ระบบคิวต่างจากที่เดิมเยอะ",
+     "facts": [
+      "f_branch_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s2_t03",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "สาขาในห้างคนเดินผ่านเยอะครับ ช่วงแรกอาจต้องปรับตัวกับเวลาเปิดปิดที่ยาวขึ้นครับ",
+     "facts": [
+      "f_branch_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s2_t04",
+     "idx": 24,
+     "speaker": "user",
+     "text": "เมื่อวันอาทิตย์พาลูกๆ ไปทำบุญที่วัดคอหงส์มาค่ะ ขอพรให้ลูกสาวสอบเข้า ม.4 ได้",
+     "facts": [
+      "f_temple"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s2_t05",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "ได้ทำบุญแล้วสบายใจนะครับ ขอให้ลูกสาวสอบได้ตามที่หวังครับ",
+     "facts": [
+      "f_temple"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s2_t06",
+     "idx": 26,
+     "speaker": "user",
+     "text": "เสาร์ที่แล้วไปงานแต่งหลานสาวที่สงขลามาค่ะ จัดริมทะเล ลมเย็นสบาย",
+     "facts": [
+      "f_wed2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s2_t07",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "งานแต่งในครอบครัวคงอบอุ่นมากครับ ยินดีกับหลานสาวด้วยครับ",
+     "facts": [
+      "f_wed2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s2_t08",
+     "idx": 28,
+     "speaker": "user",
+     "text": "ชุดไทยที่ใส่ไปงานแต่งน้องที่ทำงานเมื่อต้นเดือน เอาไปใส่ซ้ำที่งานหลานด้วย คุ้มเลยค่ะ",
+     "facts": [
+      "f_wed1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s2_t09",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "ใช้ชุดเดียวได้หลายงานคุ้มค่ามากครับ",
+     "facts": [
+      "f_wed1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s2_t10",
+     "idx": 30,
+     "speaker": "user",
+     "text": "สามีไปงานแต่งเพื่อนเขาที่ภูเก็ตคนเดียวเมื่อวานซืน ฉันไม่ได้ไปด้วยเพราะติดงาน",
+     "facts": [
+      "d_wed1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s2_t11",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "งานไกลแบบนั้นไปคนเดียวก็สะดวกกว่าครับ ไว้ค่อยดูรูปจากสามีก็ได้ครับ",
+     "facts": [
+      "d_wed1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s2_t12",
+     "idx": 32,
+     "speaker": "user",
+     "text": "Reebok ที่ใส่ไปซุมบ้าเริ่มลื่นตรงส้นแล้วค่ะ ใส่มาเกือบปีแล้ว",
+     "facts": [
+      "f_shoe"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s2_t13",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "ถ้าส้นลื่นลองใช้แผ่นกันลื่นแปะหรือเปลี่ยนแผ่นรองพื้นใหม่ก่อนครับ",
+     "facts": [
+      "f_shoe"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s2_t14",
+     "idx": 34,
+     "speaker": "user",
+     "text": "เห็นโฆษณารองเท้าเต้นซุมบ้ายี่ห้อ Nike ลดราคาครึ่งหนึ่งในแอป เกือบกดซื้อแล้วค่ะ",
+     "facts": [
+      "d_shoe2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s2_t15",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "ของลดราคาน่าสนใจครับ แต่ควรลองใส่จริงก่อนจะได้รู้ว่าพอดีเท้าไหมครับ",
+     "facts": [
+      "d_shoe2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s2_t16",
+     "idx": 36,
+     "speaker": "user",
+     "text": "ลูกข้างบ้านเรียนพิเศษคณิตที่สถาบันแม่นยำ แม่เขาบอกว่าคะแนนขึ้นเยอะมาก",
+     "facts": [
+      "d_tutor1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s2_t17",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "เด็กแต่ละคนเหมาะกับวิธีสอนต่างกันครับ ดูที่ลูกเราเรียนแล้วมีความสุขก็พอครับ",
+     "facts": [
+      "d_tutor1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s2_t18",
+     "idx": 38,
+     "speaker": "user",
+     "text": "ฮอนด้าแจ๊สเพิ่งเติมน้ำยาแอร์ไป ตอนนี้เย็นฉ่ำแล้วค่ะ",
+     "facts": [
+      "f_car_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s2_t19",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "ดีใจด้วยครับ เติมน้ำยาแอร์แล้วควรเช็กรอยรั่วด้วย จะได้ไม่หมดเร็วครับ",
+     "facts": [
+      "f_car_old"
+     ],
+     "filler": false
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-04-11",
+   "turns": [
+    {
+     "turn_id": "v05_s3_t00",
+     "idx": 40,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ ใกล้สงกรานต์แล้ว",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v05_s3_t01",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ช่วงนี้อากาศร้อนมาก ดูแลสุขภาพด้วยนะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v05_s3_t02",
+     "idx": 42,
+     "speaker": "user",
+     "text": "ลูกสาวไปสอบเข้า ม.4 เมื่อวันเสาร์ที่แล้วค่ะ ออกมาบอกว่าทำได้ ลุ้นผลอยู่",
+     "facts": [
+      "f_exam"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s3_t03",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "ช่วงรอผลคงลุ้นมากครับ ให้กำลังใจเขาไม่ว่าผลจะออกมาอย่างไรนะครับ",
+     "facts": [
+      "f_exam"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s3_t04",
+     "idx": 44,
+     "speaker": "user",
+     "text": "ที่สาขาเซ็นทรัลหาดใหญ่เปิดถึงสองทุ่ม กลับบ้านค่ำทุกวันเลยค่ะ",
+     "facts": [
+      "f_branch_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s3_t05",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "เลิกงานดึกแบบนี้ลองจัดเวรกับเพื่อนร่วมงานให้ได้กลับเร็วบ้างครับ",
+     "facts": [
+      "f_branch_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s3_t06",
+     "idx": 46,
+     "speaker": "user",
+     "text": "เพื่อนร่วมงานเพิ่งย้ายไปทำงานธนาคารสาขาสงขลา ได้ใกล้บ้านเขาพอดี",
+     "facts": [
+      "d_branch"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s3_t07",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "ได้ทำงานใกล้บ้านช่วยให้ชีวิตง่ายขึ้นเยอะครับ",
+     "facts": [
+      "d_branch"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s3_t08",
+     "idx": 48,
+     "speaker": "user",
+     "text": "ขับฮอนด้าแจ๊สกลับบ้านรถติดหน้าห้างทุกเย็นเลยค่ะ",
+     "facts": [
+      "f_car_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s3_t09",
+     "idx": 49,
+     "speaker": "assistant",
+     "text": "ช่วงเย็นลองออกช้าสักครึ่งชั่วโมงหรือเลี่ยงเส้นหลัก อาจถึงบ้านเร็วกว่าครับ",
+     "facts": [
+      "f_car_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s3_t10",
+     "idx": 50,
+     "speaker": "user",
+     "text": "สามีบอกว่าแจ๊สคันนี้ใช้มาสิบปีแล้ว น่าจะถึงเวลาเปลี่ยน แต่ฉันยังผูกพันอยู่",
+     "facts": [
+      "f_car_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s3_t11",
+     "idx": 51,
+     "speaker": "assistant",
+     "text": "รถที่ใช้มานานมักมีความผูกพันครับ ลองดูค่าซ่อมต่อปีประกอบการตัดสินใจครับ",
+     "facts": [
+      "f_car_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s3_t12",
+     "idx": 52,
+     "speaker": "user",
+     "text": "เปิดดูรูปงานแต่งหลานสาวที่สงขลาแล้วยิ้มทุกที รูปครอบครัวออกมาสวยมาก",
+     "facts": [
+      "f_wed2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s3_t13",
+     "idx": 53,
+     "speaker": "assistant",
+     "text": "รูปครอบครัวแบบนั้นเป็นความทรงจำที่ดีครับ อัดใส่กรอบไว้ก็สวยครับ",
+     "facts": [
+      "f_wed2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s3_t14",
+     "idx": 54,
+     "speaker": "user",
+     "text": "วันอาทิตย์ที่แล้วไปงานแต่งเพื่อนสมัยมัธยมที่ปัตตานีค่ะ เจอเพื่อนเก่าเพียบ",
+     "facts": [
+      "f_wed3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s3_t15",
+     "idx": 55,
+     "speaker": "assistant",
+     "text": "ได้เจอเพื่อนเก่าในงานแต่งสนุกมากครับ คงคุยกันไม่หยุดเลยครับ",
+     "facts": [
+      "f_wed3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s3_t16",
+     "idx": 56,
+     "speaker": "user",
+     "text": "ซื้อแผ่นรองพื้นใหม่มาใส่ใน Reebok คู่เดิม ใส่เต้นแล้วนุ่มขึ้นเยอะค่ะ",
+     "facts": [
+      "f_shoe"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s3_t17",
+     "idx": 57,
+     "speaker": "assistant",
+     "text": "แผ่นรองพื้นดีๆ ช่วยลดแรงกระแทกได้มากครับ",
+     "facts": [
+      "f_shoe"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s3_t18",
+     "idx": 58,
+     "speaker": "user",
+     "text": "บ้านคณิตครูโอให้การบ้านเยอะมาก ลูกชายบ่นทุกวันเลยค่ะ",
+     "facts": [
+      "f_tutor"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s3_t19",
+     "idx": 59,
+     "speaker": "assistant",
+     "text": "ลองช่วยลูกแบ่งการบ้านเป็นช่วงสั้นๆ วันละนิดครับ จะไม่รู้สึกหนักเกินไปครับ",
+     "facts": [
+      "f_tutor"
+     ],
+     "filler": false
+    }
+   ]
+  },
+  {
+   "session_id": 4,
+   "date": "2026-04-25",
+   "turns": [
+    {
+     "turn_id": "v05_s4_t00",
+     "idx": 60,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ หยุดสงกรานต์ยาวเลยได้พัก",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v05_s4_t01",
+     "idx": 61,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ได้พักเต็มที่แล้วนะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v05_s4_t02",
+     "idx": 62,
+     "speaker": "user",
+     "text": "เพิ่งออกรถใหม่เป็นโตโยต้ายาริสครอสเมื่อวันพุธค่ะ ขับนุ่มกว่าที่คิดมาก",
+     "facts": [
+      "f_car_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s4_t03",
+     "idx": 63,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยกับรถใหม่ครับ ช่วงแรกขับเบาๆ ให้เครื่องเข้าที่ก่อนนะครับ",
+     "facts": [
+      "f_car_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s4_t04",
+     "idx": 64,
+     "speaker": "user",
+     "text": "ช่วงสงกรานต์ลูกค้าที่สาขาเซ็นทรัลหาดใหญ่เยอะมาก แลกเงินกันทั้งวัน",
+     "facts": [
+      "f_branch_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s4_t05",
+     "idx": 65,
+     "speaker": "assistant",
+     "text": "ช่วงเทศกาลธนาคารในห้างคนแน่นจริงครับ เหนื่อยหน่อยแต่ผ่านไปได้ครับ",
+     "facts": [
+      "f_branch_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s4_t06",
+     "idx": 66,
+     "speaker": "user",
+     "text": "หัวหน้าที่สาขาเซ็นทรัลหาดใหญ่ให้ฉันดูแลเคาน์เตอร์เปิดบัญชีใหม่ด้วยค่ะ",
+     "facts": [
+      "f_branch_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s4_t07",
+     "idx": 67,
+     "speaker": "assistant",
+     "text": "ได้รับความไว้ใจแบบนี้ดีมากครับ เป็นโอกาสได้เรียนรู้งานใหม่ครับ",
+     "facts": [
+      "f_branch_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s4_t08",
+     "idx": 68,
+     "speaker": "user",
+     "text": "เพื่อนที่แต่งงานที่ปัตตานีส่งรูปหมู่มาให้ เห็นตัวเองแก่ลงเยอะเลยค่ะ",
+     "facts": [
+      "f_wed3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s4_t09",
+     "idx": 69,
+     "speaker": "assistant",
+     "text": "รูปหมู่กับเพื่อนเก่ามีค่ามากครับ ทุกคนก็โตไปพร้อมกันครับ",
+     "facts": [
+      "f_wed3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s4_t10",
+     "idx": 70,
+     "speaker": "user",
+     "text": "เพื่อนอีกคนชวนไปงานแต่งเขาที่กระบี่ปีหน้า ยังไม่แน่ใจว่าจะว่างไหม",
+     "facts": [
+      "d_wed2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s4_t11",
+     "idx": 71,
+     "speaker": "assistant",
+     "text": "ยังมีเวลาอีกนานครับ ไว้ใกล้ๆ ค่อยดูตารางงานก็ได้ครับ",
+     "facts": [
+      "d_wed2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s4_t12",
+     "idx": 72,
+     "speaker": "user",
+     "text": "คะแนนสอบย่อยของลูกชายดีขึ้นตั้งแต่ไปบ้านคณิตครูโอค่ะ ดีใจมาก",
+     "facts": [
+      "f_tutor"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s4_t13",
+     "idx": 73,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ ชมความพยายามของลูกด้วยนะครับ",
+     "facts": [
+      "f_tutor"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s4_t14",
+     "idx": 74,
+     "speaker": "user",
+     "text": "มีใบปลิวโฆษณาเรียนพิเศษคณิตติวเตอร์ดาวเด่นมาเสียบหน้าบ้าน บอกว่ารับประกันเกรดสี่",
+     "facts": [
+      "d_tutor2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s4_t15",
+     "idx": 75,
+     "speaker": "assistant",
+     "text": "โฆษณาที่รับประกันผลมักต้องดูให้ดีครับ ที่ลูกเรียนอยู่ก็ได้ผลดีแล้วครับ",
+     "facts": [
+      "d_tutor2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s4_t16",
+     "idx": 76,
+     "speaker": "user",
+     "text": "ครูซุมบ้าแนะนำรองเท้าเต้นยี่ห้อ Skechers ให้ลองดู แต่ฉันยังไม่ได้ซื้อนะคะ",
+     "facts": [
+      "d_shoe3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s4_t17",
+     "idx": 77,
+     "speaker": "assistant",
+     "text": "ไว้ถึงเวลาเปลี่ยนคู่ใหม่ค่อยลองใส่เทียบกันก็ได้ครับ",
+     "facts": [
+      "d_shoe3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s4_t18",
+     "idx": 78,
+     "speaker": "user",
+     "text": "ครูซุมบ้าชวนให้ไปสอบเป็นครูสอนซุมบ้าที่ฟิตเนสแถวบ้าน แต่ฉันคิดว่ายังไม่พร้อมค่ะ",
+     "facts": [
+      "d_trap"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v05_s4_t19",
+     "idx": 79,
+     "speaker": "assistant",
+     "text": "ถ้าวันหนึ่งพร้อมก็ลองดูได้ครับ ตอนนี้สนุกกับการเป็นผู้เรียนไปก่อนก็ดีครับ",
+     "facts": [
+      "d_trap"
+     ],
+     "filler": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2121 @@
+[
+  {
+    "conv_id": "c01",
+    "split": "dev",
+    "ku_direction": "new_more",
+    "persona": {
+      "name": "นก",
+      "age": 28,
+      "job": "นักบัญชี",
+      "notes": "พูดสุภาพ ลงท้ายค่ะ ชอบทำขนม เลี้ยงแมว"
+    },
+    "session_dates": [
+      "2026-03-15",
+      "2026-03-28",
+      "2026-04-18",
+      "2026-05-09"
+    ],
+    "timeline": [
+      {
+        "date": "2025-04-10",
+        "event": "รับแมวตัวแรกชื่อข้าวปั้น",
+        "fact_id": "f_cat1"
+      },
+      {
+        "date": "2026-01-05",
+        "event": "อยู่คอนโดย่านบางนา",
+        "fact_id": "f_loc_old"
+      },
+      {
+        "date": "2026-03-12",
+        "event": "ออกรถฮอนด้าซิตี้",
+        "fact_id": "f_car"
+      },
+      {
+        "date": "2026-03-20",
+        "event": "รับแมวตัวที่สองชื่อมะขาม",
+        "fact_id": "f_cat2"
+      },
+      {
+        "date": "2026-04-10",
+        "event": "ย้ายจากบางนาไปอยู่เชียงใหม่ (บริษัทเปิดสาขา)",
+        "fact_id": "f_loc_new"
+      },
+      {
+        "date": "2026-04-26",
+        "event": "เริ่มเรียนทำขนมปังออนไลน์",
+        "fact_id": "f_bake"
+      }
+    ],
+    "repetition_plan": [
+      {
+        "fact_id": "f_loc_old",
+        "planned_mentions": 1,
+        "sessions": [
+          1
+        ]
+      },
+      {
+        "fact_id": "f_loc_new",
+        "planned_mentions": 4,
+        "sessions": [
+          3,
+          3,
+          4,
+          4
+        ]
+      },
+      {
+        "fact_id": "f_cat1",
+        "planned_mentions": 2,
+        "sessions": [
+          1,
+          2
+        ]
+      },
+      {
+        "fact_id": "f_cat2",
+        "planned_mentions": 2,
+        "sessions": [
+          2,
+          3
+        ]
+      },
+      {
+        "fact_id": "f_car",
+        "planned_mentions": 1,
+        "sessions": [
+          1
+        ]
+      }
+    ],
+    "question_plan": [
+      {
+        "category": "extraction",
+        "question": "ฉันซื้อรถรุ่นอะไรมา",
+        "answer": "ฮอนด้าซิตี้",
+        "facts": [
+          "f_car"
+        ],
+        "aliases": [
+          "ฮอนด้าซิตี้",
+          "Honda City",
+          "ซิตี้"
+        ]
+      },
+      {
+        "category": "extraction",
+        "question": "แมวตัวแรกของฉันชื่ออะไร",
+        "answer": "ข้าวปั้น",
+        "facts": [
+          "f_cat1"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "ตอนนี้ฉันเลี้ยงแมวกี่ตัว",
+        "answer": "สองตัว",
+        "facts": [
+          "f_cat1",
+          "f_cat2"
+        ]
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันย้ายบ้านก่อนหรือหลังรับแมวตัวที่สองมา",
+        "answer": "หลัง",
+        "facts": [
+          "f_cat2",
+          "f_loc_new"
+        ]
+      },
+      {
+        "category": "knowledge_update",
+        "question": "ตอนนี้ฉันอยู่ที่ไหน",
+        "answer": "เชียงใหม่",
+        "reject": [
+          "บางนา"
+        ],
+        "facts": [
+          "f_loc_new"
+        ],
+        "aliases": [
+          "เชียงใหม่",
+          "Chiang Mai"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "ฉันสมัครฟิตเนสที่ไหนในเชียงใหม่",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": [],
+        "premise_note": "พูดถึงแค่โยคะที่บ้าน ไม่เคยสมัครฟิตเนส"
+      },
+      {
+        "category": "abstention",
+        "question": "หมาของฉันชื่ออะไร",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": [],
+        "premise_note": "เลี้ยงแมว ไม่มีหมา"
+      }
+    ]
+  },
+  {
+    "conv_id": "c02",
+    "split": "dev",
+    "ku_direction": "old_more",
+    "persona": {
+      "name": "ต้น",
+      "age": 34,
+      "job": "โปรแกรมเมอร์",
+      "notes": "พูดกันเอง ลงท้ายครับ ชอบวิ่งและถ่ายรูป"
+    },
+    "session_dates": [
+      "2026-02-07",
+      "2026-02-21",
+      "2026-03-14",
+      "2026-04-04"
+    ],
+    "timeline": [
+      {
+        "date": "2023-06-01",
+        "event": "ทำงานเป็นโปรแกรมเมอร์ที่ธนาคารกรุงศรี",
+        "fact_id": "f_job_old"
+      },
+      {
+        "date": "2026-02-01",
+        "event": "วิ่งฮาล์ฟมาราธอนรายการแรกที่บางแสน",
+        "fact_id": "f_run1"
+      },
+      {
+        "date": "2026-02-01",
+        "event": "เริ่มเรียนภาษาญี่ปุ่นคอร์สเย็นวันอังคาร",
+        "fact_id": "f_jp"
+      },
+      {
+        "date": "2026-02-15",
+        "event": "วิ่งฮาล์ฟมาราธอนรายการที่สองที่เชียงราย",
+        "fact_id": "f_run2"
+      },
+      {
+        "date": "2026-02-28",
+        "event": "เจ็บเข่าตอนซ้อมวิ่ง พักสองอาทิตย์",
+        "fact_id": "f_knee"
+      },
+      {
+        "date": "2026-03-05",
+        "event": "ซื้อกล้อง Fujifilm X-T5",
+        "fact_id": "f_cam"
+      },
+      {
+        "date": "2026-03-29",
+        "event": "วิ่งฮาล์ฟมาราธอนรายการที่สามที่หัวหิน",
+        "fact_id": "f_run3"
+      },
+      {
+        "date": "2026-04-01",
+        "event": "ย้ายไปทำงานที่สตาร์ทอัพฟินเทคชื่อเพย์ดี",
+        "fact_id": "f_job_new"
+      }
+    ],
+    "repetition_plan": [
+      {
+        "fact_id": "f_job_old",
+        "planned_mentions": 4,
+        "sessions": [
+          1,
+          2,
+          3,
+          3
+        ]
+      },
+      {
+        "fact_id": "f_job_new",
+        "planned_mentions": 1,
+        "sessions": [
+          4
+        ]
+      },
+      {
+        "fact_id": "f_run1",
+        "planned_mentions": 1,
+        "sessions": [
+          1
+        ]
+      },
+      {
+        "fact_id": "f_run2",
+        "planned_mentions": 1,
+        "sessions": [
+          2
+        ]
+      },
+      {
+        "fact_id": "f_run3",
+        "planned_mentions": 1,
+        "sessions": [
+          4
+        ]
+      },
+      {
+        "fact_id": "f_cam",
+        "planned_mentions": 2,
+        "sessions": [
+          3,
+          4
+        ]
+      }
+    ],
+    "question_plan": [
+      {
+        "category": "extraction",
+        "question": "ฉันซื้อกล้องรุ่นอะไรมา",
+        "answer": "Fujifilm X-T5",
+        "facts": [
+          "f_cam"
+        ],
+        "aliases": [
+          "Fujifilm X-T5",
+          "X-T5",
+          "XT5"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "ปีนี้ฉันวิ่งฮาล์ฟมาราธอนไปแล้วกี่รายการ",
+        "answer": "สามรายการ",
+        "facts": [
+          "f_run1",
+          "f_run2",
+          "f_run3"
+        ]
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันเริ่มเรียนภาษาญี่ปุ่นก่อนหรือหลังเจ็บเข่า",
+        "answer": "ก่อน",
+        "facts": [
+          "f_jp",
+          "f_knee"
+        ]
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันซื้อกล้องก่อนหรือหลังวิ่งที่หัวหิน",
+        "answer": "ก่อน",
+        "facts": [
+          "f_cam",
+          "f_run3"
+        ]
+      },
+      {
+        "category": "knowledge_update",
+        "question": "ตอนนี้ฉันทำงานที่ไหน",
+        "answer": "เพย์ดี",
+        "reject": [
+          "กรุงศรี",
+          "ธนาคาร"
+        ],
+        "facts": [
+          "f_job_new"
+        ],
+        "aliases": [
+          "เพย์ดี",
+          "PayDee"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "ลูกสาวของฉันชื่ออะไร",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": [],
+        "premise_note": "ไม่มีลูก มีแต่หลานชายชื่อภูมิ"
+      },
+      {
+        "category": "abstention",
+        "question": "ฉันวิ่งมาราธอนเต็มระยะที่ไหน",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": [],
+        "premise_note": "วิ่งแต่ฮาล์ฟ"
+      }
+    ]
+  },
+  {
+    "conv_id": "c03",
+    "split": "dev",
+    "ku_direction": "new_more",
+    "persona": {
+      "name": "แพร",
+      "age": 23,
+      "job": "นักศึกษาปริญญาโทชีววิทยาทางทะเล",
+      "notes": "พูดเร็ว ใช้คำวัยรุ่น ลงท้ายค่ะ/คะ ชอบต้นไม้"
+    },
+    "session_dates": [
+      "2026-06-06",
+      "2026-06-20",
+      "2026-07-11"
+    ],
+    "timeline": [
+      {
+        "date": "2026-01-10",
+        "event": "ทำพาร์ทไทม์ที่ร้านกาแฟใกล้มหาวิทยาลัย",
+        "fact_id": "f_pt_old"
+      },
+      {
+        "date": "2026-05-01",
+        "event": "เลือกหัวข้อวิทยานิพนธ์เรื่องปะการังฟอกขาว",
+        "fact_id": "f_thesis"
+      },
+      {
+        "date": "2026-05-20",
+        "event": "มีต้นไม้ในห้องสองต้น มอนสเตอร่ากับยางอินเดีย",
+        "fact_id": "f_plant12"
+      },
+      {
+        "date": "2026-06-13",
+        "event": "สอบ IELTS",
+        "fact_id": "f_ielts"
+      },
+      {
+        "date": "2026-06-17",
+        "event": "เลิกงานร้านกาแฟ ไปเป็นติวเตอร์ชีวะให้เด็ก ม.ปลาย",
+        "fact_id": "f_pt_new"
+      },
+      {
+        "date": "2026-06-28",
+        "event": "ไปเก็บข้อมูลภาคสนามที่เกาะเสม็ด ระยอง",
+        "fact_id": "f_field"
+      },
+      {
+        "date": "2026-07-05",
+        "event": "ซื้อกระบองเพชรมาเพิ่มอีกหนึ่งต้น",
+        "fact_id": "f_plant3"
+      }
+    ],
+    "repetition_plan": [
+      {
+        "fact_id": "f_pt_old",
+        "planned_mentions": 1,
+        "sessions": [
+          1
+        ]
+      },
+      {
+        "fact_id": "f_pt_new",
+        "planned_mentions": 3,
+        "sessions": [
+          2,
+          3,
+          3
+        ]
+      },
+      {
+        "fact_id": "f_thesis",
+        "planned_mentions": 3,
+        "sessions": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "fact_id": "f_plant12",
+        "planned_mentions": 1,
+        "sessions": [
+          1
+        ]
+      },
+      {
+        "fact_id": "f_plant3",
+        "planned_mentions": 1,
+        "sessions": [
+          3
+        ]
+      }
+    ],
+    "question_plan": [
+      {
+        "category": "extraction",
+        "question": "หัวข้อวิทยานิพนธ์ของฉันเกี่ยวกับอะไร",
+        "answer": "ปะการังฟอกขาว",
+        "facts": [
+          "f_thesis"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "ตอนนี้ฉันมีต้นไม้ในห้องกี่ต้น",
+        "answer": "สามต้น",
+        "facts": [
+          "f_plant12",
+          "f_plant3"
+        ]
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันสอบ IELTS ก่อนหรือหลังไปเก็บข้อมูลภาคสนาม",
+        "answer": "ก่อน",
+        "facts": [
+          "f_ielts",
+          "f_field"
+        ]
+      },
+      {
+        "category": "knowledge_update",
+        "question": "ตอนนี้ฉันทำงานพาร์ทไทม์อะไร",
+        "answer": "ติวเตอร์ชีวะ",
+        "reject": [
+          "ร้านกาแฟ"
+        ],
+        "facts": [
+          "f_pt_new"
+        ],
+        "aliases": [
+          "ติวเตอร์ชีวะ",
+          "ติวเตอร์",
+          "สอนพิเศษ"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "ฉันไปเก็บข้อมูลภาคสนามที่ภูเก็ตกับใคร",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": [],
+        "premise_note": "ไปเกาะเสม็ด ไม่ใช่ภูเก็ต"
+      },
+      {
+        "category": "extraction",
+        "question": "ฉันไปเก็บข้อมูลภาคสนามที่ไหน",
+        "answer": "เกาะเสม็ด",
+        "facts": [
+          "f_field"
+        ],
+        "aliases": [
+          "เกาะเสม็ด",
+          "เสม็ด"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "ต้นไม้ในห้องฉันมีต้นอะไรบ้าง",
+        "answer": "มอนสเตอร่า ยางอินเดีย กระบองเพชร",
+        "facts": [
+          "f_plant12",
+          "f_plant3"
+        ],
+        "grading_hint": "manual"
+      }
+    ]
+  },
+  {
+    "conv_id": "c04",
+    "split": "test",
+    "ku_direction": "old_more",
+    "persona": {
+      "name": "เอก",
+      "age": 41,
+      "job": "เชฟอาหารอิตาเลียน",
+      "notes": "พูดตรง ลงท้ายครับ มีลูกสองคน"
+    },
+    "session_dates": [
+      "2026-01-10",
+      "2026-01-31",
+      "2026-02-21",
+      "2026-03-14"
+    ],
+    "timeline": [
+      {
+        "date": "2022-03-01",
+        "event": "เป็นหัวหน้าเชฟที่ร้านลาตาโวลา สุขุมวิท",
+        "fact_id": "f_work_old"
+      },
+      {
+        "date": "2026-01-03",
+        "event": "ซื้อมีดญี่ปุ่นยี่ห้อมิโซโนะ",
+        "fact_id": "f_knife"
+      },
+      {
+        "date": "2026-01-20",
+        "event": "ลูกคนโตเข้า ป.1",
+        "fact_id": "f_kid1"
+      },
+      {
+        "date": "2026-02-10",
+        "event": "ไปเที่ยวน่านกับครอบครัว",
+        "fact_id": "f_trip"
+      },
+      {
+        "date": "2026-02-14",
+        "event": "ลูกคนที่สองอายุครบสามขวบ",
+        "fact_id": "f_kid2"
+      },
+      {
+        "date": "2026-03-07",
+        "event": "ลาออกไปเปิดร้านพาสต้าของตัวเองชื่อครัวเอก",
+        "fact_id": "f_work_new"
+      },
+      {
+        "date": "2026-03-14",
+        "event": "ครอบครัวมีสี่คน: เอก ภรรยา และลูกสองคน",
+        "fact_id": "f_family"
+      }
+    ],
+    "repetition_plan": [
+      {
+        "fact_id": "f_work_old",
+        "planned_mentions": 4,
+        "sessions": [
+          1,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "fact_id": "f_work_new",
+        "planned_mentions": 1,
+        "sessions": [
+          4
+        ]
+      }
+    ],
+    "question_plan": [
+      {
+        "category": "extraction",
+        "question": "ฉันซื้อมีดยี่ห้ออะไร",
+        "answer": "มิโซโนะ",
+        "facts": [
+          "f_knife"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "ฉันมีลูกกี่คน",
+        "answer": "สองคน",
+        "facts": [
+          "f_kid1",
+          "f_kid2",
+          "f_family"
+        ]
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันไปเที่ยวน่านก่อนหรือหลังวันเกิดลูกคนเล็ก",
+        "answer": "ก่อน",
+        "facts": [
+          "f_trip",
+          "f_kid2"
+        ]
+      },
+      {
+        "category": "knowledge_update",
+        "question": "ตอนนี้ฉันทำงานที่ร้านไหน",
+        "answer": "ครัวเอก",
+        "reject": [
+          "ลาตาโวลา"
+        ],
+        "facts": [
+          "f_work_new"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "ร้านซูชิของฉันอยู่ย่านไหน",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": []
+      },
+      {
+        "category": "extraction",
+        "question": "ฉันไปเที่ยวจังหวัดอะไรกับครอบครัว",
+        "answer": "น่าน",
+        "facts": [
+          "f_trip"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "ลูกคนโตกับคนเล็กของฉันห่างกันประมาณกี่ปี",
+        "answer": "ประมาณสามปี",
+        "grading_hint": "manual",
+        "facts": [
+          "f_kid1",
+          "f_kid2"
+        ]
+      }
+    ]
+  },
+  {
+    "conv_id": "c05",
+    "split": "test",
+    "ku_direction": "new_more",
+    "persona": {
+      "name": "มิ้นท์",
+      "age": 30,
+      "job": "พยาบาล",
+      "notes": "ทำงานเป็นกะ ชอบดูซีรีส์เกาหลี เลี้ยงกระต่าย"
+    },
+    "session_dates": [
+      "2026-04-04",
+      "2026-04-25",
+      "2026-05-16",
+      "2026-06-06"
+    ],
+    "timeline": [
+      {
+        "date": "2024-05-01",
+        "event": "ทำงานแผนกฉุกเฉิน",
+        "fact_id": "f_dept_old"
+      },
+      {
+        "date": "2026-03-28",
+        "event": "รับกระต่ายชื่อโมจิ",
+        "fact_id": "f_rabbit1"
+      },
+      {
+        "date": "2026-04-18",
+        "event": "สอบใบอนุญาตขับรถมอเตอร์ไซค์ผ่าน",
+        "fact_id": "f_license"
+      },
+      {
+        "date": "2026-05-01",
+        "event": "ย้ายไปแผนกไอซียู",
+        "fact_id": "f_dept_new"
+      },
+      {
+        "date": "2026-05-10",
+        "event": "รับกระต่ายตัวที่สองชื่อถั่วแดง",
+        "fact_id": "f_rabbit2"
+      },
+      {
+        "date": "2026-05-30",
+        "event": "ไปคอนเสิร์ตวงเกาหลีที่อิมแพ็ค",
+        "fact_id": "f_concert"
+      }
+    ],
+    "repetition_plan": [
+      {
+        "fact_id": "f_dept_old",
+        "planned_mentions": 1,
+        "sessions": [
+          1
+        ]
+      },
+      {
+        "fact_id": "f_dept_new",
+        "planned_mentions": 4,
+        "sessions": [
+          3,
+          3,
+          4,
+          4
+        ]
+      }
+    ],
+    "question_plan": [
+      {
+        "category": "extraction",
+        "question": "กระต่ายตัวแรกของฉันชื่ออะไร",
+        "answer": "โมจิ",
+        "facts": [
+          "f_rabbit1"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "ตอนนี้ฉันเลี้ยงกระต่ายกี่ตัว",
+        "answer": "สองตัว",
+        "facts": [
+          "f_rabbit1",
+          "f_rabbit2"
+        ]
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันย้ายแผนกก่อนหรือหลังสอบใบขับขี่",
+        "answer": "หลัง",
+        "facts": [
+          "f_dept_new",
+          "f_license"
+        ]
+      },
+      {
+        "category": "knowledge_update",
+        "question": "ตอนนี้ฉันทำงานแผนกอะไร",
+        "answer": "ไอซียู",
+        "reject": [
+          "ฉุกเฉิน",
+          "ER"
+        ],
+        "facts": [
+          "f_dept_new"
+        ],
+        "aliases": [
+          "ไอซียู",
+          "ICU",
+          "ผู้ป่วยวิกฤต"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "ฉันไปคอนเสิร์ตที่ราชมังคลากับใคร",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": []
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันรับกระต่ายตัวที่สองก่อนหรือหลังไปคอนเสิร์ต",
+        "answer": "ก่อน",
+        "facts": [
+          "f_rabbit2",
+          "f_concert"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "แมวของฉันชื่ออะไร",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": []
+      }
+    ]
+  },
+  {
+    "conv_id": "c06",
+    "split": "test",
+    "ku_direction": "old_more",
+    "persona": {
+      "name": "บอส",
+      "age": 26,
+      "job": "นักออกแบบกราฟิกฟรีแลนซ์",
+      "notes": "พูดกันเอง ชอบเล่นเกม ดื่มกาแฟเยอะ"
+    },
+    "session_dates": [
+      "2026-05-02",
+      "2026-05-23",
+      "2026-06-13",
+      "2026-07-04"
+    ],
+    "timeline": [
+      {
+        "date": "2025-11-01",
+        "event": "ใช้ไอโฟน 13",
+        "fact_id": "f_phone_old"
+      },
+      {
+        "date": "2026-04-20",
+        "event": "รับงานออกแบบโลโก้ร้านชานมเจ้าแรกของปี",
+        "fact_id": "f_job1"
+      },
+      {
+        "date": "2026-05-15",
+        "event": "รับงานออกแบบโลโก้คลินิกทันตกรรม",
+        "fact_id": "f_job2"
+      },
+      {
+        "date": "2026-06-01",
+        "event": "ซื้อแท็บเล็ตวาดรูป Wacom Intuos Pro",
+        "fact_id": "f_tablet"
+      },
+      {
+        "date": "2026-06-05",
+        "event": "รับงานออกแบบโลโก้ร้านกาแฟ",
+        "fact_id": "f_job3"
+      },
+      {
+        "date": "2026-06-28",
+        "event": "เปลี่ยนมือถือเป็น Pixel 9",
+        "fact_id": "f_phone_new"
+      }
+    ],
+    "repetition_plan": [
+      {
+        "fact_id": "f_phone_old",
+        "planned_mentions": 4,
+        "sessions": [
+          1,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "fact_id": "f_phone_new",
+        "planned_mentions": 1,
+        "sessions": [
+          4
+        ]
+      }
+    ],
+    "question_plan": [
+      {
+        "category": "extraction",
+        "question": "ฉันซื้อแท็บเล็ตวาดรูปรุ่นอะไร",
+        "answer": "Wacom Intuos Pro",
+        "facts": [
+          "f_tablet"
+        ],
+        "aliases": [
+          "Wacom Intuos Pro",
+          "Intuos Pro",
+          "อินทูออส โปร"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "ปีนี้ฉันรับงานออกแบบโลโก้ไปแล้วกี่งาน",
+        "answer": "สามงาน",
+        "facts": [
+          "f_job1",
+          "f_job2",
+          "f_job3"
+        ]
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันซื้อแท็บเล็ตก่อนหรือหลังรับงานโลโก้คลินิกทันตกรรม",
+        "answer": "หลัง",
+        "facts": [
+          "f_tablet",
+          "f_job2"
+        ]
+      },
+      {
+        "category": "knowledge_update",
+        "question": "ตอนนี้ฉันใช้มือถือรุ่นอะไร",
+        "answer": "Pixel 9",
+        "reject": [
+          "ไอโฟน",
+          "iPhone"
+        ],
+        "facts": [
+          "f_phone_new"
+        ],
+        "aliases": [
+          "Pixel 9",
+          "พิกเซล 9"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "ฉันออกแบบโลโก้ให้ร้านเบเกอรี่ชื่ออะไร",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": []
+      },
+      {
+        "category": "extraction",
+        "question": "ลูกค้าโลโก้งานที่สองของฉันเป็นธุรกิจอะไร",
+        "answer": "คลินิกทันตกรรม",
+        "facts": [
+          "f_job2"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "ลูกค้าโลโก้ของฉันปีนี้มีธุรกิจอะไรบ้าง",
+        "answer": "ร้านชานม คลินิกทันตกรรม ร้านกาแฟ",
+        "grading_hint": "manual",
+        "facts": [
+          "f_job1",
+          "f_job2",
+          "f_job3"
+        ]
+      }
+    ]
+  },
+  {
+    "conv_id": "c07",
+    "split": "test",
+    "ku_direction": "new_more",
+    "persona": {
+      "name": "สมศรี",
+      "age": 58,
+      "job": "เจ้าของร้านขายของชำ",
+      "notes": "เรียกตัวเองว่าป้า เป็นห่วงหลาน ชอบออกกำลังกายตอนเช้า"
+    },
+    "session_dates": [
+      "2026-08-01",
+      "2026-08-22",
+      "2026-09-12",
+      "2026-10-03"
+    ],
+    "timeline": [
+      {
+        "date": "2025-01-01",
+        "event": "เดินออกกำลังกายตอนเช้าที่สวนลุมพินี",
+        "fact_id": "f_park_old"
+      },
+      {
+        "date": "2026-07-25",
+        "event": "หลานสาวสอบติดคณะพยาบาล",
+        "fact_id": "f_grand1"
+      },
+      {
+        "date": "2026-08-15",
+        "event": "ติดตั้งแอร์ใหม่ยี่ห้อไดกิ้นในร้าน",
+        "fact_id": "f_ac"
+      },
+      {
+        "date": "2026-08-30",
+        "event": "ย้ายไปเดินที่สวนรถไฟเพราะใกล้บ้านลูก",
+        "fact_id": "f_park_new"
+      },
+      {
+        "date": "2026-09-05",
+        "event": "หลานชายเกิดใหม่",
+        "fact_id": "f_grand2"
+      },
+      {
+        "date": "2026-09-26",
+        "event": "ไปทำบุญที่วัดในอยุธยา",
+        "fact_id": "f_temple"
+      }
+    ],
+    "repetition_plan": [
+      {
+        "fact_id": "f_park_old",
+        "planned_mentions": 1,
+        "sessions": [
+          1
+        ]
+      },
+      {
+        "fact_id": "f_park_new",
+        "planned_mentions": 3,
+        "sessions": [
+          3,
+          3,
+          4
+        ]
+      }
+    ],
+    "question_plan": [
+      {
+        "category": "extraction",
+        "question": "แอร์ใหม่ในร้านของฉันยี่ห้ออะไร",
+        "answer": "ไดกิ้น",
+        "facts": [
+          "f_ac"
+        ],
+        "aliases": [
+          "ไดกิ้น",
+          "Daikin"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "ฉันมีหลานกี่คน",
+        "answer": "สองคน",
+        "facts": [
+          "f_grand1",
+          "f_grand2"
+        ]
+      },
+      {
+        "category": "temporal",
+        "question": "หลานชายฉันเกิดก่อนหรือหลังฉันไปทำบุญที่อยุธยา",
+        "answer": "ก่อน",
+        "facts": [
+          "f_grand2",
+          "f_temple"
+        ]
+      },
+      {
+        "category": "knowledge_update",
+        "question": "ตอนนี้ฉันไปเดินออกกำลังกายที่สวนไหน",
+        "answer": "สวนรถไฟ",
+        "reject": [
+          "สวนลุม"
+        ],
+        "facts": [
+          "f_park_new"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "หลานสาวของฉันสอบติดคณะแพทย์ที่มหาวิทยาลัยไหน",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": []
+      },
+      {
+        "category": "extraction",
+        "question": "หลานสาวของฉันสอบติดคณะอะไร",
+        "answer": "พยาบาล",
+        "facts": [
+          "f_grand1"
+        ]
+      }
+    ]
+  },
+  {
+    "conv_id": "c08",
+    "split": "test",
+    "ku_direction": "old_more",
+    "persona": {
+      "name": "กันต์",
+      "age": 19,
+      "job": "นักศึกษาวิศวกรรมปี 1",
+      "notes": "พูดวัยรุ่น ลงท้ายครับ เล่นบาสในชมรม"
+    },
+    "session_dates": [
+      "2026-08-15",
+      "2026-09-05",
+      "2026-09-26",
+      "2026-10-17"
+    ],
+    "timeline": [
+      {
+        "date": "2026-08-01",
+        "event": "อยู่หอพักในมหาวิทยาลัยตึก 7",
+        "fact_id": "f_dorm_old"
+      },
+      {
+        "date": "2026-08-10",
+        "event": "เข้าชมรมบาสเกตบอล",
+        "fact_id": "f_club"
+      },
+      {
+        "date": "2026-08-28",
+        "event": "สอบควิซแคลคูลัสครั้งแรก",
+        "fact_id": "f_quiz1"
+      },
+      {
+        "date": "2026-09-05",
+        "event": "บอกว่ามิดเทอมจะเริ่มวันอังคารที่ 15 ก.ย.",
+        "fact_id": "f_mid_start"
+      },
+      {
+        "date": "2026-09-18",
+        "event": "สอบกลางภาค 15-18 ก.ย. วันละวิชา รวม 4 วิชา วิชาสุดท้ายวันศุกร์ที่ 18",
+        "fact_id": "f_midterm"
+      },
+      {
+        "date": "2026-09-20",
+        "event": "ซื้อรองเท้าบาส Nike Giannis",
+        "fact_id": "f_shoe"
+      },
+      {
+        "date": "2026-10-12",
+        "event": "ย้ายไปอยู่บ้านป้าที่ลาดกระบัง",
+        "fact_id": "f_dorm_new"
+      }
+    ],
+    "repetition_plan": [
+      {
+        "fact_id": "f_dorm_old",
+        "planned_mentions": 4,
+        "sessions": [
+          1,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "fact_id": "f_dorm_new",
+        "planned_mentions": 1,
+        "sessions": [
+          4
+        ]
+      }
+    ],
+    "question_plan": [
+      {
+        "category": "extraction",
+        "question": "ฉันซื้อรองเท้าบาสรุ่นอะไร",
+        "answer": "Nike Giannis",
+        "facts": [
+          "f_shoe"
+        ],
+        "aliases": [
+          "Nike Giannis",
+          "Giannis",
+          "ยานนิส"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "ฉันสอบกลางภาคไปกี่วิชา",
+        "answer": "สี่วิชา",
+        "facts": [
+          "f_mid_start",
+          "f_midterm"
+        ]
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันซื้อรองเท้าก่อนหรือหลังสอบกลางภาค",
+        "answer": "หลัง",
+        "facts": [
+          "f_shoe",
+          "f_midterm"
+        ]
+      },
+      {
+        "category": "knowledge_update",
+        "question": "ตอนนี้ฉันพักอยู่ที่ไหน",
+        "answer": "บ้านป้า",
+        "reject": [
+          "หอ",
+          "ตึก 7"
+        ],
+        "facts": [
+          "f_dorm_new"
+        ],
+        "aliases": [
+          "บ้านป้า",
+          "ลาดกระบัง"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "ฉันอยู่ชมรมฟุตบอลมานานแค่ไหน",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": []
+      },
+      {
+        "category": "extraction",
+        "question": "ฉันอยู่ชมรมอะไร",
+        "answer": "บาสเกตบอล",
+        "facts": [
+          "f_club"
+        ],
+        "aliases": [
+          "บาสเกตบอล",
+          "บาส",
+          "basketball"
+        ]
+      }
+    ]
+  },
+  {
+    "conv_id": "c09",
+    "split": "test",
+    "ku_direction": "new_more",
+    "persona": {
+      "name": "ฝน",
+      "age": 35,
+      "job": "ครูประถมในขอนแก่น",
+      "notes": "อบอุ่น ลงท้ายค่ะ ชอบปลูกผัก"
+    },
+    "session_dates": [
+      "2026-05-09",
+      "2026-05-30",
+      "2026-06-20",
+      "2026-07-11"
+    ],
+    "timeline": [
+      {
+        "date": "2023-05-15",
+        "event": "สอนคณิตศาสตร์ ป.4",
+        "fact_id": "f_subj_old"
+      },
+      {
+        "date": "2026-05-01",
+        "event": "เริ่มปลูกผักสวนครัว มีผักบุ้ง",
+        "fact_id": "f_veg1"
+      },
+      {
+        "date": "2026-05-23",
+        "event": "เพิ่มแปลงพริก",
+        "fact_id": "f_veg2"
+      },
+      {
+        "date": "2026-06-01",
+        "event": "เปลี่ยนไปสอนวิทยาศาสตร์ ป.5",
+        "fact_id": "f_subj_new"
+      },
+      {
+        "date": "2026-06-12",
+        "event": "พานักเรียนไปทัศนศึกษาที่สวนสัตว์ขอนแก่น",
+        "fact_id": "f_trip"
+      },
+      {
+        "date": "2026-07-01",
+        "event": "เพิ่มแปลงมะเขือเทศ",
+        "fact_id": "f_veg3"
+      }
+    ],
+    "repetition_plan": [
+      {
+        "fact_id": "f_subj_old",
+        "planned_mentions": 1,
+        "sessions": [
+          1
+        ]
+      },
+      {
+        "fact_id": "f_subj_new",
+        "planned_mentions": 4,
+        "sessions": [
+          3,
+          3,
+          4,
+          4
+        ]
+      }
+    ],
+    "question_plan": [
+      {
+        "category": "extraction",
+        "question": "ฉันพานักเรียนไปทัศนศึกษาที่ไหน",
+        "answer": "สวนสัตว์ขอนแก่น",
+        "facts": [
+          "f_trip"
+        ],
+        "aliases": [
+          "สวนสัตว์"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "ตอนนี้ฉันปลูกผักกี่อย่าง",
+        "answer": "สามอย่าง",
+        "facts": [
+          "f_veg1",
+          "f_veg2",
+          "f_veg3"
+        ]
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันเปลี่ยนวิชาที่สอนก่อนหรือหลังไปทัศนศึกษา",
+        "answer": "ก่อน",
+        "facts": [
+          "f_subj_new",
+          "f_trip"
+        ]
+      },
+      {
+        "category": "knowledge_update",
+        "question": "ตอนนี้ฉันสอนวิชาอะไร",
+        "answer": "วิทยาศาสตร์",
+        "reject": [
+          "คณิต"
+        ],
+        "facts": [
+          "f_subj_new"
+        ],
+        "aliases": [
+          "วิทยาศาสตร์",
+          "วิทย์"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "ฉันปลูกมะม่วงพันธุ์อะไร",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": []
+      },
+      {
+        "category": "multi_session",
+        "question": "ฉันปลูกผักอะไรบ้าง",
+        "answer": "ผักบุ้ง พริก มะเขือเทศ",
+        "grading_hint": "manual",
+        "facts": [
+          "f_veg1",
+          "f_veg2",
+          "f_veg3"
+        ]
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันเริ่มปลูกพริกก่อนหรือหลังมะเขือเทศ",
+        "answer": "ก่อน",
+        "facts": [
+          "f_veg2",
+          "f_veg3"
+        ]
+      }
+    ]
+  },
+  {
+    "conv_id": "c10",
+    "split": "test",
+    "ku_direction": "old_more",
+    "persona": {
+      "name": "ภูมิ",
+      "age": 45,
+      "job": "วิศวกรโยธา",
+      "notes": "พูดน้อย เป็นกันเอง ชอบตกปลา"
+    },
+    "session_dates": [
+      "2026-02-14",
+      "2026-03-07",
+      "2026-03-28",
+      "2026-04-18"
+    ],
+    "timeline": [
+      {
+        "date": "2025-10-01",
+        "event": "คุมไซต์ก่อสร้างโรงงานที่ระยอง",
+        "fact_id": "f_site_old"
+      },
+      {
+        "date": "2026-02-08",
+        "event": "ตกปลาได้ปลากะพงตัวใหญ่ที่บางปะกง",
+        "fact_id": "f_fish1"
+      },
+      {
+        "date": "2026-03-01",
+        "event": "ซื้อรอกตกปลายี่ห้อชิมาโน่",
+        "fact_id": "f_reel"
+      },
+      {
+        "date": "2026-03-21",
+        "event": "ตกปลาที่เขื่อนศรีนครินทร์",
+        "fact_id": "f_fish2"
+      },
+      {
+        "date": "2026-04-10",
+        "event": "ย้ายไปคุมไซต์ที่สระบุรี",
+        "fact_id": "f_site_new"
+      }
+    ],
+    "repetition_plan": [
+      {
+        "fact_id": "f_site_old",
+        "planned_mentions": 4,
+        "sessions": [
+          1,
+          2,
+          3,
+          3
+        ]
+      },
+      {
+        "fact_id": "f_site_new",
+        "planned_mentions": 1,
+        "sessions": [
+          4
+        ]
+      }
+    ],
+    "question_plan": [
+      {
+        "category": "extraction",
+        "question": "ฉันซื้อรอกตกปลายี่ห้ออะไร",
+        "answer": "ชิมาโน่",
+        "facts": [
+          "f_reel"
+        ],
+        "aliases": [
+          "ชิมาโน่",
+          "ชิมาโน",
+          "Shimano"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "ปีนี้ฉันไปตกปลามากี่ที่",
+        "answer": "สองที่",
+        "facts": [
+          "f_fish1",
+          "f_fish2"
+        ]
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันซื้อรอกก่อนหรือหลังไปตกปลาที่เขื่อน",
+        "answer": "ก่อน",
+        "facts": [
+          "f_reel",
+          "f_fish2"
+        ]
+      },
+      {
+        "category": "knowledge_update",
+        "question": "ตอนนี้ไซต์งานของฉันอยู่จังหวัดอะไร",
+        "answer": "สระบุรี",
+        "reject": [
+          "ระยอง"
+        ],
+        "facts": [
+          "f_site_new"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "ฉันตกปลาได้ปลาอะไรที่เขื่อนรัชชประภา",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": []
+      },
+      {
+        "category": "extraction",
+        "question": "ฉันตกปลาได้ปลาอะไรที่บางปะกง",
+        "answer": "ปลากะพง",
+        "facts": [
+          "f_fish1"
+        ],
+        "aliases": [
+          "ปลากะพง",
+          "กะพง"
+        ]
+      }
+    ]
+  },
+  {
+    "conv_id": "c11",
+    "split": "test",
+    "ku_direction": "new_more",
+    "persona": {
+      "name": "จูน",
+      "age": 27,
+      "job": "พนักงานต้อนรับบนเครื่องบิน",
+      "notes": "ร่าเริง เดินทางบ่อย สะสมแม่เหล็กติดตู้เย็น"
+    },
+    "session_dates": [
+      "2026-09-05",
+      "2026-09-26",
+      "2026-10-17",
+      "2026-11-07"
+    ],
+    "timeline": [
+      {
+        "date": "2024-02-01",
+        "event": "ทำงานกับสายการบินนกแอร์",
+        "fact_id": "f_air_old"
+      },
+      {
+        "date": "2026-08-30",
+        "event": "บินไปโตเกียวซื้อแม่เหล็กมาหนึ่งอัน",
+        "fact_id": "f_mag1"
+      },
+      {
+        "date": "2026-09-19",
+        "event": "บินไปโซลซื้อแม่เหล็กมาอีกอัน",
+        "fact_id": "f_mag2"
+      },
+      {
+        "date": "2026-10-01",
+        "event": "ย้ายไปทำงานกับการบินไทย",
+        "fact_id": "f_air_new"
+      },
+      {
+        "date": "2026-10-12",
+        "event": "ซื้อกระเป๋าเดินทาง Samsonite ใบใหม่",
+        "fact_id": "f_bag"
+      },
+      {
+        "date": "2026-11-01",
+        "event": "บินไปซิดนีย์ซื้อแม่เหล็กอีกอัน",
+        "fact_id": "f_mag3"
+      }
+    ],
+    "repetition_plan": [
+      {
+        "fact_id": "f_air_old",
+        "planned_mentions": 1,
+        "sessions": [
+          1
+        ]
+      },
+      {
+        "fact_id": "f_air_new",
+        "planned_mentions": 3,
+        "sessions": [
+          3,
+          3,
+          4
+        ]
+      }
+    ],
+    "question_plan": [
+      {
+        "category": "extraction",
+        "question": "ฉันซื้อกระเป๋าเดินทางยี่ห้ออะไร",
+        "answer": "Samsonite",
+        "facts": [
+          "f_bag"
+        ],
+        "aliases": [
+          "Samsonite",
+          "แซมโซไนท์"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "ช่วงนี้ฉันซื้อแม่เหล็กติดตู้เย็นมากี่อัน",
+        "answer": "สามอัน",
+        "facts": [
+          "f_mag1",
+          "f_mag2",
+          "f_mag3"
+        ]
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันย้ายสายการบินก่อนหรือหลังไปโซล",
+        "answer": "หลัง",
+        "facts": [
+          "f_air_new",
+          "f_mag2"
+        ]
+      },
+      {
+        "category": "knowledge_update",
+        "question": "ตอนนี้ฉันทำงานกับสายการบินอะไร",
+        "answer": "การบินไทย",
+        "reject": [
+          "นกแอร์"
+        ],
+        "facts": [
+          "f_air_new"
+        ],
+        "aliases": [
+          "การบินไทย",
+          "Thai Airways"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "ฉันซื้อแม่เหล็กอะไรมาจากปารีส",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": []
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันซื้อกระเป๋าใหม่ก่อนหรือหลังบินไปซิดนีย์",
+        "answer": "ก่อน",
+        "facts": [
+          "f_bag",
+          "f_mag3"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "แม่เหล็กที่ฉันซื้อมาช่วงนี้มาจากเมืองอะไรบ้าง",
+        "answer": "โตเกียว โซล ซิดนีย์",
+        "grading_hint": "manual",
+        "facts": [
+          "f_mag1",
+          "f_mag2",
+          "f_mag3"
+        ]
+      }
+    ]
+  },
+  {
+    "conv_id": "c12",
+    "split": "test",
+    "ku_direction": "old_more",
+    "persona": {
+      "name": "ชัย",
+      "age": 63,
+      "job": "ข้าราชการเกษียณ",
+      "notes": "เรียกตัวเองว่าลุง ทำสวนที่ราชบุรี พูดช้าๆ"
+    },
+    "session_dates": [
+      "2026-06-13",
+      "2026-07-04",
+      "2026-07-25",
+      "2026-08-15"
+    ],
+    "timeline": [
+      {
+        "date": "2024-01-01",
+        "event": "ปลูกมะนาวเป็นพืชหลักในสวน",
+        "fact_id": "f_crop_old"
+      },
+      {
+        "date": "2026-06-05",
+        "event": "ซื้อรถไถเดินตามคูโบต้า",
+        "fact_id": "f_tractor"
+      },
+      {
+        "date": "2026-07-02",
+        "event": "ไปตรวจสุขภาพประจำปีที่โรงพยาบาลราชบุรี",
+        "fact_id": "f_checkup"
+      },
+      {
+        "date": "2026-07-15",
+        "event": "รับลูกสุนัขพันธุ์ไทยหลังอานชื่อดำ",
+        "fact_id": "f_dog"
+      },
+      {
+        "date": "2026-08-08",
+        "event": "โค่นมะนาวแล้วเปลี่ยนมาปลูกทุเรียน",
+        "fact_id": "f_crop_new"
+      }
+    ],
+    "repetition_plan": [
+      {
+        "fact_id": "f_crop_old",
+        "planned_mentions": 4,
+        "sessions": [
+          1,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "fact_id": "f_crop_new",
+        "planned_mentions": 1,
+        "sessions": [
+          4
+        ]
+      }
+    ],
+    "question_plan": [
+      {
+        "category": "extraction",
+        "question": "ฉันซื้อรถไถยี่ห้ออะไร",
+        "answer": "คูโบต้า",
+        "facts": [
+          "f_tractor"
+        ],
+        "aliases": [
+          "คูโบต้า",
+          "Kubota"
+        ]
+      },
+      {
+        "category": "extraction",
+        "question": "หมาของฉันชื่ออะไร",
+        "answer": "ดำ",
+        "facts": [
+          "f_dog"
+        ]
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันไปตรวจสุขภาพก่อนหรือหลังรับหมามา",
+        "answer": "ก่อน",
+        "facts": [
+          "f_checkup",
+          "f_dog"
+        ]
+      },
+      {
+        "category": "knowledge_update",
+        "question": "ตอนนี้ฉันปลูกอะไรเป็นหลักในสวน",
+        "answer": "ทุเรียน",
+        "reject": [
+          "มะนาว"
+        ],
+        "facts": [
+          "f_crop_new"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "ฉันขายมะม่วงได้กิโลละเท่าไหร่",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": []
+      },
+      {
+        "category": "multi_session",
+        "question": "ช่วงนี้ฉันซื้อหรือรับอะไรใหม่มาที่สวนบ้าง",
+        "answer": "รถไถคูโบต้า ลูกหมาชื่อดำ และกล้าทุเรียน",
+        "grading_hint": "manual",
+        "facts": [
+          "f_tractor",
+          "f_dog",
+          "f_crop_new"
+        ]
+      }
+    ]
+  },
+  {
+    "conv_id": "c13",
+    "split": "test",
+    "ku_direction": "new_more",
+    "persona": {
+      "name": "เบล",
+      "age": 24,
+      "job": "นักการตลาดออนไลน์",
+      "notes": "กำลังลดน้ำหนัก ชอบคาเฟ่ ใช้คำอังกฤษปน"
+    },
+    "session_dates": [
+      "2026-01-17",
+      "2026-02-07",
+      "2026-02-28",
+      "2026-03-21"
+    ],
+    "timeline": [
+      {
+        "date": "2026-01-01",
+        "event": "น้ำหนัก 62 กิโล",
+        "fact_id": "f_wt_old"
+      },
+      {
+        "date": "2026-01-10",
+        "event": "สมัครคลาสพิลาทิสที่สตูดิโอแถวอารีย์",
+        "fact_id": "f_pilates"
+      },
+      {
+        "date": "2026-01-30",
+        "event": "ไปคาเฟ่แมวที่ทองหล่อ",
+        "fact_id": "f_cafe1"
+      },
+      {
+        "date": "2026-02-14",
+        "event": "ได้เลื่อนตำแหน่งเป็นซีเนียร์",
+        "fact_id": "f_promo"
+      },
+      {
+        "date": "2026-02-20",
+        "event": "ไปคาเฟ่ดอกไม้ที่เอกมัย",
+        "fact_id": "f_cafe2"
+      },
+      {
+        "date": "2026-02-28",
+        "event": "น้ำหนักลดเหลือ 57 กิโล",
+        "fact_id": "f_wt_new"
+      }
+    ],
+    "repetition_plan": [
+      {
+        "fact_id": "f_wt_old",
+        "planned_mentions": 1,
+        "sessions": [
+          1
+        ]
+      },
+      {
+        "fact_id": "f_wt_new",
+        "planned_mentions": 3,
+        "sessions": [
+          3,
+          4,
+          4
+        ]
+      }
+    ],
+    "question_plan": [
+      {
+        "category": "extraction",
+        "question": "ฉันเรียนพิลาทิสที่ย่านไหน",
+        "answer": "อารีย์",
+        "facts": [
+          "f_pilates"
+        ],
+        "aliases": [
+          "อารีย์",
+          "Ari"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "ช่วงนี้ฉันไปคาเฟ่มากี่ร้าน",
+        "answer": "สองร้าน",
+        "facts": [
+          "f_cafe1",
+          "f_cafe2"
+        ]
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันได้เลื่อนตำแหน่งก่อนหรือหลังไปคาเฟ่ดอกไม้",
+        "answer": "ก่อน",
+        "facts": [
+          "f_promo",
+          "f_cafe2"
+        ]
+      },
+      {
+        "category": "knowledge_update",
+        "question": "ตอนนี้ฉันหนักกี่กิโล",
+        "answer": "57",
+        "reject": [
+          "62"
+        ],
+        "facts": [
+          "f_wt_new"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "ฉันเรียนโยคะร้อนกับครูชื่ออะไร",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": []
+      },
+      {
+        "category": "extraction",
+        "question": "ฉันได้เลื่อนตำแหน่งเป็นอะไร",
+        "answer": "ซีเนียร์",
+        "facts": [
+          "f_promo"
+        ],
+        "aliases": [
+          "ซีเนียร์",
+          "senior"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "ฉันไปคาเฟ่แมวที่เชียงใหม่ชื่ออะไร",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": []
+      }
+    ]
+  },
+  {
+    "conv_id": "c14",
+    "split": "test",
+    "ku_direction": "old_more",
+    "persona": {
+      "name": "โอ๊ต",
+      "age": 32,
+      "job": "ช่างภาพงานแต่งงาน",
+      "notes": "พูดกันเอง ลงท้ายครับ มีสตูดิโอเล็กๆ"
+    },
+    "session_dates": [
+      "2026-10-03",
+      "2026-10-24",
+      "2026-11-14"
+    ],
+    "timeline": [
+      {
+        "date": "2025-06-01",
+        "event": "มีสตูดิโออยู่ย่านลาดพร้าว",
+        "fact_id": "f_studio_old"
+      },
+      {
+        "date": "2026-09-27",
+        "event": "ถ่ายงานแต่งที่หัวหิน",
+        "fact_id": "f_wed1"
+      },
+      {
+        "date": "2026-10-10",
+        "event": "ซื้อเลนส์ Sony 85mm f/1.4",
+        "fact_id": "f_lens"
+      },
+      {
+        "date": "2026-10-18",
+        "event": "ถ่ายงานแต่งที่เขาใหญ่",
+        "fact_id": "f_wed2"
+      },
+      {
+        "date": "2026-11-01",
+        "event": "ย้ายสตูดิโอไปอยู่ย่านอารีย์",
+        "fact_id": "f_studio_new"
+      },
+      {
+        "date": "2026-11-08",
+        "event": "ถ่ายงานแต่งที่เชียงใหม่",
+        "fact_id": "f_wed3"
+      }
+    ],
+    "repetition_plan": [
+      {
+        "fact_id": "f_studio_old",
+        "planned_mentions": 3,
+        "sessions": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "fact_id": "f_studio_new",
+        "planned_mentions": 1,
+        "sessions": [
+          3
+        ]
+      }
+    ],
+    "question_plan": [
+      {
+        "category": "extraction",
+        "question": "ฉันซื้อเลนส์อะไรมาใหม่",
+        "answer": "Sony 85mm f/1.4",
+        "facts": [
+          "f_lens"
+        ],
+        "aliases": [
+          "Sony 85mm f/1.4",
+          "85mm",
+          "85 มม.",
+          "85 มิลลิเมตร"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "ช่วงนี้ฉันถ่ายงานแต่งไปกี่งาน",
+        "answer": "สามงาน",
+        "facts": [
+          "f_wed1",
+          "f_wed2",
+          "f_wed3"
+        ]
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันซื้อเลนส์ก่อนหรือหลังถ่ายงานที่เขาใหญ่",
+        "answer": "ก่อน",
+        "facts": [
+          "f_lens",
+          "f_wed2"
+        ]
+      },
+      {
+        "category": "knowledge_update",
+        "question": "ตอนนี้สตูดิโอของฉันอยู่ย่านไหน",
+        "answer": "อารีย์",
+        "reject": [
+          "ลาดพร้าว"
+        ],
+        "facts": [
+          "f_studio_new"
+        ],
+        "aliases": [
+          "อารีย์",
+          "Ari"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "ฉันถ่ายงานแต่งที่ภูเก็ตให้ใคร",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": []
+      },
+      {
+        "category": "temporal",
+        "question": "ฉันย้ายสตูดิโอก่อนหรือหลังถ่ายงานแต่งที่เชียงใหม่",
+        "answer": "ก่อน",
+        "facts": [
+          "f_studio_new",
+          "f_wed3"
+        ]
+      }
+    ]
+  },
+  {
+    "conv_id": "c15",
+    "split": "test",
+    "ku_direction": "new_more",
+    "persona": {
+      "name": "น้ำ",
+      "age": 38,
+      "job": "แม่บ้าน ขายขนมออนไลน์",
+      "notes": "มีลูกสองคน ลงท้ายค่ะ ขายขนมผ่านไลน์"
+    },
+    "session_dates": [
+      "2026-07-18",
+      "2026-08-08",
+      "2026-08-29",
+      "2026-09-19"
+    ],
+    "timeline": [
+      {
+        "date": "2026-03-01",
+        "event": "เมนูขายดีคือบราวนี่",
+        "fact_id": "f_best_old"
+      },
+      {
+        "date": "2026-07-10",
+        "event": "ซื้อเตาอบ Electrolux ใหม่",
+        "fact_id": "f_oven"
+      },
+      {
+        "date": "2026-07-28",
+        "event": "ลูกคนโตแข่งว่ายน้ำได้เหรียญทอง",
+        "fact_id": "f_kid_swim"
+      },
+      {
+        "date": "2026-08-15",
+        "event": "เริ่มขายบานอฟฟี่ แล้วกลายเป็นเมนูขายดีแทน",
+        "fact_id": "f_best_new"
+      },
+      {
+        "date": "2026-08-20",
+        "event": "ลูกคนเล็กเริ่มเรียนเปียโน",
+        "fact_id": "f_kid_piano"
+      },
+      {
+        "date": "2026-09-10",
+        "event": "รับออเดอร์ใหญ่จากงานเลี้ยงบริษัท 200 ชิ้น",
+        "fact_id": "f_order"
+      }
+    ],
+    "repetition_plan": [
+      {
+        "fact_id": "f_best_old",
+        "planned_mentions": 1,
+        "sessions": [
+          1
+        ]
+      },
+      {
+        "fact_id": "f_best_new",
+        "planned_mentions": 4,
+        "sessions": [
+          3,
+          3,
+          4,
+          4
+        ]
+      }
+    ],
+    "question_plan": [
+      {
+        "category": "extraction",
+        "question": "ฉันซื้อเตาอบยี่ห้ออะไร",
+        "answer": "Electrolux",
+        "facts": [
+          "f_oven"
+        ],
+        "aliases": [
+          "Electrolux",
+          "อีเลคโทรลักซ์",
+          "อีเล็กโทรลักซ์"
+        ]
+      },
+      {
+        "category": "multi_session",
+        "question": "ลูกๆ ของฉันช่วงนี้ทำกิจกรรมอะไรกันบ้าง",
+        "answer": "คนโตว่ายน้ำ คนเล็กเรียนเปียโน",
+        "grading_hint": "manual",
+        "facts": [
+          "f_kid_swim",
+          "f_kid_piano"
+        ]
+      },
+      {
+        "category": "temporal",
+        "question": "ลูกคนเล็กเริ่มเรียนเปียโนก่อนหรือหลังลูกคนโตได้เหรียญทอง",
+        "answer": "หลัง",
+        "facts": [
+          "f_kid_piano",
+          "f_kid_swim"
+        ]
+      },
+      {
+        "category": "knowledge_update",
+        "question": "ตอนนี้เมนูขายดีของฉันคืออะไร",
+        "answer": "บานอฟฟี่",
+        "reject": [
+          "บราวนี่"
+        ],
+        "facts": [
+          "f_best_new"
+        ],
+        "aliases": [
+          "บานอฟฟี่",
+          "บานอฟฟี",
+          "Banoffee"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "ฉันเปิดหน้าร้านขนมที่ไหน",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": []
+      },
+      {
+        "category": "extraction",
+        "question": "ฉันได้ออเดอร์งานเลี้ยงบริษัทกี่ชิ้น",
+        "answer": "200",
+        "facts": [
+          "f_order"
+        ]
+      },
+      {
+        "category": "abstention",
+        "question": "ลูกคนโตของฉันแข่งว่ายน้ำได้เหรียญเงินที่ไหน",
+        "answer": "ไม่เคยพูดถึง",
+        "facts": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,1080 @@
+{
+ "conv_id": "v07",
+ "split": "test",
+ "persona": {
+  "name": "หมอก",
+  "age": 52,
+  "job": "คนขับแท็กซี่ในกรุงเทพ",
+  "notes": "พูดเป็นกันเอง ลงท้ายครับ ปลูกกล้วยไม้ขาย มีหลานหนึ่งคน"
+ },
+ "timeline": [
+  {
+   "date": "2016-01-01",
+   "event": "ขับแท็กซี่กะกลางคืน",
+   "fact_id": "f_shift_old"
+  },
+  {
+   "date": "2023-01-01",
+   "event": "ปลูกกล้วยไม้หวายแขวนไว้หน้าบ้าน",
+   "fact_id": "f_orchid"
+  },
+  {
+   "date": "2024-03-01",
+   "event": "ขับแท็กซี่โตโยต้าอัลติส",
+   "fact_id": "f_car"
+  },
+  {
+   "date": "2025-01-01",
+   "event": "ขายกล้วยไม้ที่ตลาดนัดจตุจักรทุกวันเสาร์",
+   "fact_id": "f_market_old"
+  },
+  {
+   "date": "2026-06-03",
+   "event": "โดนใบสั่งฝ่าไฟแดงที่แยกพระราม 4",
+   "fact_id": "f_tk1"
+  },
+  {
+   "date": "2026-06-05",
+   "event": "เพื่อนแท็กซี่ออกรถ BYD ไฟฟ้า",
+   "fact_id": "d_car1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-06-06",
+   "event": "ข้างบ้านปลูกแคทลียา",
+   "fact_id": "d_orchid1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-06-06",
+   "event": "เพื่อนโดนใบสั่งห้าใบในเดือนเดียว",
+   "fact_id": "d_tk1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-06-15",
+   "event": "เปลี่ยนมาขับกะเช้า",
+   "fact_id": "f_shift_new"
+  },
+  {
+   "date": "2026-06-24",
+   "event": "โดนใบสั่งจอดในที่ห้ามจอดหน้าห้าง",
+   "fact_id": "f_tk2"
+  },
+  {
+   "date": "2026-06-25",
+   "event": "เพื่อนกลับไปขับกะดึก",
+   "fact_id": "d_shift",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-06-26",
+   "event": "ลูกชายแนะนำให้ซื้อฮอนด้าซิตี้ (ไม่ได้ซื้อ)",
+   "fact_id": "d_car2",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-06-26",
+   "event": "เพื่อนแท็กซี่ได้เที่ยวไปพัทยา",
+   "fact_id": "d_trap",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-06-27",
+   "event": "พาหลานไปซาฟารีเวิลด์",
+   "fact_id": "f_zoo"
+  },
+  {
+   "date": "2026-07-14",
+   "event": "ไปตัดแว่นใหม่",
+   "fact_id": "f_glasses"
+  },
+  {
+   "date": "2026-07-15",
+   "event": "โดนกล้องจับความเร็วบนทางด่วน",
+   "fact_id": "f_tk3"
+  },
+  {
+   "date": "2026-07-16",
+   "event": "เห็นโฆษณาฟาแลนนอปซิส (ไม่ได้ซื้อ)",
+   "fact_id": "d_orchid2",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-07-17",
+   "event": "มีคนในอู่ใช้มาสด้า 3 ทำแท็กซี่",
+   "fact_id": "d_car3",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-08-02",
+   "event": "ย้ายแผงกล้วยไม้ไปตลาดสนามหลวง 2",
+   "fact_id": "f_market_new"
+  },
+  {
+   "date": "2026-08-05",
+   "event": "หลานเพื่อนบ้านโดนใบสั่งสี่ใบ",
+   "fact_id": "d_tk2",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-08-08",
+   "event": "ป้าแผงข้างๆ ชวนปลูกแวนด้า",
+   "fact_id": "d_orchid3",
+   "kind": "decoy"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_car",
+   "planned_mentions": 3,
+   "sessions": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_orchid",
+   "planned_mentions": 3,
+   "sessions": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_tk1",
+   "planned_mentions": 2,
+   "sessions": [
+    1,
+    2
+   ]
+  },
+  {
+   "fact_id": "f_tk2",
+   "planned_mentions": 2,
+   "sessions": [
+    2,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_tk3",
+   "planned_mentions": 2,
+   "sessions": [
+    3,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_shift_old",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_shift_new",
+   "planned_mentions": 4,
+   "sessions": [
+    2,
+    3,
+    4,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_market_old",
+   "planned_mentions": 4,
+   "sessions": [
+    1,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_market_new",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "f_zoo",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "f_glasses",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_car1",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_car2",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_car3",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_orchid1",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_orchid2",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_orchid3",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_tk1",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_tk2",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_shift",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_trap",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  }
+ ],
+ "ku_direction": "mixed",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-06-07",
+   "turns": [
+    {
+     "turn_id": "v07_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "สวัสดีครับ วันนี้วันอาทิตย์ ผมพักรถอยู่บ้านเลยมาลองคุยดู",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v07_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับคุณหมอก ยินดีครับ วันนี้มีอะไรให้ช่วยไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v07_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "ผมขับแท็กซี่กะกลางคืนครับ ออกรถสี่ทุ่ม เลิกหกโมงเช้า ทำแบบนี้มาเกือบสิบปีแล้ว",
+     "facts": [
+      "f_shift_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "ขับรถช่วงดึกนานๆ ต้องระวังเรื่องง่วงครับ พักสายตาทุกสองชั่วโมงจะช่วยได้มากครับ",
+     "facts": [
+      "f_shift_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "ช่วงนี้อัลติสที่ผมขับอยู่แอร์เริ่มไม่ค่อยเย็น ผู้โดยสารบ่นกันหลายคน",
+     "facts": [
+      "f_car"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "อัลติสที่ใช้ทำแท็กซี่ส่วนใหญ่ต้องเติมน้ำยาแอร์ทุกปีครับ ลองให้ช่างเช็กรอยรั่วด้วยครับ",
+     "facts": [
+      "f_car"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "แถมเมื่อวันพุธโดนใบสั่งฝ่าไฟแดงที่แยกพระราม 4 อีก กล้องจับได้ชัดเลย",
+     "facts": [
+      "f_tk1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "ใบสั่งจากกล้องจ่ายออนไลน์ได้ครับ ถ้าจ่ายภายในกำหนดจะไม่โดนค่าปรับเพิ่มครับ",
+     "facts": [
+      "f_tk1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "กลับถึงบ้านก็หายเหนื่อย ได้รดน้ำกล้วยไม้หวายที่แขวนไว้ใต้ชายคา ออกดอกสีม่วงเต็มเลย",
+     "facts": [
+      "f_orchid"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "หวายชอบแสงรำไรและความชื้นสูงครับ รดน้ำช่วงสายแล้วให้ลมพัดผ่านจะไม่เน่าครับ",
+     "facts": [
+      "f_orchid"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "ทุกวันเสาร์ผมเอากล้วยไม้ไปตั้งแผงขายที่ตลาดนัดจตุจักรด้วยครับ ได้เงินเสริมดี",
+     "facts": [
+      "f_market_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "ขายต้นไม้ที่ตลาดนัดใหญ่คนเดินเยอะครับ ลองติดป้ายชื่อพันธุ์กับวิธีดูแลไว้จะขายง่ายขึ้นครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "เพื่อนแท็กซี่ด้วยกันเพิ่งออกรถใหม่ เป็นแท็กซี่รุ่น BYD ไฟฟ้า บอกว่ารุ่นนี้ประหยัดค่าน้ำมันสุด",
+     "facts": [
+      "d_car1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "รถไฟฟ้าค่าพลังงานถูกกว่าจริงครับ แต่ต้องวางแผนเรื่องจุดชาร์จให้ดีครับ",
+     "facts": [
+      "d_car1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s1_t14",
+     "idx": 14,
+     "speaker": "user",
+     "text": "ข้างบ้านผมปลูกกล้วยไม้พันธุ์แคทลียา ดอกใหญ่หอมกว่าของผมอีก",
+     "facts": [
+      "d_orchid1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s1_t15",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "แคทลียาดอกใหญ่และหอมจริงครับ แต่ต้องการแดดมากกว่าและออกดอกปีละไม่กี่ครั้งครับ",
+     "facts": [
+      "d_orchid1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s1_t16",
+     "idx": 16,
+     "speaker": "user",
+     "text": "เพื่อนอีกคนโดนใบสั่งไปห้าใบในเดือนเดียว เจอกล้องทั่วกรุงเทพ",
+     "facts": [
+      "d_tk1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s1_t17",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "ช่วงนี้กล้องตรวจจับมีหลายจุดครับ ลองใช้แอปแผนที่ที่เตือนตำแหน่งกล้องช่วยได้ครับ",
+     "facts": [
+      "d_tk1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s1_t18",
+     "idx": 18,
+     "speaker": "user",
+     "text": "โอเคครับ ผมไปนอนพักก่อน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v07_s1_t19",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "พักผ่อนให้เต็มที่นะครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-06-28",
+   "turns": [
+    {
+     "turn_id": "v07_s2_t00",
+     "idx": 20,
+     "speaker": "user",
+     "text": "สวัสดีครับ วันนี้หยุดอีกแล้ว",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v07_s2_t01",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "สวัสดีครับคุณหมอก วันหยุดได้ทำอะไรบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v07_s2_t02",
+     "idx": 22,
+     "speaker": "user",
+     "text": "ตั้งแต่วันจันทร์ที่ 15 ผมเปลี่ยนมาขับกะเช้าแล้วครับ ออกรถตีห้า เลิกบ่ายสาม",
+     "facts": [
+      "f_shift_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s2_t03",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "เปลี่ยนเวลานอนช่วงแรกอาจปรับตัวยากนิดหน่อยครับ พยายามเข้านอนเวลาเดิมทุกวันจะช่วยได้ครับ",
+     "facts": [
+      "f_shift_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s2_t04",
+     "idx": 24,
+     "speaker": "user",
+     "text": "เมื่อวานพาหลานไปเที่ยวซาฟารีเวิลด์มา เขาชอบยีราฟมาก ให้อาหารยีราฟไม่ยอมเลิก",
+     "facts": [
+      "f_zoo"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s2_t05",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "เด็กส่วนใหญ่ชอบให้อาหารสัตว์ครับ เป็นความทรงจำที่ดีของหลานแน่นอนครับ",
+     "facts": [
+      "f_zoo"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s2_t06",
+     "idx": 26,
+     "speaker": "user",
+     "text": "วันพุธที่ผ่านมาโดนใบสั่งอีกใบ จอดรับผู้โดยสารในที่ห้ามจอดหน้าห้าง",
+     "facts": [
+      "f_tk2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s2_t07",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "หน้าห้างใหญ่มักมีจุดจอดรับส่งของแท็กซี่โดยเฉพาะครับ ลองใช้จุดนั้นจะปลอดภัยกว่าครับ",
+     "facts": [
+      "f_tk2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s2_t08",
+     "idx": 28,
+     "speaker": "user",
+     "text": "ส่วนใบสั่งฝ่าไฟแดงที่พระราม 4 ผมไปจ่ายที่โรงพักแล้ว ห้าร้อยบาท",
+     "facts": [
+      "f_tk1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s2_t09",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "จ่ายเรียบร้อยก็หมดห่วงครับ เก็บใบเสร็จไว้เผื่อมีปัญหาตอนต่อภาษีครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s2_t10",
+     "idx": 30,
+     "speaker": "user",
+     "text": "ไปเที่ยวก็ใช้อัลติสคันนี้แหละ เบาะหลังกว้างพอให้หลานนอนหลับมาตลอดทาง",
+     "facts": [
+      "f_car"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s2_t11",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "รถเก๋งขนาดกลางนั่งสบายสำหรับเด็กครับ อย่าลืมใช้คาร์ซีทหรือคาดเข็มขัดให้หลานด้วยครับ",
+     "facts": [
+      "f_car"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s2_t12",
+     "idx": 32,
+     "speaker": "user",
+     "text": "เสาร์หน้าจะเอากล้วยไม้ไปตั้งแผงที่จตุจักรเหมือนเดิม",
+     "facts": [
+      "f_market_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s2_t13",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "ช่วงหน้าฝนลูกค้ามักชอบซื้อต้นไม้ครับ ลองเตรียมต้นที่ออกดอกแล้วไปเยอะๆ ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s2_t14",
+     "idx": 34,
+     "speaker": "user",
+     "text": "ลูกชายบอกว่าถ้าจะเปลี่ยนรถ แท็กซี่รุ่นที่ควรซื้อคือฮอนด้าซิตี้ ประหยัดกว่า แต่ผมยังไม่เปลี่ยนหรอก",
+     "facts": [
+      "d_car2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s2_t15",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "ถ้ารถคันเดิมยังวิ่งดีอยู่ ยังไม่ต้องรีบเปลี่ยนครับ ค่อยเก็บเงินไว้ก่อนก็ได้ครับ",
+     "facts": [
+      "d_car2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s2_t16",
+     "idx": 36,
+     "speaker": "user",
+     "text": "เพื่อนอีกคนกลับไปขับแท็กซี่กะดึกแทน บอกว่าถนนโล่งกว่า",
+     "facts": [
+      "d_shift"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s2_t17",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "แต่ละช่วงเวลามีข้อดีต่างกันครับ ขึ้นกับว่าใครพักผ่อนได้ดีแค่ไหนครับ",
+     "facts": [
+      "d_shift"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s2_t18",
+     "idx": 38,
+     "speaker": "user",
+     "text": "เพื่อนแท็กซี่อีกคนได้เที่ยวยาวไปส่งผู้โดยสารที่พัทยา ได้ค่าโดยสารสองพันกว่าบาท ผมอิจฉาเลย",
+     "facts": [
+      "d_trap"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s2_t19",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "เที่ยวยาวแบบนั้นได้ทีเดียวคุ้มครับ แต่ต้องคิดค่าน้ำมันกับเวลาตีรถเปล่ากลับด้วยครับ",
+     "facts": [
+      "d_trap"
+     ],
+     "filler": false
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-07-19",
+   "turns": [
+    {
+     "turn_id": "v07_s3_t00",
+     "idx": 40,
+     "speaker": "user",
+     "text": "สวัสดีครับ ช่วงนี้ฝนตกทุกวัน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v07_s3_t01",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "สวัสดีครับคุณหมอก ขับรถหน้าฝนระวังถนนลื่นด้วยนะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v07_s3_t02",
+     "idx": 42,
+     "speaker": "user",
+     "text": "วันพุธที่ 15 โดนกล้องจับความเร็วบนทางด่วน ใบสั่งส่งมาถึงบ้านเมื่อวานนี้เอง",
+     "facts": [
+      "f_tk3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s3_t03",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "ทางด่วนช่วงทางตรงมีกล้องจับความเร็วหลายจุดครับ ลองตั้งครูสคอนโทรลไว้จะช่วยคุมความเร็วได้ครับ",
+     "facts": [
+      "f_tk3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s3_t04",
+     "idx": 44,
+     "speaker": "user",
+     "text": "ใบสั่งจอดหน้าห้างก็เพิ่งไปจ่ายออนไลน์เมื่อวันจันทร์",
+     "facts": [
+      "f_tk2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s3_t05",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "จ่ายออนไลน์สะดวกดีครับ ตรวจดูว่าระบบขึ้นสถานะชำระแล้วด้วยนะครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s3_t06",
+     "idx": 46,
+     "speaker": "user",
+     "text": "วันอังคารไปตัดแว่นใหม่มา ช่วงหลังมองป้ายทางด่วนไม่ค่อยชัด",
+     "facts": [
+      "f_glasses"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s3_t07",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "ดีแล้วครับ สายตาสำคัญมากสำหรับคนขับรถ ควรตรวจตาทุกปีครับ",
+     "facts": [
+      "f_glasses"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s3_t08",
+     "idx": 48,
+     "speaker": "user",
+     "text": "ขับกะเช้าดีตรงที่ได้กลับไปกินข้าวเย็นกับหลานทุกวัน",
+     "facts": [
+      "f_shift_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s3_t09",
+     "idx": 49,
+     "speaker": "assistant",
+     "text": "ได้อยู่กับครอบครัวเป็นข้อดีที่หาไม่ได้ง่ายๆ ครับ",
+     "facts": [
+      "f_shift_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s3_t10",
+     "idx": 50,
+     "speaker": "user",
+     "text": "หวายที่แขวนไว้ออกช่อพร้อมกันเป็นสิบช่อ ฝนตกบ่อยดอกก็ยิ่งบาน",
+     "facts": [
+      "f_orchid"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s3_t11",
+     "idx": 51,
+     "speaker": "assistant",
+     "text": "ช่วงฝนชุกต้องระวังโรคเน่าครับ ถ้าเห็นจุดดำที่ใบให้ตัดทิ้งทันทีครับ",
+     "facts": [
+      "f_orchid"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s3_t12",
+     "idx": 52,
+     "speaker": "user",
+     "text": "ช่อสวยๆ จะเก็บไว้ขายที่แผงจตุจักรเสาร์หน้า",
+     "facts": [
+      "f_market_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s3_t13",
+     "idx": 53,
+     "speaker": "assistant",
+     "text": "ตัดช่อตอนดอกบานได้ประมาณสองในสามจะอยู่ได้นานครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s3_t14",
+     "idx": 54,
+     "speaker": "user",
+     "text": "ลูกค้าประจำที่จตุจักรชอบมาเหมาทีละห้าต้น ผมเลยต้องเตรียมเยอะ",
+     "facts": [
+      "f_market_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s3_t15",
+     "idx": 55,
+     "speaker": "assistant",
+     "text": "มีลูกค้าประจำแบบนี้ดีมากครับ ลองจดเบอร์ไว้แจ้งตอนมีต้นสวยๆ ใหม่ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s3_t16",
+     "idx": 56,
+     "speaker": "user",
+     "text": "มีโฆษณาในเฟซบุ๊กขายกล้วยไม้พันธุ์ฟาแลนนอปซิสราคาถูกมาก ผมเกือบสั่งแต่สุดท้ายไม่ได้ซื้อ",
+     "facts": [
+      "d_orchid2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s3_t17",
+     "idx": 57,
+     "speaker": "assistant",
+     "text": "ฟาแลนนอปซิสนิยมเลี้ยงในบ้านครับ แต่ซื้อออนไลน์ราคาถูกเกินไปควรระวังต้นไม่สมบูรณ์ครับ",
+     "facts": [
+      "d_orchid2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s3_t18",
+     "idx": 58,
+     "speaker": "user",
+     "text": "ในอู่มีคนเอาแท็กซี่รุ่นมาสด้า 3 มาวิ่ง ผมว่าแปลกดี ไม่ค่อยเห็น",
+     "facts": [
+      "d_car3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s3_t19",
+     "idx": 59,
+     "speaker": "assistant",
+     "text": "รุ่นนี้ไม่ค่อยนิยมทำแท็กซี่จริงครับ อะไหล่อาจหายากกว่ารุ่นยอดนิยมครับ",
+     "facts": [
+      "d_car3"
+     ],
+     "filler": false
+    }
+   ]
+  },
+  {
+   "session_id": 4,
+   "date": "2026-08-09",
+   "turns": [
+    {
+     "turn_id": "v07_s4_t00",
+     "idx": 60,
+     "speaker": "user",
+     "text": "สวัสดีครับ วันนี้อากาศดี",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v07_s4_t01",
+     "idx": 61,
+     "speaker": "assistant",
+     "text": "สวัสดีครับคุณหมอก ช่วงนี้เป็นยังไงบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v07_s4_t02",
+     "idx": 62,
+     "speaker": "user",
+     "text": "อาทิตย์ที่แล้วผมย้ายไปตั้งแผงกล้วยไม้ที่ตลาดสนามหลวง 2 แล้วครับ ค่าแผงถูกกว่า ใกล้บ้านด้วย",
+     "facts": [
+      "f_market_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s4_t03",
+     "idx": 63,
+     "speaker": "assistant",
+     "text": "ตลาดต้นไม้ที่นั่นคนรักต้นไม้ไปเดินกันเยอะครับ น่าจะขายดีครับ",
+     "facts": [
+      "f_market_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s4_t04",
+     "idx": 64,
+     "speaker": "user",
+     "text": "ใบสั่งทางด่วนยังไม่ได้จ่ายเลย ต้องรีบก่อนเลยกำหนด",
+     "facts": [
+      "f_tk3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s4_t05",
+     "idx": 65,
+     "speaker": "assistant",
+     "text": "ลองตั้งเตือนในมือถือไว้ครับ จะได้ไม่ลืมจ่ายก่อนครบกำหนดครับ",
+     "facts": [
+      "f_tk3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s4_t06",
+     "idx": 66,
+     "speaker": "user",
+     "text": "อัลติสเพิ่งเข้าเช็กระยะครบสามแสนโล ช่างบอกเครื่องยังดี วิ่งได้อีกหลายปี",
+     "facts": [
+      "f_car"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s4_t07",
+     "idx": 67,
+     "speaker": "assistant",
+     "text": "เครื่องโตโยต้ารุ่นนี้ทนมากครับ ถ้าเปลี่ยนถ่ายน้ำมันตามระยะจะใช้ได้อีกนานครับ",
+     "facts": [
+      "f_car"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s4_t08",
+     "idx": 68,
+     "speaker": "user",
+     "text": "ขับกะเช้ามาเกือบสองเดือนแล้ว ร่างกายปรับตัวได้ ไม่ง่วงเหมือนก่อน",
+     "facts": [
+      "f_shift_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s4_t09",
+     "idx": 69,
+     "speaker": "assistant",
+     "text": "ดีใจด้วยครับ การนอนเป็นเวลาช่วยให้สุขภาพดีขึ้นมากครับ",
+     "facts": [
+      "f_shift_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s4_t10",
+     "idx": 70,
+     "speaker": "user",
+     "text": "หวายช่อยาวขายได้ช่อละร้อย ลูกค้าชมว่าสีสวย",
+     "facts": [
+      "f_orchid"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s4_t11",
+     "idx": 71,
+     "speaker": "assistant",
+     "text": "ราคาดีครับ ถ้าขยายพันธุ์ด้วยการแยกกอเองจะได้ต้นเพิ่มโดยไม่ต้องซื้อครับ",
+     "facts": [
+      "f_orchid"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s4_t12",
+     "idx": 72,
+     "speaker": "user",
+     "text": "เช้านี้ขับกะเช้าได้ผู้โดยสารไปสนามบินสุวรรณภูมิตั้งแต่เที่ยวแรก",
+     "facts": [
+      "f_shift_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s4_t13",
+     "idx": 73,
+     "speaker": "assistant",
+     "text": "ได้เที่ยวสนามบินตั้งแต่เที่ยวแรกถือว่าเริ่มวันได้ดีครับ",
+     "facts": [
+      "f_shift_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s4_t14",
+     "idx": 74,
+     "speaker": "user",
+     "text": "ป้าแผงข้างๆ บอกว่าปลูกกล้วยไม้พันธุ์แวนด้าง่ายกว่า ชวนให้ผมเปลี่ยนมาปลูกแบบเขา",
+     "facts": [
+      "d_orchid3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s4_t15",
+     "idx": 75,
+     "speaker": "assistant",
+     "text": "แวนด้ารากอากาศยาวและชอบแดดครับ ถ้าที่บ้านแดดไม่พอ ปลูกแบบเดิมก็ดีอยู่แล้วครับ",
+     "facts": [
+      "d_orchid3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s4_t16",
+     "idx": 76,
+     "speaker": "user",
+     "text": "หลานชายเพื่อนบ้านโดนใบสั่งไปสี่ใบในเดือนเดียว พ่อเขาโกรธมาก",
+     "facts": [
+      "d_tk2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s4_t17",
+     "idx": 77,
+     "speaker": "assistant",
+     "text": "วัยรุ่นขับรถใหม่ๆ มักโดนบ่อยครับ ลองให้เขาเรียนขับขี่ปลอดภัยเพิ่มก็ดีครับ",
+     "facts": [
+      "d_tk2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v07_s4_t18",
+     "idx": 78,
+     "speaker": "user",
+     "text": "ขอบคุณครับ ไปเตรียมกล้วยไม้ก่อน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v07_s4_t19",
+     "idx": 79,
+     "speaker": "assistant",
+     "text": "ได้เลยครับ ขอให้ขายดีนะครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  }
+ ]
+}

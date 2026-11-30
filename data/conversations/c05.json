@@ -1,0 +1,630 @@
+{
+ "conv_id": "c05",
+ "split": "test",
+ "persona": {
+  "name": "มิ้นท์",
+  "age": 30,
+  "job": "พยาบาล",
+  "notes": "ทำงานเป็นกะ ชอบดูซีรีส์เกาหลี เลี้ยงกระต่าย"
+ },
+ "timeline": [
+  {
+   "date": "2024-05-01",
+   "event": "ทำงานแผนกฉุกเฉิน",
+   "fact_id": "f_dept_old"
+  },
+  {
+   "date": "2026-03-28",
+   "event": "รับกระต่ายชื่อโมจิ",
+   "fact_id": "f_rabbit1"
+  },
+  {
+   "date": "2026-04-18",
+   "event": "สอบใบอนุญาตขับรถมอเตอร์ไซค์ผ่าน",
+   "fact_id": "f_license"
+  },
+  {
+   "date": "2026-05-01",
+   "event": "ย้ายไปแผนกไอซียู",
+   "fact_id": "f_dept_new"
+  },
+  {
+   "date": "2026-05-10",
+   "event": "รับกระต่ายตัวที่สองชื่อถั่วแดง",
+   "fact_id": "f_rabbit2"
+  },
+  {
+   "date": "2026-05-30",
+   "event": "ไปคอนเสิร์ตวงเกาหลีที่อิมแพ็ค",
+   "fact_id": "f_concert"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_dept_old",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_dept_new",
+   "planned_mentions": 4,
+   "sessions": [
+    3,
+    3,
+    4,
+    4
+   ]
+  }
+ ],
+ "ku_direction": "new_more",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-04-04",
+   "turns": [
+    {
+     "turn_id": "c05_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ เพิ่งลงเวรดึกมา นอนไม่หลับเลย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ลงเวรดึกแล้วนอนยากเป็นเรื่องปกติครับ ลองปิดม่านให้มืดและงดมือถือก่อนนอนดูครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "เมื่อคืนที่แผนกฉุกเฉินคนไข้อุบัติเหตุเข้ามาไม่หยุดเลยค่ะ วิ่งทั้งคืน",
+     "facts": [
+      "f_dept_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "งานห้องฉุกเฉินหนักทั้งกายและใจครับ หลังลงเวรให้เวลาตัวเองได้พักจริงๆ นะครับ",
+     "facts": [
+      "f_dept_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "กลับมาบ้านเจอโมจิ กระต่ายที่เพิ่งรับมาเมื่อสัปดาห์ก่อน นอนรออยู่ หายเหนื่อยเลยค่ะ",
+     "facts": [
+      "f_rabbit1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "กระต่ายเป็นเพื่อนที่ดีครับ ช่วงแรกควรให้หญ้าทิโมธีเป็นอาหารหลักและมีน้ำสะอาดตลอดครับ",
+     "facts": [
+      "f_rabbit1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "ซีรีส์เกาหลีเรื่องหมอที่กำลังดูอยู่ ฉากโรงพยาบาลไม่ค่อยสมจริงเลยค่ะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "ซีรีส์มักย่อเหตุการณ์ให้ดราม่าครับ คนที่ทำงานจริงดูแล้วคงขำบางฉากครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "ใช่ค่ะ หมอในเรื่องว่างไปเดตทุกวันเลย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "คงเป็นโลกในฝันของคนทำงานโรงพยาบาลครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "ที่โรงพยาบาลมีแมวจรตัวส้มชื่อเจ้าขนุน พยาบาลแอบเอาข้าวให้กินทุกเวร",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "แมวจรในโรงพยาบาลมักเป็นขวัญใจเจ้าหน้าที่ครับ ถ้าได้ทำหมันและฉีดวัคซีนด้วยจะดีมากครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "มีมื้อเช้าที่ช่วยให้นอนหลับง่ายหลังเวรดึกไหมคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "กินมื้อเบาๆ อย่างโยเกิร์ตกับกล้วย และเลี่ยงกาแฟหลังเลิกเวรครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s1_t14",
+     "idx": 14,
+     "speaker": "user",
+     "text": "โอเคค่ะ ไปนอนก่อนนะคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s1_t15",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "หลับฝันดีครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-04-25",
+   "turns": [
+    {
+     "turn_id": "c05_s2_t00",
+     "idx": 16,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ วันนี้หยุดพอดี",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s2_t01",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ วันหยุดทำอะไรบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s2_t02",
+     "idx": 18,
+     "speaker": "user",
+     "text": "เมื่อวันเสาร์ที่แล้วไปสอบใบขับขี่มอเตอร์ไซค์มาค่ะ ผ่านรอบเดียว ดีใจมาก",
+     "facts": [
+      "f_license"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s2_t03",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ ขับใหม่ๆ ควรใส่หมวกกันน็อกเต็มใบและเลี่ยงถนนใหญ่ช่วงเร่งด่วนก่อนครับ",
+     "facts": [
+      "f_license"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s2_t04",
+     "idx": 20,
+     "speaker": "user",
+     "text": "จะได้ขี่ไปทำงานเอง ไม่ต้องรอวินตอนเลิกเวรดึก",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s2_t05",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "สะดวกขึ้นเยอะครับ ตอนกลางคืนเปิดไฟหน้าและใส่เสื้อสะท้อนแสงด้วยจะปลอดภัยขึ้นครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s2_t06",
+     "idx": 22,
+     "speaker": "user",
+     "text": "ควรซื้อสกู๊ตเตอร์รุ่นไหนดีคะ สูงร้อยห้าสิบห้าเอง",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s2_t07",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "ลองไปนั่งรุ่นที่เบาะต่ำและน้ำหนักเบาที่ศูนย์ก่อนครับ ให้เท้าแตะพื้นได้เต็มจะมั่นใจกว่าครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s2_t08",
+     "idx": 24,
+     "speaker": "user",
+     "text": "เดือนหน้ามีวงเกาหลีมาเล่นที่ราชมังคลา แต่บัตรหมดในห้านาทีเลยค่ะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s2_t09",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "บัตรคอนเสิร์ตเกาหลีขายหมดไวมากครับ ลองติดตามรอบเปิดขายเพิ่มจากผู้จัดโดยตรงครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s2_t10",
+     "idx": 26,
+     "speaker": "user",
+     "text": "ไม่ซื้อจากคนขายต่อแน่นอนค่ะ กลัวโดนโกง",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s2_t11",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "ดีแล้วครับ บัตรมือสองมีความเสี่ยงสูงครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s2_t12",
+     "idx": 28,
+     "speaker": "user",
+     "text": "เวรเดือนหน้ายังไม่ออกเลย วางแผนอะไรไม่ได้",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s2_t13",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "ลองจดวันที่อยากหยุดไว้ก่อน พอตารางออกจะได้ขอแลกเวรได้ทันครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s2_t14",
+     "idx": 30,
+     "speaker": "user",
+     "text": "ไปขี่รถเล่นรอบหมู่บ้านก่อนนะคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s2_t15",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "ขี่ระวังๆ นะครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-05-16",
+   "turns": [
+    {
+     "turn_id": "c05_s3_t00",
+     "idx": 32,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ เดือนนี้ชีวิตเปลี่ยนเยอะเลย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s3_t01",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ เปลี่ยนยังไงบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s3_t02",
+     "idx": 34,
+     "speaker": "user",
+     "text": "ย้ายมาอยู่ไอซียูตั้งแต่ต้นเดือนค่ะ คนไข้น้อยลงแต่ต้องเฝ้าละเอียดมาก",
+     "facts": [
+      "f_dept_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s3_t03",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "งานไอซียูต้องใช้ความละเอียดสูงครับ ช่วงแรกอาจเหนื่อยกับการเรียนรู้เครื่องมือใหม่ๆ ครับ",
+     "facts": [
+      "f_dept_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s3_t04",
+     "idx": 36,
+     "speaker": "user",
+     "text": "เครื่องช่วยหายใจมีหลายโหมดมาก จดไม่ทันเลยค่ะ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s3_t05",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "ลองทำการ์ดสรุปโหมดหลักๆ ใส่กระเป๋าไว้ครับ ทบทวนตอนว่างจะจำได้เร็วขึ้นครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s3_t06",
+     "idx": 38,
+     "speaker": "user",
+     "text": "อีกเรื่องคือรับกระต่ายตัวใหม่มาเมื่อวันอาทิตย์ที่แล้ว ชื่อถั่วแดง ขนสีน้ำตาลแดงตามชื่อเลย",
+     "facts": [
+      "f_rabbit2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s3_t07",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "ตั้งชื่อน่ารักครับ ช่วงแรกแยกคอกไว้ก่อน แล้วค่อยให้ทำความรู้จักกับตัวเดิมทีละน้อยครับ",
+     "facts": [
+      "f_rabbit2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s3_t08",
+     "idx": 40,
+     "speaker": "user",
+     "text": "ตอนนี้ขี่มอเตอร์ไซค์ไปทำงานทุกวันแล้วค่ะ ประหยัดเวลาไปเยอะ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s3_t09",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "ดีครับ อย่าลืมเช็กลมยางและเบรกทุกสัปดาห์นะครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s3_t10",
+     "idx": 42,
+     "speaker": "user",
+     "text": "เวรที่ไอซียูยาวสิบสองชั่วโมง กลับบ้านมาแทบไม่มีแรงเล่นกับกระต่าย",
+     "facts": [
+      "f_dept_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s3_t11",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "เวรยาวแบบนี้ลองจัดวันหยุดให้ได้พักติดกันสองวัน และกินอาหารที่มีโปรตีนพอระหว่างเวรครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s3_t12",
+     "idx": 44,
+     "speaker": "user",
+     "text": "ช่วงนี้มีซีรีส์เกาหลีเรื่องไหนน่าดูคะ ขอแนวตลกๆ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s3_t13",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "ลองหาแนวโรแมนติกคอมเมดี้ที่ตอนไม่ยาวมากครับ ดูพักสมองหลังเวรได้พอดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s3_t14",
+     "idx": 46,
+     "speaker": "user",
+     "text": "โอเคค่ะ ขอบคุณค่ะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s3_t15",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "ดูแลตัวเองด้วยนะครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 4,
+   "date": "2026-06-06",
+   "turns": [
+    {
+     "turn_id": "c05_s4_t00",
+     "idx": 48,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ เสียงยังแหบอยู่เลย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s4_t01",
+     "idx": 49,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ เป็นอะไรมาครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s4_t02",
+     "idx": 50,
+     "speaker": "user",
+     "text": "ไปกรี๊ดในคอนเสิร์ตวงเกาหลีที่อิมแพ็คมาเมื่อวันเสาร์ที่แล้วค่ะ สนุกมาก",
+     "facts": [
+      "f_concert"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s4_t03",
+     "idx": 51,
+     "speaker": "assistant",
+     "text": "ฟังดูสนุกมากครับ ดื่มน้ำอุ่นเยอะๆ และพักเสียงสักสองสามวันนะครับ",
+     "facts": [
+      "f_concert"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s4_t04",
+     "idx": 52,
+     "speaker": "user",
+     "text": "โชคดีที่ไอซียูให้แลกเวรได้ ไม่อย่างนั้นคงไม่ได้ไป",
+     "facts": [
+      "f_dept_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s4_t05",
+     "idx": 53,
+     "speaker": "assistant",
+     "text": "ดีครับที่ทีมช่วยกันยืดหยุ่น ได้พักใจบ้างจะทำงานต่อได้ดีขึ้นครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s4_t06",
+     "idx": 54,
+     "speaker": "user",
+     "text": "ขากลับรถติดมากค่ะ กว่าจะถึงบ้านก็ตีหนึ่ง",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s4_t07",
+     "idx": 55,
+     "speaker": "assistant",
+     "text": "คอนเสิร์ตใหญ่รถติดเป็นปกติครับ ครั้งหน้าลองรอให้คนซาสักครึ่งชั่วโมงก่อนออกครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s4_t08",
+     "idx": 56,
+     "speaker": "user",
+     "text": "เดือนหน้าจะขอลาไปเที่ยวทะเลกับเพื่อนพยาบาลด้วยกัน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s4_t09",
+     "idx": 57,
+     "speaker": "assistant",
+     "text": "ดีครับ ลองหาที่ใกล้ๆ ที่เดินทางไม่เกินสามชั่วโมง จะได้พักเต็มที่ครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s4_t10",
+     "idx": 58,
+     "speaker": "user",
+     "text": "เพื่อนในทีมไอซียูอยากไปหัวหิน ส่วนฉันอยากไปเกาะล้าน",
+     "facts": [
+      "f_dept_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s4_t11",
+     "idx": 59,
+     "speaker": "assistant",
+     "text": "ถ้ามีเวลาน้อยเกาะล้านไปกลับได้ในวันเดียวครับ ส่วนหัวหินเหมาะกับพักค้างสบายๆ ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c05_s4_t12",
+     "idx": 60,
+     "speaker": "user",
+     "text": "เดี๋ยวลองโหวตกันดูค่ะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s4_t13",
+     "idx": 61,
+     "speaker": "assistant",
+     "text": "ขอให้ได้ที่ถูกใจทุกคนนะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s4_t14",
+     "idx": 62,
+     "speaker": "user",
+     "text": "ไปนอนก่อนนะคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c05_s4_t15",
+     "idx": 63,
+     "speaker": "assistant",
+     "text": "หลับฝันดีครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  }
+ ]
+}

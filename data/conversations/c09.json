@@ -1,0 +1,564 @@
+{
+ "conv_id": "c09",
+ "split": "test",
+ "persona": {
+  "name": "ฝน",
+  "age": 35,
+  "job": "ครูประถมในขอนแก่น",
+  "notes": "อบอุ่น ลงท้ายค่ะ ชอบปลูกผัก"
+ },
+ "timeline": [
+  {
+   "date": "2023-05-15",
+   "event": "สอนคณิตศาสตร์ ป.4",
+   "fact_id": "f_subj_old"
+  },
+  {
+   "date": "2026-05-01",
+   "event": "เริ่มปลูกผักสวนครัว มีผักบุ้ง",
+   "fact_id": "f_veg1"
+  },
+  {
+   "date": "2026-05-23",
+   "event": "เพิ่มแปลงพริก",
+   "fact_id": "f_veg2"
+  },
+  {
+   "date": "2026-06-01",
+   "event": "เปลี่ยนไปสอนวิทยาศาสตร์ ป.5",
+   "fact_id": "f_subj_new"
+  },
+  {
+   "date": "2026-06-12",
+   "event": "พานักเรียนไปทัศนศึกษาที่สวนสัตว์ขอนแก่น",
+   "fact_id": "f_trip"
+  },
+  {
+   "date": "2026-07-01",
+   "event": "เพิ่มแปลงมะเขือเทศ",
+   "fact_id": "f_veg3"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_subj_old",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_subj_new",
+   "planned_mentions": 4,
+   "sessions": [
+    3,
+    3,
+    4,
+    4
+   ]
+  }
+ ],
+ "ku_direction": "new_more",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-05-09",
+   "turns": [
+    {
+     "turn_id": "c09_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ ปิดเทอมแล้วเลยมีเวลามาคุยด้วย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ปิดเทอมได้พักผ่อนบ้างนะครับ มีอะไรอยากคุยไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "ปิดเทอมแต่ก็ยังคิดเรื่องงานค่ะ ครูสอนคณิต ป.4 มาสามปี เด็กหลายคนยังท่องสูตรคูณไม่คล่องเลย",
+     "facts": [
+      "f_subj_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "ลองใช้เกมหรือเพลงสูตรคูณช่วยครับ เด็กประถมจะจำได้ดีขึ้นเมื่อได้เล่นไปด้วยครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "ช่วงนี้ว่างเลยเริ่มปลูกผักหลังบ้านค่ะ ต้นเดือนลงผักบุ้งไปแปลงหนึ่ง ตอนนี้งอกเต็มแปลงแล้ว",
+     "facts": [
+      "f_veg1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "ผักบุ้งโตเร็วและปลูกง่ายครับ ประมาณสามถึงสี่สัปดาห์ก็เริ่มตัดกินได้แล้วครับ",
+     "facts": [
+      "f_veg1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "ใช้น้ำหมักจากเศษผักรดได้ไหมคะ หรือต้องซื้อปุ๋ย",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "ใช้น้ำหมักได้ครับ แต่ควรผสมน้ำให้เจือจางก่อนรด ไม่อย่างนั้นรากอาจเสียได้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "ข้างบ้านปลูกมะม่วงน้ำดอกไม้ ลูกดกมาก เพิ่งเอามาฝากเป็นถุงเลย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "หน้านี้มะม่วงกำลังหวานครับ เอามาทำข้าวเหนียวมะม่วงก็อร่อยครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "ทำข้าวเหนียวมูนยังไงให้นุ่มคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "แช่ข้าวเหนียวข้ามคืนแล้วนึ่งให้สุก มูนกับกะทิตอนข้าวยังร้อนครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "ขอบคุณค่ะ เดี๋ยวลองทำ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "ยินดีครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-05-30",
+   "turns": [
+    {
+     "turn_id": "c09_s2_t00",
+     "idx": 14,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ อีกไม่กี่วันจะเปิดเทอมแล้ว",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s2_t01",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ช่วงก่อนเปิดเทอมครูคงเริ่มยุ่งแล้วนะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s2_t02",
+     "idx": 16,
+     "speaker": "user",
+     "text": "เสาร์ที่แล้วลงแปลงพริกขี้หนูเพิ่มค่ะ ซื้อต้นกล้ามาจากตลาดนัด",
+     "facts": [
+      "f_veg2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s2_t03",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "พริกชอบแดดจัดและดินระบายน้ำดีครับ อย่ารดน้ำจนแฉะครับ",
+     "facts": [
+      "f_veg2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s2_t04",
+     "idx": 18,
+     "speaker": "user",
+     "text": "ใบพริกเริ่มหงิกๆ ค่ะ เป็นเพราะอะไร",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s2_t05",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "มักเกิดจากเพลี้ยไฟครับ ลองฉีดน้ำหมักสะเดาตอนเย็นสัปดาห์ละสองครั้งครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s2_t06",
+     "idx": 20,
+     "speaker": "user",
+     "text": "ผอ. บอกว่าเปิดเทอมนี้จะมีการปรับตารางสอนใหม่ ยังไม่รู้เลยว่าจะได้สอนอะไร",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s2_t07",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "ช่วงรอคำสั่งลองเตรียมสื่อการสอนกลางๆ ไว้ก่อนครับ จะได้ปรับใช้ได้หลายวิชาครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s2_t08",
+     "idx": 22,
+     "speaker": "user",
+     "text": "ลูกสาวอยากเรียนว่ายน้ำ อายุหกขวบเริ่มได้ไหมคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s2_t09",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "เริ่มได้ครับ หกขวบเป็นวัยที่เรียนรู้การลอยตัวได้เร็ว ควรเรียนกับครูที่มีใบรับรองครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s2_t10",
+     "idx": 24,
+     "speaker": "user",
+     "text": "ขอนแก่นช่วงนี้ฝนตกบ่อยมาก",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s2_t11",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "ฝนต้นฤดูช่วยให้ผักโตดีครับ แต่ระวังน้ำขังในแปลงด้วยครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s2_t12",
+     "idx": 26,
+     "speaker": "user",
+     "text": "ไปก่อนนะคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s2_t13",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "โชคดีครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-06-20",
+   "turns": [
+    {
+     "turn_id": "c09_s3_t00",
+     "idx": 28,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ เปิดเทอมมาเกือบสามอาทิตย์แล้ว",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s3_t01",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ เปิดเทอมนี้เป็นยังไงบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s3_t02",
+     "idx": 30,
+     "speaker": "user",
+     "text": "ผอ. ให้เปลี่ยนมาสอนวิทยาศาสตร์ ป.5 ค่ะ เริ่มตั้งแต่วันเปิดเทอม 1 มิถุนา ต้องเตรียมการสอนใหม่หมด",
+     "facts": [
+      "f_subj_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s3_t03",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "เปลี่ยนวิชาสอนคงท้าทายครับ แต่วิทยาศาสตร์มีการทดลองให้เด็กลงมือทำเยอะ น่าจะสนุกครับ",
+     "facts": [
+      "f_subj_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s3_t04",
+     "idx": 32,
+     "speaker": "user",
+     "text": "วันศุกร์ที่ 12 พาเด็กไปทัศนศึกษาที่สวนสัตว์ขอนแก่น เด็กๆ ชอบโซนยีราฟมากค่ะ",
+     "facts": [
+      "f_trip"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s3_t05",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "การได้ไปเห็นของจริงช่วยให้เด็กตื่นเต้นกับบทเรียนครับ กลับมาลองให้เขาเขียนสรุปสิ่งที่ประทับใจดูครับ",
+     "facts": [
+      "f_trip"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s3_t06",
+     "idx": 34,
+     "speaker": "user",
+     "text": "พาเด็กสามสิบคนออกนอกโรงเรียนนี่เหนื่อยมากค่ะ นับหัวไม่รู้กี่รอบ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s3_t07",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "ใช้ระบบบัดดี้จับคู่ให้เด็กดูแลกันเองช่วยได้มากครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s3_t08",
+     "idx": 36,
+     "speaker": "user",
+     "text": "ตอนนี้กำลังหาการทดลองง่ายๆ ให้เด็กวิชาวิทย์ทำในห้องเรียน มีไอเดียไหมคะ",
+     "facts": [
+      "f_subj_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s3_t09",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "ลองทำภูเขาไฟจากเบกกิ้งโซดากับน้ำส้มสายชู หรือปลูกถั่วงอกในแก้วสังเกตการเจริญเติบโตครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s3_t10",
+     "idx": 38,
+     "speaker": "user",
+     "text": "ช่วงนี้เจ็บคอเพราะพูดเยอะ มีวิธีถนอมเสียงไหม",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s3_t11",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "ดื่มน้ำอุ่นบ่อยๆ และลองใช้ไมค์ช่วยสอนครับ จะได้ไม่ต้องตะโกนครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s3_t12",
+     "idx": 40,
+     "speaker": "user",
+     "text": "ขอบคุณค่ะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s3_t13",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "ยินดีครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 4,
+   "date": "2026-07-11",
+   "turns": [
+    {
+     "turn_id": "c09_s4_t00",
+     "idx": 42,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ เสาร์นี้ได้อยู่บ้านพักผ่อน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s4_t01",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ วันหยุดได้พักบ้างก็ดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s4_t02",
+     "idx": 44,
+     "speaker": "user",
+     "text": "ต้นเดือนลงมะเขือเทศเพิ่มอีกแปลงค่ะ ทำค้างให้มันเลื้อยด้วย",
+     "facts": [
+      "f_veg3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s4_t03",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "มะเขือเทศต้องการแดดเต็มวันครับ ค้างจะช่วยไม่ให้ผลแตะดินและเน่าครับ",
+     "facts": [
+      "f_veg3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s4_t04",
+     "idx": 46,
+     "speaker": "user",
+     "text": "สัปดาห์หน้าสอนวิทย์ ป.5 เรื่องวงจรชีวิตพืช ว่าจะถ่ายรูปแปลงที่บ้านไปให้เด็กดู",
+     "facts": [
+      "f_subj_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s4_t05",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "ดีมากครับ ได้ภาพจริงจากชีวิตครูจะทำให้เด็กสนใจกว่าภาพในหนังสือครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s4_t06",
+     "idx": 48,
+     "speaker": "user",
+     "text": "ต้องออกข้อสอบกลางภาควิชาวิทยาศาสตร์ด้วยค่ะ ไม่อยากให้ยากเกินไป",
+     "facts": [
+      "f_subj_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s4_t07",
+     "idx": 49,
+     "speaker": "assistant",
+     "text": "ลองผสมข้อสอบแบบเลือกตอบกับคำถามให้อธิบายจากภาพครับ จะวัดได้ทั้งความจำและความเข้าใจครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c09_s4_t08",
+     "idx": 50,
+     "speaker": "user",
+     "text": "หมาที่บ้านขุดแปลงผักทุกวันเลยค่ะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s4_t09",
+     "idx": 51,
+     "speaker": "assistant",
+     "text": "ลองล้อมแปลงด้วยตาข่ายเตี้ยๆ ครับ หรือให้เขามีมุมขุดของตัวเองครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s4_t10",
+     "idx": 52,
+     "speaker": "user",
+     "text": "ลูกสาวเรียนว่ายน้ำแล้วค่ะ ลอยตัวได้แล้ว",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s4_t11",
+     "idx": 53,
+     "speaker": "assistant",
+     "text": "เก่งมากครับ ค่อยๆ ฝึกไปจะว่ายได้คล่องเร็วครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s4_t12",
+     "idx": 54,
+     "speaker": "user",
+     "text": "ไปทำกับข้าวก่อนนะคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c09_s4_t13",
+     "idx": 55,
+     "speaker": "assistant",
+     "text": "ได้ครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  }
+ ]
+}

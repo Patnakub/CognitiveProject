@@ -1,0 +1,594 @@
+{
+ "conv_id": "c15",
+ "split": "test",
+ "persona": {
+  "name": "น้ำ",
+  "age": 38,
+  "job": "แม่บ้าน ขายขนมออนไลน์",
+  "notes": "มีลูกสองคน ลงท้ายค่ะ ขายขนมผ่านไลน์"
+ },
+ "timeline": [
+  {
+   "date": "2026-03-01",
+   "event": "เมนูขายดีคือบราวนี่",
+   "fact_id": "f_best_old"
+  },
+  {
+   "date": "2026-07-10",
+   "event": "ซื้อเตาอบ Electrolux ใหม่",
+   "fact_id": "f_oven"
+  },
+  {
+   "date": "2026-07-28",
+   "event": "ลูกคนโตแข่งว่ายน้ำได้เหรียญทอง",
+   "fact_id": "f_kid_swim"
+  },
+  {
+   "date": "2026-08-15",
+   "event": "เริ่มขายบานอฟฟี่ แล้วกลายเป็นเมนูขายดีแทน",
+   "fact_id": "f_best_new"
+  },
+  {
+   "date": "2026-08-20",
+   "event": "ลูกคนเล็กเริ่มเรียนเปียโน",
+   "fact_id": "f_kid_piano"
+  },
+  {
+   "date": "2026-09-10",
+   "event": "รับออเดอร์ใหญ่จากงานเลี้ยงบริษัท 200 ชิ้น",
+   "fact_id": "f_order"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_best_old",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_best_new",
+   "planned_mentions": 4,
+   "sessions": [
+    3,
+    3,
+    4,
+    4
+   ]
+  }
+ ],
+ "ku_direction": "new_more",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-07-18",
+   "turns": [
+    {
+     "turn_id": "c15_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ ลูกๆ ไปโรงเรียนแล้วเลยมีเวลาคุย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ช่วงเช้าได้พักบ้างก็ดีครับ วันนี้มีอะไรให้ช่วยไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "อาทิตย์ที่แล้วเพิ่งเปลี่ยนเตาอบใหม่เป็น Electrolux ค่ะ ตัวเก่าไฟไม่นิ่ง ขนมไหม้ขอบบ่อย",
+     "facts": [
+      "f_oven"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "เตาอบใหม่ควรอบเปล่าหนึ่งรอบก่อนใช้ และลองใช้เทอร์โมมิเตอร์วัดอุณหภูมิจริงเทียบดูครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "ลูกค้าในไลน์สั่งบราวนี่เยอะสุดค่ะ เป็นเมนูขายดีอันดับหนึ่งมาตั้งแต่มีนา เตาใหม่ทำให้หน้าขึ้นเงาสวยขึ้นมาก",
+     "facts": [
+      "f_best_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "ดีเลยครับ เมนูขายดีควรรักษาคุณภาพให้เท่ากันทุกถาด ลองจดเวลาอบของเตาใหม่ไว้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "ทำขนมขายทางไลน์ควรตั้งราคายังไงดีคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "คิดต้นทุนวัตถุดิบ แพ็กเกจ และค่าแรงตัวเองก่อน แล้วบวกกำไรอย่างน้อยสามสิบถึงห้าสิบเปอร์เซ็นต์ครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "ลูกค้าบางคนขอส่งด่วนวันเดียวกัน ส่งเองไม่ไหว",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "ลองใช้บริการไรเดอร์ส่งด่วนแล้วบวกค่าส่งตามระยะทางครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "บางทีก็ฝันว่าอยากมีหน้าร้านเล็กๆ สักวัน แต่ตอนนี้ลูกยังเล็กคงไม่ไหว",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "ขายออนไลน์ไปก่อนช่วยให้รู้ว่าลูกค้าชอบอะไร ถึงเวลาพร้อมค่อยขยายก็ได้ครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "ขอบคุณค่ะ ไปตีแป้งต่อละ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "ได้เลยครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-08-08",
+   "turns": [
+    {
+     "turn_id": "c15_s2_t00",
+     "idx": 14,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ ดีใจมากเลยวันนี้",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s2_t01",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ มีเรื่องอะไรน่ายินดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s2_t02",
+     "idx": 16,
+     "speaker": "user",
+     "text": "ลูกคนโตไปแข่งว่ายน้ำรายการของเขตเมื่อปลายเดือนที่แล้ว ได้เหรียญทองท่าฟรีสไตล์มาค่ะ",
+     "facts": [
+      "f_kid_swim"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s2_t03",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ ได้เหรียญทองแสดงว่าซ้อมมาดีมาก ชมเรื่องความพยายามของลูกด้วยนะครับ",
+     "facts": [
+      "f_kid_swim"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s2_t04",
+     "idx": 18,
+     "speaker": "user",
+     "text": "เพื่อนร่วมทีมของลูกได้เหรียญเงินท่ากบ ทั้งทีมไปฉลองกินชาบูกัน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s2_t05",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "บรรยากาศทีมดีแบบนี้ช่วยให้เด็กอยากซ้อมต่อครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s2_t06",
+     "idx": 20,
+     "speaker": "user",
+     "text": "ว่าจะทำขนมไปแจกโค้ชกับเพื่อนในทีม ทำอะไรดีที่แจกง่าย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s2_t07",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "คุกกี้หรือมัฟฟินชิ้นเล็กใส่ถุงแยกแจกง่ายและไม่เลอะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s2_t08",
+     "idx": 22,
+     "speaker": "user",
+     "text": "อาทิตย์นี้ออเดอร์เงียบไปนิด ลูกค้าบอกเบื่อเมนูเดิม",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s2_t09",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "ลองออกเมนูใหม่แบบจำนวนจำกัดดูครับ จะช่วยกระตุ้นให้ลูกค้ากลับมาสั่งครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s2_t10",
+     "idx": 24,
+     "speaker": "user",
+     "text": "มีขนมอะไรกำลังเป็นกระแสบ้างคะ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s2_t11",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "ช่วงนี้ขนมที่มีชั้นครีมกับผลไม้ในถ้วยเป็นที่นิยมครับ ถ่ายรูปสวยด้วยครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s2_t12",
+     "idx": 26,
+     "speaker": "user",
+     "text": "ลูกคนเล็กอยากเรียนดนตรีบ้าง ไม่รู้จะให้เรียนอะไรดี",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s2_t13",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "ลองพาไปทดลองเรียนหลายเครื่องก่อนครับ ให้เขาเลือกสิ่งที่ชอบเองจะเรียนได้นานกว่าครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s2_t14",
+     "idx": 28,
+     "speaker": "user",
+     "text": "บายค่ะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s2_t15",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "บายครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-08-29",
+   "turns": [
+    {
+     "turn_id": "c15_s3_t00",
+     "idx": 30,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ ช่วงนี้ยุ่งแต่สนุก",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s3_t01",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ยุ่งเรื่องอะไรครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s3_t02",
+     "idx": 32,
+     "speaker": "user",
+     "text": "กลางเดือนลองทำบานอฟฟี่ในถ้วยขายค่ะ ปรากฏว่าขายดีกว่าทุกเมนู ตอนนี้กลายเป็นตัวขายดีอันดับหนึ่งแทนแล้ว",
+     "facts": [
+      "f_best_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s3_t03",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ บานอฟฟี่ทำง่ายและถ่ายรูปสวย เหมาะกับขายออนไลน์มากครับ",
+     "facts": [
+      "f_best_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s3_t04",
+     "idx": 34,
+     "speaker": "user",
+     "text": "กล้วยสุกเร็วมาก ทำยังไงไม่ให้ดำคะ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s3_t05",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "แยกกล้วยออกจากหวีและห่อขั้วด้วยพลาสติกครับ จะสุกช้าลงครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s3_t06",
+     "idx": 36,
+     "speaker": "user",
+     "text": "ลูกคนเล็กเพิ่งเริ่มเรียนเปียโนเมื่อสัปดาห์ก่อนค่ะ กลับมาบ้านเล่นโดเรมีให้ฟังทั้งวัน",
+     "facts": [
+      "f_kid_piano"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s3_t07",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "ช่วงแรกให้เขาสนุกกับการเล่นเปียโนก่อนครับ ฝึกวันละสิบห้านาทีก็พอครับ",
+     "facts": [
+      "f_kid_piano"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s3_t08",
+     "idx": 38,
+     "speaker": "user",
+     "text": "ลูกค้าประจำบอกว่าบานอฟฟี่หวานกำลังดี บางคนสั่งทีละหกถ้วยไปฝากที่ทำงาน",
+     "facts": [
+      "f_best_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s3_t09",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "ดีมากครับ ลองทำเป็นแพ็กหกถ้วยราคาพิเศษไว้เลยจะขายง่ายขึ้นครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s3_t10",
+     "idx": 40,
+     "speaker": "user",
+     "text": "แพ็กเกจแบบไหนกันคาราเมลเลอะคะ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s3_t11",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "ถ้วยพลาสติกฝาปิดสนิทแล้ววางในกล่องที่มีช่องล็อกครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s3_t12",
+     "idx": 42,
+     "speaker": "user",
+     "text": "สามีบ่นว่าตู้เย็นเต็มไปด้วยครีมกับกล้วย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s3_t13",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "ลองหาตู้เย็นเล็กแยกไว้สำหรับของขายครับ จัดการสต็อกง่ายขึ้นด้วยครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s3_t14",
+     "idx": 44,
+     "speaker": "user",
+     "text": "ขอบคุณค่ะ บาย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s3_t15",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "บายครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 4,
+   "date": "2026-09-19",
+   "turns": [
+    {
+     "turn_id": "c15_s4_t00",
+     "idx": 46,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ อาทิตย์นี้แทบไม่ได้นอน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s4_t01",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ เกิดอะไรขึ้นครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s4_t02",
+     "idx": 48,
+     "speaker": "user",
+     "text": "ได้ออเดอร์ใหญ่จากงานเลี้ยงบริษัทค่ะ สั่ง 200 ชิ้น ส่งไปเมื่อสัปดาห์ก่อน ทำกันทั้งบ้าน",
+     "facts": [
+      "f_order"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s4_t03",
+     "idx": 49,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ ออเดอร์ใหญ่ขนาดนั้นต้องวางแผนเรื่องวัตถุดิบและเวลาให้ดีครับ",
+     "facts": [
+      "f_order"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s4_t04",
+     "idx": 50,
+     "speaker": "user",
+     "text": "ส่วนใหญ่บริษัทขอบานอฟฟี่ เพราะพนักงานเคยสั่งไปกินแล้วติดใจ",
+     "facts": [
+      "f_best_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s4_t05",
+     "idx": 51,
+     "speaker": "assistant",
+     "text": "ดีมากครับ แปลว่าลูกค้าบอกต่อกันเอง เป็นการตลาดที่ดีที่สุดครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s4_t06",
+     "idx": 52,
+     "speaker": "user",
+     "text": "ทำขนมจำนวนเยอะๆ ควรเตรียมล่วงหน้ากี่วันคะ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s4_t07",
+     "idx": 53,
+     "speaker": "assistant",
+     "text": "ส่วนที่เป็นฐานและซอสทำล่วงหน้าได้หนึ่งถึงสองวันครับ ส่วนผลไม้และครีมควรประกอบวันส่งครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s4_t08",
+     "idx": 54,
+     "speaker": "user",
+     "text": "ว่าจะเพิ่มบานอฟฟี่รสช็อกโกแลตด้วย ลูกค้าถามหากันเยอะ",
+     "facts": [
+      "f_best_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s4_t09",
+     "idx": 55,
+     "speaker": "assistant",
+     "text": "ลองทำล็อตเล็กให้ลูกค้าประจำชิมก่อนครับ จะได้รู้ว่าควรปรับรสยังไงครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c15_s4_t10",
+     "idx": 56,
+     "speaker": "user",
+     "text": "โอเคค่ะ ขอบคุณมาก",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s4_t11",
+     "idx": 57,
+     "speaker": "assistant",
+     "text": "ยินดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s4_t12",
+     "idx": 58,
+     "speaker": "user",
+     "text": "บายค่ะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c15_s4_t13",
+     "idx": 59,
+     "speaker": "assistant",
+     "text": "บายครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  }
+ ]
+}

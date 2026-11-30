@@ -1,0 +1,1078 @@
+{
+ "conv_id": "v08",
+ "split": "test",
+ "persona": {
+  "name": "แนน",
+  "age": 33,
+  "job": "ผู้จัดการฝ่ายบุคคลในโรงแรมที่ภูเก็ต",
+  "notes": "ร่าเริง ลงท้ายค่ะ ซ้อมไตรกีฬา เลี้ยงคอร์กี้"
+ },
+ "timeline": [
+  {
+   "date": "2021-09-01",
+   "event": "เป็นผู้จัดการฝ่ายบุคคลที่โรงแรมอันดามันเพิร์ล",
+   "fact_id": "f_hotel_old"
+  },
+  {
+   "date": "2024-05-01",
+   "event": "เลี้ยงคอร์กี้ชื่อขนมปัง",
+   "fact_id": "f_corgi"
+  },
+  {
+   "date": "2025-02-01",
+   "event": "ใช้จักรยานเสือหมอบ Trek Domane",
+   "fact_id": "f_bike"
+  },
+  {
+   "date": "2025-06-01",
+   "event": "ซ้อมว่ายน้ำที่สระว่ายน้ำสะพานหิน",
+   "fact_id": "f_swim_old"
+  },
+  {
+   "date": "2026-08-30",
+   "event": "แข่งไตรกีฬาที่ลากูน่าภูเก็ต",
+   "fact_id": "f_race1"
+  },
+  {
+   "date": "2026-09-01",
+   "event": "รุ่นพี่ใช้ Specialized",
+   "fact_id": "d_bike1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-09-02",
+   "event": "รุ่นพี่แข่งไปแล้วห้ารายการ",
+   "fact_id": "d_race1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-09-04",
+   "event": "เพื่อนเลี้ยงคอร์กี้ชื่อทาโร่",
+   "fact_id": "d_corgi1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-09-12",
+   "event": "ไปงานแต่งเพื่อนที่เชียงใหม่",
+   "fact_id": "f_wedding"
+  },
+  {
+   "date": "2026-09-14",
+   "event": "ย้ายไปเป็นผู้จัดการ HR ที่โรงแรมบลูลากูน",
+   "fact_id": "f_hotel_new"
+  },
+  {
+   "date": "2026-09-20",
+   "event": "แข่งไตรกีฬาที่เขาหลัก",
+   "fact_id": "f_race2"
+  },
+  {
+   "date": "2026-09-22",
+   "event": "เพื่อน HR ย้ายไปโรงแรมราไวย์ซีวิว",
+   "fact_id": "d_hotel",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-09-23",
+   "event": "คอร์กี้ดังในไอจีชื่อมัฟฟิน",
+   "fact_id": "d_corgi2",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-09-24",
+   "event": "โฆษณา Giant ลดราคา (ไม่ได้ซื้อ)",
+   "fact_id": "d_bike2",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-10-06",
+   "event": "เริ่มจัดฟัน",
+   "fact_id": "f_brace"
+  },
+  {
+   "date": "2026-10-11",
+   "event": "แข่งไตรกีฬาที่กระบี่",
+   "fact_id": "f_race3"
+  },
+  {
+   "date": "2026-10-11",
+   "event": "เพื่อนในทีมได้ที่หนึ่งรุ่นอายุที่กระบี่",
+   "fact_id": "d_trap",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-10-14",
+   "event": "โค้ชแนะนำ Cannondale",
+   "fact_id": "d_bike3",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-11-02",
+   "event": "ย้ายไปซ้อมว่ายในทะเลที่หาดกะรน",
+   "fact_id": "f_swim_new"
+  },
+  {
+   "date": "2026-11-04",
+   "event": "คอร์กี้ที่ร้านอาบน้ำหมาชื่อโมจิ",
+   "fact_id": "d_corgi3",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-11-05",
+   "event": "นักกีฬาของโค้ชแข่งไปเจ็ดรายการ",
+   "fact_id": "d_race2",
+   "kind": "decoy"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_bike",
+   "planned_mentions": 3,
+   "sessions": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_corgi",
+   "planned_mentions": 3,
+   "sessions": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_race1",
+   "planned_mentions": 2,
+   "sessions": [
+    1,
+    2
+   ]
+  },
+  {
+   "fact_id": "f_race2",
+   "planned_mentions": 2,
+   "sessions": [
+    2,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_race3",
+   "planned_mentions": 2,
+   "sessions": [
+    3,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_hotel_old",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_hotel_new",
+   "planned_mentions": 4,
+   "sessions": [
+    2,
+    3,
+    4,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_swim_old",
+   "planned_mentions": 4,
+   "sessions": [
+    1,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_swim_new",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "f_wedding",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "f_brace",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_bike1",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_bike2",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_bike3",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_corgi1",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_corgi2",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_corgi3",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_race1",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_race2",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_hotel",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_trap",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  }
+ ],
+ "ku_direction": "mixed",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-09-05",
+   "turns": [
+    {
+     "turn_id": "v08_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ วันเสาร์นี้ว่าง เลยมาคุยด้วย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v08_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับคุณแนน ยินดีครับ วันนี้อยากคุยเรื่องอะไรครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v08_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "แนะนำตัวก่อนนะคะ ฉันเป็นผู้จัดการฝ่ายบุคคลอยู่ที่โรงแรมอันดามันเพิร์ล ทำงานที่โรงแรมนี้มาห้าปีแล้วค่ะ",
+     "facts": [
+      "f_hotel_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "งาน HR ในโรงแรมคงต้องดูแลพนักงานหลายแผนกเลยนะครับ ช่วงไฮซีซั่นน่าจะยุ่งมากครับ",
+     "facts": [
+      "f_hotel_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "อาทิตย์ที่แล้วเพิ่งไปแข่งไตรกีฬาที่ลากูน่าภูเก็ตมาค่ะ จบได้แต่เหนื่อยสุดๆ",
+     "facts": [
+      "f_race1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ ไตรกีฬาใช้ทั้งแรงและความอดทน หลังแข่งพักให้กล้ามเนื้อฟื้นตัวสักสัปดาห์นะครับ",
+     "facts": [
+      "f_race1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "ช่วงปั่นใช้ Trek Domane คันเก่ง ลมทะเลตีหน้าตลอดทาง",
+     "facts": [
+      "f_bike"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "เฟรมรุ่นนี้ออกแบบให้นั่งสบายในระยะไกลครับ ลมแรงแบบนั้นลองก้มตัวต่ำลงจะช่วยลดแรงต้านครับ",
+     "facts": [
+      "f_bike"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "ช่วงว่ายน้ำยังสู้ไหวค่ะ เพราะซ้อมที่สระว่ายน้ำสะพานหินเกือบทุกวัน",
+     "facts": [
+      "f_swim_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "ซ้อมสม่ำเสมอเห็นผลแน่นอนครับ ลองเพิ่มการซ้อมหายใจสองข้างจะช่วยเวลาว่ายในทะเลครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "กลับบ้านมาเจอขนมปัง คอร์กี้ของฉันวิ่งก้นดุ๊กดิ๊กมารับหน้าประตู หายเหนื่อยเลย",
+     "facts": [
+      "f_corgi"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "คอร์กี้เป็นหมาร่าเริงและติดเจ้าของมากครับ อย่าให้กระโดดลงจากที่สูงบ่อยเพราะหลังยาวครับ",
+     "facts": [
+      "f_corgi"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "รุ่นพี่ในทีมบอกว่าจักรยานเสือหมอบยี่ห้อ Specialized ดีที่สุด เขาใช้อยู่คันหนึ่ง",
+     "facts": [
+      "d_bike1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "ยี่ห้อนี้ได้รับความนิยมในหมู่นักไตรกีฬาครับ แต่จักรยานที่ดีที่สุดคือคันที่พอดีกับตัวเราครับ",
+     "facts": [
+      "d_bike1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s1_t14",
+     "idx": 14,
+     "speaker": "user",
+     "text": "เพื่อนสนิทก็เลี้ยงคอร์กี้ ชื่อทาโร่ เพิ่งพามาเล่นที่บ้านเมื่อวาน",
+     "facts": [
+      "d_corgi1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s1_t15",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "หมาได้เจอเพื่อนช่วยให้เข้าสังคมเก่งขึ้นครับ น่ารักดีครับ",
+     "facts": [
+      "d_corgi1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s1_t16",
+     "idx": 16,
+     "speaker": "user",
+     "text": "รุ่นพี่คนนั้นปีนี้แข่งไตรกีฬาไปแล้วห้ารายการ เก่งมากเลย",
+     "facts": [
+      "d_race1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s1_t17",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "แข่งถี่ขนาดนั้นต้องจัดการเรื่องพักฟื้นดีมากครับ",
+     "facts": [
+      "d_race1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s1_t18",
+     "idx": 18,
+     "speaker": "user",
+     "text": "ขอบคุณค่ะ ไปพาหมาเดินเล่นก่อนนะคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v08_s1_t19",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "ได้เลยครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-09-26",
+   "turns": [
+    {
+     "turn_id": "v08_s2_t00",
+     "idx": 20,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ ช่วงนี้มีเรื่องใหม่เยอะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v08_s2_t01",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "สวัสดีครับคุณแนน เล่าให้ฟังได้เลยครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v08_s2_t02",
+     "idx": 22,
+     "speaker": "user",
+     "text": "ย้ายงานแล้วค่ะ ตั้งแต่วันจันทร์ที่ 14 มาเป็นผู้จัดการ HR ที่โรงแรมบลูลากูน ใหญ่กว่าเดิมเยอะ",
+     "facts": [
+      "f_hotel_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s2_t03",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ ที่ทำงานใหม่ช่วงแรกลองทำความรู้จักหัวหน้าแต่ละแผนกก่อนครับ",
+     "facts": [
+      "f_hotel_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s2_t04",
+     "idx": 24,
+     "speaker": "user",
+     "text": "เมื่อวันอาทิตย์ไปแข่งไตรกีฬาที่เขาหลักมาค่ะ ทางวิ่งร้อนมาก",
+     "facts": [
+      "f_race2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s2_t05",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "แข่งช่วงอากาศร้อนต้องดื่มน้ำเกลือแร่ให้พอครับ เก่งมากที่จบได้ครับ",
+     "facts": [
+      "f_race2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s2_t06",
+     "idx": 26,
+     "speaker": "user",
+     "text": "ถ้วยที่ระลึกจากลากูน่าภูเก็ตเอาไปตั้งไว้ที่โต๊ะทำงานใหม่ด้วย",
+     "facts": [
+      "f_race1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s2_t07",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "ได้เห็นถ้วยทุกวันคงมีกำลังใจทำงานครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s2_t08",
+     "idx": 28,
+     "speaker": "user",
+     "text": "วันเสาร์ที่ 12 บินไปงานแต่งเพื่อนที่เชียงใหม่ อากาศเย็นสบายต่างจากภูเก็ตมาก",
+     "facts": [
+      "f_wedding"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s2_t09",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "เชียงใหม่ช่วงนี้อากาศดีครับ ได้พักใจก่อนเริ่มงานใหม่พอดีครับ",
+     "facts": [
+      "f_wedding"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s2_t10",
+     "idx": 30,
+     "speaker": "user",
+     "text": "Trek คันนี้ต้องเอาไปเปลี่ยนยางก่อนสนามหน้า ยางเริ่มสึก",
+     "facts": [
+      "f_bike"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s2_t11",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "ยางจักรยานเสือหมอบควรเปลี่ยนทุกสามถึงห้าพันกิโลครับ ยางใหม่ช่วยลดโอกาสยางแตกตอนแข่งครับ",
+     "facts": [
+      "f_bike"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s2_t12",
+     "idx": 32,
+     "speaker": "user",
+     "text": "ยังซ้อมว่ายที่สระสะพานหินตอนเย็นหลังเลิกงานค่ะ",
+     "facts": [
+      "f_swim_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s2_t13",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "ซ้อมหลังเลิกงานช่วยคลายเครียดได้ด้วยครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s2_t14",
+     "idx": 34,
+     "speaker": "user",
+     "text": "เพื่อนร่วมรุ่นที่ทำ HR เหมือนกันเพิ่งย้ายไปทำงานที่โรงแรมราไวย์ซีวิว",
+     "facts": [
+      "d_hotel"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s2_t15",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "ช่วงนี้โรงแรมในภูเก็ตแย่งคนเก่งกันเยอะครับ",
+     "facts": [
+      "d_hotel"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s2_t16",
+     "idx": 36,
+     "speaker": "user",
+     "text": "เจอคอร์กี้ตัวดังในไอจีชื่อมัฟฟิน คนตามเป็นแสน",
+     "facts": [
+      "d_corgi2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s2_t17",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "หมาดังในโซเชียลมีเยอะครับ บางตัวมีรายได้จากรีวิวสินค้าด้วยครับ",
+     "facts": [
+      "d_corgi2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s2_t18",
+     "idx": 38,
+     "speaker": "user",
+     "text": "เห็นโฆษณาจักรยานเสือหมอบยี่ห้อ Giant ลดราคาครึ่งหนึ่ง เกือบใจอ่อนสั่งแล้ว",
+     "facts": [
+      "d_bike2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s2_t19",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "ลดราคาเยอะควรเช็กว่าเป็นรุ่นปีไหนและขนาดเฟรมพอดีไหมก่อนครับ",
+     "facts": [
+      "d_bike2"
+     ],
+     "filler": false
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-10-17",
+   "turns": [
+    {
+     "turn_id": "v08_s3_t00",
+     "idx": 40,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ วันนี้ปวดฟันนิดหน่อย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v08_s3_t01",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "สวัสดีครับคุณแนน เป็นอะไรมาครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v08_s3_t02",
+     "idx": 42,
+     "speaker": "user",
+     "text": "วันอังคารที่ 6 ไปเริ่มจัดฟันมาค่ะ ปวดจนกินข้าวไม่ค่อยได้ทั้งอาทิตย์",
+     "facts": [
+      "f_brace"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s3_t03",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "ช่วงแรกของการจัดฟันปวดเป็นปกติครับ กินอาหารนิ่มๆ ไปก่อนครับ",
+     "facts": [
+      "f_brace"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s3_t04",
+     "idx": 44,
+     "speaker": "user",
+     "text": "เมื่อวันอาทิตย์ที่แล้วไปแข่งไตรกีฬาที่กระบี่มา ทะเลสวยมาก",
+     "facts": [
+      "f_race3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s3_t05",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "สนามที่ทะเลสวยช่วยให้ลืมความเหนื่อยได้บ้างครับ ยินดีด้วยครับ",
+     "facts": [
+      "f_race3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s3_t06",
+     "idx": 46,
+     "speaker": "user",
+     "text": "เหรียญจากเขาหลักแขวนไว้บนผนังห้องนอนแล้ว",
+     "facts": [
+      "f_race2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s3_t07",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "เก็บเหรียญเป็นที่ระลึกดีครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s3_t08",
+     "idx": 48,
+     "speaker": "user",
+     "text": "ที่บลูลากูนช่วงนี้กำลังรับพนักงานใหม่สามสิบคน สัมภาษณ์ทั้งวัน",
+     "facts": [
+      "f_hotel_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s3_t09",
+     "idx": 49,
+     "speaker": "assistant",
+     "text": "สัมภาษณ์เยอะแบบนี้ลองทำแบบฟอร์มให้คะแนนกลางครับ จะเทียบผู้สมัครได้ง่ายขึ้นครับ",
+     "facts": [
+      "f_hotel_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s3_t10",
+     "idx": 50,
+     "speaker": "user",
+     "text": "งานยุ่งจนซ้อมว่ายที่สระสะพานหินได้แค่สองวัน",
+     "facts": [
+      "f_swim_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s3_t11",
+     "idx": 51,
+     "speaker": "assistant",
+     "text": "ช่วงงานหนักลดการซ้อมลงบ้างไม่เป็นไรครับ ยังดีกว่าหยุดไปเลยครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s3_t12",
+     "idx": 52,
+     "speaker": "user",
+     "text": "โค้ชบอกว่าถ้ากลับไปซ้อมที่สระสะพานหินต่อเนื่อง เวลาว่ายจะดีขึ้นอีก",
+     "facts": [
+      "f_swim_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s3_t13",
+     "idx": 53,
+     "speaker": "assistant",
+     "text": "ฟังโค้ชได้เลยครับ ความสม่ำเสมอสำคัญที่สุดครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s3_t14",
+     "idx": 54,
+     "speaker": "user",
+     "text": "ขนมปังขนร่วงทั่วห้อง ต้องแปรงขนให้ทุกวันเลยค่ะ",
+     "facts": [
+      "f_corgi"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s3_t15",
+     "idx": 55,
+     "speaker": "assistant",
+     "text": "คอร์กี้ขนสองชั้นผลัดขนเยอะครับ ใช้แปรงสลิคเกอร์จะเก็บขนได้ดีครับ",
+     "facts": [
+      "f_corgi"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s3_t16",
+     "idx": 56,
+     "speaker": "user",
+     "text": "เพื่อนในทีมได้ที่หนึ่งรุ่นอายุที่สนามกระบี่ ฉันดีใจด้วยมาก",
+     "facts": [
+      "d_trap"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s3_t17",
+     "idx": 57,
+     "speaker": "assistant",
+     "text": "ได้ที่หนึ่งรุ่นอายุถือว่าเก่งมากครับ",
+     "facts": [
+      "d_trap"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s3_t18",
+     "idx": 58,
+     "speaker": "user",
+     "text": "โค้ชแนะนำว่าถ้าจะซื้อจักรยานเสือหมอบคันใหม่ ให้ดูยี่ห้อ Cannondale",
+     "facts": [
+      "d_bike3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s3_t19",
+     "idx": 59,
+     "speaker": "assistant",
+     "text": "ยี่ห้อนี้มีรุ่นสำหรับปั่นระยะไกลหลายรุ่นครับ ลองไปทดลองปั่นก่อนตัดสินใจครับ",
+     "facts": [
+      "d_bike3"
+     ],
+     "filler": false
+    }
+   ]
+  },
+  {
+   "session_id": 4,
+   "date": "2026-11-07",
+   "turns": [
+    {
+     "turn_id": "v08_s4_t00",
+     "idx": 60,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ ไฮซีซั่นเริ่มแล้ว",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v08_s4_t01",
+     "idx": 61,
+     "speaker": "assistant",
+     "text": "สวัสดีครับคุณแนน ช่วงนี้คงยุ่งน่าดูครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v08_s4_t02",
+     "idx": 62,
+     "speaker": "user",
+     "text": "ตั้งแต่วันจันทร์ฉันย้ายไปซ้อมว่ายในทะเลที่หาดกะรนแทนค่ะ เตรียมสนามหน้า",
+     "facts": [
+      "f_swim_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s4_t03",
+     "idx": 63,
+     "speaker": "assistant",
+     "text": "ซ้อมในทะเลช่วยให้ชินกับคลื่นครับ ควรว่ายกับเพื่อนหรือมีเรือคายัคตามด้วยครับ",
+     "facts": [
+      "f_swim_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s4_t04",
+     "idx": 64,
+     "speaker": "user",
+     "text": "รูปตอนเข้าเส้นชัยที่กระบี่ลงเพจข่าวท้องถิ่นด้วย",
+     "facts": [
+      "f_race3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s4_t05",
+     "idx": 65,
+     "speaker": "assistant",
+     "text": "เป็นรูปที่น่าภูมิใจมากครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s4_t06",
+     "idx": 66,
+     "speaker": "user",
+     "text": "งานที่บลูลากูนปลายปีวุ่นมาก ห้องพักเต็มทุกคืน",
+     "facts": [
+      "f_hotel_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s4_t07",
+     "idx": 67,
+     "speaker": "assistant",
+     "text": "ช่วงพีคลองวางตารางพักให้พนักงานสลับกันครับ จะลดคนลาออกได้ครับ",
+     "facts": [
+      "f_hotel_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s4_t08",
+     "idx": 68,
+     "speaker": "user",
+     "text": "เพิ่งเอา Trek ไปเซ็ตตำแหน่งเบาะใหม่ ปั่นสบายขึ้นเยอะ",
+     "facts": [
+      "f_bike"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s4_t09",
+     "idx": 69,
+     "speaker": "assistant",
+     "text": "การปรับเบาะให้พอดีช่วยลดอาการปวดเข่าได้มากครับ",
+     "facts": [
+      "f_bike"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s4_t10",
+     "idx": 70,
+     "speaker": "user",
+     "text": "เย็นนี้จะพาขนมปังไปเดินเล่นริมหาด เขาชอบวิ่งไล่ปู",
+     "facts": [
+      "f_corgi"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s4_t11",
+     "idx": 71,
+     "speaker": "assistant",
+     "text": "อย่าลืมล้างเท้าหลังเดินชายหาดนะครับ ทรายกับน้ำเค็มทำให้ผิวระคายได้ครับ",
+     "facts": [
+      "f_corgi"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s4_t12",
+     "idx": 72,
+     "speaker": "user",
+     "text": "ผู้จัดการใหญ่ของบลูลากูนชมว่าระบบสัมภาษณ์ใหม่ที่ฉันทำช่วยได้มาก",
+     "facts": [
+      "f_hotel_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s4_t13",
+     "idx": 73,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ ได้รับคำชมในที่ทำงานใหม่แบบนี้แสดงว่าปรับตัวได้ดีครับ",
+     "facts": [
+      "f_hotel_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s4_t14",
+     "idx": 74,
+     "speaker": "user",
+     "text": "ร้านอาบน้ำหมามีคอร์กี้ชื่อโมจิ หน้าตาคล้ายของฉันมาก",
+     "facts": [
+      "d_corgi3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s4_t15",
+     "idx": 75,
+     "speaker": "assistant",
+     "text": "คอร์กี้หน้าคล้ายกันเยอะครับ แยกกันด้วยลายขนกับนิสัยได้ครับ",
+     "facts": [
+      "d_corgi3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s4_t16",
+     "idx": 76,
+     "speaker": "user",
+     "text": "โค้ชเล่าว่านักกีฬาที่เขาดูแลแข่งไตรกีฬาไปแล้วเจ็ดรายการในปีนี้",
+     "facts": [
+      "d_race2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s4_t17",
+     "idx": 77,
+     "speaker": "assistant",
+     "text": "แข่งเยอะขนาดนั้นต้องมีทีมดูแลร่างกายดีมากครับ",
+     "facts": [
+      "d_race2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v08_s4_t18",
+     "idx": 78,
+     "speaker": "user",
+     "text": "ขอบคุณค่ะ ไปทำงานก่อนนะคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v08_s4_t19",
+     "idx": 79,
+     "speaker": "assistant",
+     "text": "โชคดีกับงานครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  }
+ ]
+}

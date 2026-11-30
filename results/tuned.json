@@ -1,0 +1,28 @@
+{
+  "selection": "max mean R@5 on dev (non-abstention); ties: R@3, R@10, larger w, d~0.5, tau~0.5",
+  "n_dev_questions": 16,
+  "sim_only": {
+    "w": 1.0,
+    "dev": {
+      "R@3": 0.875,
+      "R@5": 0.875,
+      "R@10": 1.0
+    }
+  },
+  "actr": {
+    "w": 0.75,
+    "d": 0.3,
+    "tau": 0.5,
+    "dev": {
+      "R@3": 0.875,
+      "R@5": 1.0,
+      "R@10": 1.0
+    }
+  },
+  "act_only": {
+    "w": 0.0,
+    "d": 0.3,
+    "tau": 0.5
+  },
+  "best_overall_is_baseline": false
+}

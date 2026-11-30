@@ -1,0 +1,573 @@
+{
+ "conv_id": "c13",
+ "split": "test",
+ "persona": {
+  "name": "เบล",
+  "age": 24,
+  "job": "นักการตลาดออนไลน์",
+  "notes": "กำลังลดน้ำหนัก ชอบคาเฟ่ ใช้คำอังกฤษปน"
+ },
+ "timeline": [
+  {
+   "date": "2026-01-01",
+   "event": "น้ำหนัก 62 กิโล",
+   "fact_id": "f_wt_old"
+  },
+  {
+   "date": "2026-01-10",
+   "event": "สมัครคลาสพิลาทิสที่สตูดิโอแถวอารีย์",
+   "fact_id": "f_pilates"
+  },
+  {
+   "date": "2026-01-30",
+   "event": "ไปคาเฟ่แมวที่ทองหล่อ",
+   "fact_id": "f_cafe1"
+  },
+  {
+   "date": "2026-02-14",
+   "event": "ได้เลื่อนตำแหน่งเป็นซีเนียร์",
+   "fact_id": "f_promo"
+  },
+  {
+   "date": "2026-02-20",
+   "event": "ไปคาเฟ่ดอกไม้ที่เอกมัย",
+   "fact_id": "f_cafe2"
+  },
+  {
+   "date": "2026-02-28",
+   "event": "น้ำหนักลดเหลือ 57 กิโล",
+   "fact_id": "f_wt_new"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_wt_old",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_wt_new",
+   "planned_mentions": 3,
+   "sessions": [
+    3,
+    4,
+    4
+   ]
+  }
+ ],
+ "ku_direction": "new_more",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-01-17",
+   "turns": [
+    {
+     "turn_id": "c13_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "Hi ค่ะ วันนี้ work from home เลยมีเวลาคุยหน่อย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ทำงานที่บ้านวันนี้เป็นยังไงบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "ปีใหม่นี้ตั้ง goal ว่าจะลดน้ำหนักค่ะ ขึ้นตาชั่งวันที่หนึ่งเห็นเลข 62 แล้วช็อกมาก",
+     "facts": [
+      "f_wt_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "ตั้งเป้าตั้งแต่ต้นปีดีมากครับ ลองลดทีละน้อยเดือนละหนึ่งถึงสองกิโลจะยั่งยืนกว่าครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "เลยสมัครคลาสพิลาทิสที่สตูดิโอแถวอารีย์ไว้ เพิ่งไปมาสองครั้ง แกนกลางลำตัวสั่นไปหมด",
+     "facts": [
+      "f_pilates"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "พิลาทิสช่วยเรื่องแกนกลางลำตัวได้ดีมากครับ ช่วงแรกปวดเมื่อยเป็นเรื่องปกติ ค่อยๆ เพิ่มความถี่ได้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "ครูพิลาทิสชื่อครูแนน ดุมากแต่ใจดี เธอเล่าว่าเคยสอนโยคะร้อนมาก่อนด้วย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "ครูที่มีพื้นฐานหลายแบบมักปรับท่าให้เหมาะกับแต่ละคนได้ดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "งาน marketing ช่วงต้นปีก็ยุ่งค่ะ ต้องทำ campaign ตรุษจีนให้ลูกค้า",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "แคมเปญตรุษจีนนิยมใช้โทนแดงทองครับ ลองเล่นเรื่องความโชคดีกับการเริ่มต้นใหม่ครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "อาหารคลีนที่ทำง่ายๆ ตอนเย็นมีอะไรบ้างคะ ไม่อยากกินแต่สลัด",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "ลองอกไก่ย่างกับข้าวกล้องและผักลวก หรือต้มยำน้ำใสใส่ปลาก็อิ่มและแคลอรีไม่สูงครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "ok ค่ะ จะลองทำดู thank you",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "ยินดีครับ สู้ๆ กับเป้าหมายปีนี้นะครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-02-07",
+   "turns": [
+    {
+     "turn_id": "c13_s2_t00",
+     "idx": 14,
+     "speaker": "user",
+     "text": "สวัสดีค่า กลับมาแล้ว อาทิตย์นี้ deadline เยอะมาก",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s2_t01",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ช่วงงานเยอะอย่าลืมพักนะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s2_t02",
+     "idx": 16,
+     "speaker": "user",
+     "text": "วันศุกร์ที่แล้วหนีงานไปคาเฟ่แมวที่ทองหล่อกับเพื่อนมาค่ะ มีแมวสก็อตติชโฟลด์ตัวอ้วนมานั่งตักด้วย heal ใจมาก",
+     "facts": [
+      "f_cafe1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s2_t03",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "คาเฟ่แมวช่วยคลายเครียดได้ดีครับ ได้แมวมานั่งตักนี่ถือว่าโชคดีมากครับ",
+     "facts": [
+      "f_cafe1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s2_t04",
+     "idx": 18,
+     "speaker": "user",
+     "text": "ที่นั่นมีเค้กชาไทยด้วย แต่ไม่กล้าสั่งเพราะกำลัง diet",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s2_t05",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "ถ้าอยากกินจริงๆ แบ่งกับเพื่อนสักครึ่งชิ้นก็ได้ครับ การห้ามตัวเองเกินไปอาจทำให้กินหนักทีหลังครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s2_t06",
+     "idx": 20,
+     "speaker": "user",
+     "text": "ตอนนี้ไปพิลาทิสได้สัปดาห์ละสองครั้งแล้วค่ะ ครูแนนชมว่าทรงตัวดีขึ้น",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s2_t07",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "ดีมากครับ การไปสม่ำเสมอสำคัญกว่าความหนักของแต่ละครั้งครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s2_t08",
+     "idx": 22,
+     "speaker": "user",
+     "text": "หัวหน้าเริ่มให้ดูแลลูกค้าเจ้าใหญ่เองแล้ว กดดันนิดหน่อย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s2_t09",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "แปลว่าหัวหน้าไว้ใจครับ ลองจดสิ่งที่ลูกค้าต้องการไว้ชัดๆ ตั้งแต่ประชุมแรกจะช่วยได้มากครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s2_t10",
+     "idx": 24,
+     "speaker": "user",
+     "text": "เพื่อนเพิ่งกลับจากเชียงใหม่ ส่งรูปคาเฟ่ในสวนมาให้ดู อยากไปบ้างเลย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s2_t11",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "เชียงใหม่มีคาเฟ่สวยๆ เยอะครับ ช่วงหน้าหนาวอากาศดีเหมาะไปเที่ยวมากครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s2_t12",
+     "idx": 26,
+     "speaker": "user",
+     "text": "ขอบคุณค่ะ ไปทำงานต่อละ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s2_t13",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "ได้เลยครับ สู้ๆ ครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-02-28",
+   "turns": [
+    {
+     "turn_id": "c13_s3_t00",
+     "idx": 28,
+     "speaker": "user",
+     "text": "Hi ค่ะ วันนี้อารมณ์ดีมาก",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s3_t01",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ มีเรื่องดีอะไรครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s3_t02",
+     "idx": 30,
+     "speaker": "user",
+     "text": "เมื่อสองอาทิตย์ก่อนได้เลื่อนเป็นซีเนียร์ค่ะ ตรงวันวาเลนไทน์พอดี เป็นของขวัญให้ตัวเองเลย",
+     "facts": [
+      "f_promo"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s3_t03",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ ได้เป็นซีเนียร์แปลว่าผลงานเป็นที่ยอมรับ ช่วงแรกอาจต้องปรับตัวเรื่องดูแลน้องในทีมครับ",
+     "facts": [
+      "f_promo"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s3_t04",
+     "idx": 32,
+     "speaker": "user",
+     "text": "ต้องดูแลน้องในทีมสองคน ยังไม่รู้จะ feedback ยังไงไม่ให้น้องเสียใจ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s3_t05",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "ลองชมสิ่งที่ทำดีก่อน แล้วบอกสิ่งที่ปรับได้แบบเจาะจงพร้อมตัวอย่างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s3_t06",
+     "idx": 34,
+     "speaker": "user",
+     "text": "อาทิตย์ที่แล้วเลยพาน้องในทีมไปเลี้ยงที่คาเฟ่ดอกไม้แถวเอกมัย ถ่ายรูปกันเพลินมาก",
+     "facts": [
+      "f_cafe2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s3_t07",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "เป็นวิธีสร้างความสนิทในทีมที่ดีครับ คาเฟ่ดอกไม้ได้บรรยากาศสดใสด้วยครับ",
+     "facts": [
+      "f_cafe2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s3_t08",
+     "idx": 36,
+     "speaker": "user",
+     "text": "ข่าวดีอีกเรื่องคือขึ้นตาชั่งเมื่อเช้าเหลือ 57 แล้วค่ะ กางเกงตัวเก่ากลับมาใส่ได้อีกครั้ง",
+     "facts": [
+      "f_wt_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s3_t09",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ ลดได้แบบนี้แสดงว่าการออกกำลังกายและการกินเข้าที่แล้วครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s3_t10",
+     "idx": 38,
+     "speaker": "user",
+     "text": "มีคนบอกว่า intermittent fasting จะลดเร็วขึ้น จริงไหมคะ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s3_t11",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "ช่วยได้สำหรับบางคนครับ แต่สิ่งสำคัญคือพลังงานรวมทั้งวันและทำได้ต่อเนื่องครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s3_t12",
+     "idx": 40,
+     "speaker": "user",
+     "text": "วันหยุดนี้ว่าจะ clean ห้องใหม่ ของเยอะจนไม่มีที่ปูเสื่อ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s3_t13",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "ลองแยกของเป็นสามกอง เก็บ บริจาค และทิ้งครับ จะตัดสินใจง่ายขึ้นครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s3_t14",
+     "idx": 42,
+     "speaker": "user",
+     "text": "bye ค่ะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s3_t15",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "บายครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 4,
+   "date": "2026-03-21",
+   "turns": [
+    {
+     "turn_id": "c13_s4_t00",
+     "idx": 44,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ อากาศร้อนมากเลยช่วงนี้",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s4_t01",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ หน้าร้อนมาแล้วครับ ดื่มน้ำเยอะๆ นะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s4_t02",
+     "idx": 46,
+     "speaker": "user",
+     "text": "ร้อนแต่ยังไปพิลาทิสอยู่นะคะ ตอนนี้น้ำหนักนิ่งอยู่ที่ 57 มาสามอาทิตย์แล้ว ไม่ขยับลงเลย",
+     "facts": [
+      "f_wt_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s4_t03",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "ช่วงน้ำหนักนิ่งเป็นเรื่องปกติครับ ลองเปลี่ยนรูปแบบการออกกำลังกายหรือเพิ่มเวทเบาๆ จะช่วยกระตุ้นได้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s4_t04",
+     "idx": 48,
+     "speaker": "user",
+     "text": "ช่วงนี้ประชุมทั้งวัน แทบไม่มีเวลาทำงานจริงเลยค่ะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s4_t05",
+     "idx": 49,
+     "speaker": "assistant",
+     "text": "ลองบล็อกเวลาในปฏิทินไว้ทำงานที่ต้องใช้สมาธิครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s4_t06",
+     "idx": 50,
+     "speaker": "user",
+     "text": "แนะนำของขวัญวันเกิดแม่หน่อยค่ะ แม่ชอบปลูกต้นไม้",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s4_t07",
+     "idx": 51,
+     "speaker": "assistant",
+     "text": "กระถางต้นไม้สวยๆ หรือชุดอุปกรณ์ทำสวนน่ารักๆ ก็ดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s4_t08",
+     "idx": 52,
+     "speaker": "user",
+     "text": "ว่าจะซื้อชุดออกกำลังกายใหม่ให้ตัวเองด้วย ตั้งแต่เหลือ 57 ชุดเก่าหลวมหมดแล้ว",
+     "facts": [
+      "f_wt_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s4_t09",
+     "idx": 53,
+     "speaker": "assistant",
+     "text": "ชุดที่พอดีตัวจะช่วยให้เคลื่อนไหวคล่องขึ้นครับ ลองเลือกผ้าที่ระบายเหงื่อดีครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c13_s4_t10",
+     "idx": 54,
+     "speaker": "user",
+     "text": "โอเคค่ะ thank you มากๆ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s4_t11",
+     "idx": 55,
+     "speaker": "assistant",
+     "text": "ยินดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s4_t12",
+     "idx": 56,
+     "speaker": "user",
+     "text": "bye ค่า",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c13_s4_t13",
+     "idx": 57,
+     "speaker": "assistant",
+     "text": "บายครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  }
+ ]
+}

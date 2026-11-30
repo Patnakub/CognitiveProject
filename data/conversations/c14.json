@@ -1,0 +1,491 @@
+{
+ "conv_id": "c14",
+ "split": "test",
+ "persona": {
+  "name": "โอ๊ต",
+  "age": 32,
+  "job": "ช่างภาพงานแต่งงาน",
+  "notes": "พูดกันเอง ลงท้ายครับ มีสตูดิโอเล็กๆ"
+ },
+ "timeline": [
+  {
+   "date": "2025-06-01",
+   "event": "มีสตูดิโออยู่ย่านลาดพร้าว",
+   "fact_id": "f_studio_old"
+  },
+  {
+   "date": "2026-09-27",
+   "event": "ถ่ายงานแต่งที่หัวหิน",
+   "fact_id": "f_wed1"
+  },
+  {
+   "date": "2026-10-10",
+   "event": "ซื้อเลนส์ Sony 85mm f/1.4",
+   "fact_id": "f_lens"
+  },
+  {
+   "date": "2026-10-18",
+   "event": "ถ่ายงานแต่งที่เขาใหญ่",
+   "fact_id": "f_wed2"
+  },
+  {
+   "date": "2026-11-01",
+   "event": "ย้ายสตูดิโอไปอยู่ย่านอารีย์",
+   "fact_id": "f_studio_new"
+  },
+  {
+   "date": "2026-11-08",
+   "event": "ถ่ายงานแต่งที่เชียงใหม่",
+   "fact_id": "f_wed3"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_studio_old",
+   "planned_mentions": 3,
+   "sessions": [
+    1,
+    1,
+    2
+   ]
+  },
+  {
+   "fact_id": "f_studio_new",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  }
+ ],
+ "ku_direction": "old_more",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-10-03",
+   "turns": [
+    {
+     "turn_id": "c14_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "หวัดดีครับ เพิ่งเคลียร์รูปเสร็จ มีเวลาคุยหน่อย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ เคลียร์งานเสร็จแล้วพักบ้างนะครับ วันนี้อยากคุยเรื่องอะไรครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "อาทิตย์ที่แล้วไปถ่ายงานแต่งริมทะเลที่หัวหินมาครับ แดดแรงมากจนต้องรีทัชหน้าบ่าวสาวกันยาวเลย",
+     "facts": [
+      "f_wed1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "งานริมทะเลแสงแข็งมากครับ ครั้งหน้าลองใช้รีเฟลกเตอร์หรือถ่ายช่วงแดดเย็นจะช่วยได้ครับ",
+     "facts": [
+      "f_wed1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "ตอนนี้นั่งแต่งรูปอยู่ในสตูดิโอที่ลาดพร้าว แอร์เสียอีกแล้วร้อนมาก",
+     "facts": [
+      "f_studio_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "ลองเรียกช่างมาเช็กน้ำยาแอร์ครับ อุปกรณ์ถ่ายภาพก็ไม่ชอบความร้อนชื้นด้วยครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "มีวิธีคุยกับลูกค้าที่ขอไฟล์ดิบทั้งหมดไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "อธิบายว่าไฟล์ที่ส่งเป็นงานที่ผ่านการคัดและแต่งแล้วครับ ถ้าลูกค้ายืนยันอาจคิดค่าบริการเพิ่มครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "มีลูกค้าทักมาถามคิวถ่ายงานแต่งที่ภูเก็ตปีหน้าด้วย ยังไม่ได้ตอบเลย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "ถ้าเป็นงานต่างจังหวัดอย่าลืมรวมค่าเดินทางและที่พักไว้ในใบเสนอราคาครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "ช่วงนี้ลาดพร้าวรถติดเพราะก่อสร้าง ลูกค้าที่จะมาดูอัลบั้มที่สตูดิโอบ่นกันทุกคน",
+     "facts": [
+      "f_studio_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "ลองส่งแผนที่และแนะนำให้มาด้วยรถไฟฟ้าครับ หรือนัดดูอัลบั้มออนไลน์แทนก็ได้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "อยากทำพอร์ตใหม่ลงเว็บ ควรเลือกรูปกี่รูปดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "เลือกแค่รูปที่ดีที่สุดสักยี่สิบถึงสามสิบรูปครับ น้อยแต่คมดีกว่าเยอะแต่ปนครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s1_t14",
+     "idx": 14,
+     "speaker": "user",
+     "text": "ขอบคุณครับ ไปแต่งรูปต่อละ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s1_t15",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "ได้เลยครับ สู้ๆ ครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-10-24",
+   "turns": [
+    {
+     "turn_id": "c14_s2_t00",
+     "idx": 16,
+     "speaker": "user",
+     "text": "หวัดดีครับ อาทิตย์นี้ยุ่งสุดๆ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s2_t01",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ยุ่งเรื่องอะไรบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s2_t02",
+     "idx": 18,
+     "speaker": "user",
+     "text": "เมื่อสองอาทิตย์ก่อนตัดใจซื้อเลนส์ Sony 85mm f/1.4 มา ไว้ถ่ายพอร์เทรตบ่าวสาว หน้าชัดหลังละลายสวยมาก",
+     "facts": [
+      "f_lens"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s2_t03",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "เลนส์ระยะนี้เหมาะกับพอร์เทรตมากครับ รูรับแสงกว้างช่วยแยกตัวแบบออกจากฉากหลังได้ดีครับ",
+     "facts": [
+      "f_lens"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s2_t04",
+     "idx": 20,
+     "speaker": "user",
+     "text": "เมื่อวันอาทิตย์ที่แล้วได้ใช้จริงที่งานแต่งบนเขาใหญ่ หมอกลงตอนเช้า ได้รูปเจ้าสาวกับหมอกสวยมาก",
+     "facts": [
+      "f_wed2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s2_t05",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "บรรยากาศหมอกบนเขาเหมาะกับรูปแนวโรแมนติกมากครับ น่าจะได้ภาพที่ลูกค้าประทับใจครับ",
+     "facts": [
+      "f_wed2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s2_t06",
+     "idx": 22,
+     "speaker": "user",
+     "text": "ปัญหาคือเลนส์ใหม่หนักมาก ถือทั้งวันปวดข้อมือ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s2_t07",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "ลองใช้สายคล้องแบบสะพายเฉียงหรือที่ห้อยกล้องติดเข็มขัดครับ จะช่วยกระจายน้ำหนักได้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s2_t08",
+     "idx": 24,
+     "speaker": "user",
+     "text": "แต่งรูปงานนี้ทั้งคืนที่สตูดิโอลาดพร้าว แอร์ซ่อมแล้วแต่เสียงดังจนนอนไม่ได้",
+     "facts": [
+      "f_studio_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s2_t09",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "ถ้าต้องค้างที่สตูดิโอบ่อย ลองแยกมุมพักผ่อนให้ห่างจากเครื่องแอร์ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s2_t10",
+     "idx": 26,
+     "speaker": "user",
+     "text": "มีเทคนิคแต่งสีโทนฟิล์มให้ดูธรรมชาติไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s2_t11",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "ลดความอิ่มสีลงนิดหน่อย ยกเงาไม่ให้ดำสนิท แล้วเพิ่มเกรนบางๆ ครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s2_t12",
+     "idx": 28,
+     "speaker": "user",
+     "text": "ลูกค้าบางคนส่งรูปตัวอย่างจาก Pinterest มาให้ถ่ายตาม ปวดหัวมาก",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s2_t13",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "ลองถามว่าชอบอะไรในรูปนั้น เช่น โทนสีหรืออารมณ์ แล้วปรับให้เข้ากับสถานที่จริงครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s2_t14",
+     "idx": 30,
+     "speaker": "user",
+     "text": "ไปละครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s2_t15",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "พักผ่อนบ้างนะครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-11-14",
+   "turns": [
+    {
+     "turn_id": "c14_s3_t00",
+     "idx": 32,
+     "speaker": "user",
+     "text": "หวัดดีครับ มีเรื่องอัปเดตเยอะเลย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s3_t01",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ เล่ามาได้เลยครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s3_t02",
+     "idx": 34,
+     "speaker": "user",
+     "text": "วันที่ 1 ย้ายสตูดิโอมาอยู่ย่านอารีย์แล้วครับ ใกล้รถไฟฟ้า ลูกค้ามาง่ายขึ้นเยอะ",
+     "facts": [
+      "f_studio_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s3_t03",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "ทำเลใกล้รถไฟฟ้าช่วยลูกค้าได้มากครับ ยินดีด้วยกับสตูดิโอใหม่ครับ",
+     "facts": [
+      "f_studio_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s3_t04",
+     "idx": 36,
+     "speaker": "user",
+     "text": "ยังจัดของไม่เสร็จ กล่องอุปกรณ์กองเต็มห้อง",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s3_t05",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "จัดโซนอุปกรณ์ที่ใช้บ่อยไว้ใกล้มือก่อนครับ ที่เหลือค่อยทยอยจัดครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s3_t06",
+     "idx": 38,
+     "speaker": "user",
+     "text": "อาทิตย์ที่แล้วบินไปถ่ายงานแต่งที่เชียงใหม่มา งานในสวนสไตล์ล้านนา สวยมากครับ",
+     "facts": [
+      "f_wed3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s3_t07",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "งานแต่งสไตล์ล้านนามีรายละเอียดสวยๆ ให้ถ่ายเยอะครับ ทั้งผ้าทอและโคมไฟครับ",
+     "facts": [
+      "f_wed3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s3_t08",
+     "idx": 40,
+     "speaker": "user",
+     "text": "ทางเหนือช่วงนี้หนาวแล้ว แบตกล้องหมดไวกว่าปกติ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s3_t09",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "อากาศเย็นทำให้แบตลดเร็วครับ เก็บแบตสำรองไว้ในกระเป๋าเสื้อใกล้ตัวจะช่วยได้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c14_s3_t10",
+     "idx": 42,
+     "speaker": "user",
+     "text": "ปีหน้าว่าจะขึ้นราคาแพ็กเกจ กลัวลูกค้าหนี",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s3_t11",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "ขึ้นราคาพร้อมเพิ่มสิ่งที่ลูกค้าได้ เช่น อัลบั้มหรือวิดีโอสั้น จะทำให้ลูกค้ารับได้ง่ายขึ้นครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s3_t12",
+     "idx": 44,
+     "speaker": "user",
+     "text": "ทำวิดีโอสั้นไฮไลต์งานแต่งต้องใช้กล้องแยกไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s3_t13",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "ใช้กล้องตัวเดียวได้ครับ แต่ถ้ามีผู้ช่วยถือกล้องอีกตัวจะได้มุมหลากหลายกว่าครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s3_t14",
+     "idx": 46,
+     "speaker": "user",
+     "text": "ขอบคุณครับ บาย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c14_s3_t15",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "บายครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  }
+ ]
+}

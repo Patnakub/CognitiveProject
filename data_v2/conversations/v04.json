@@ -1,0 +1,1045 @@
+{
+ "conv_id": "v04",
+ "split": "test",
+ "persona": {
+  "name": "ใบเตย",
+  "age": 25,
+  "job": "นักเขียนคอนเทนต์ท่องเที่ยวฟรีแลนซ์",
+  "notes": "ลงท้ายค่ะ เป็นวีแกน เรียนปั้นเซรามิก เดินทางบ่อย"
+ },
+ "timeline": [
+  {
+   "date": "2025-06-01",
+   "event": "เขียนบทความให้เว็บเที่ยวไหนดีเป็นหลัก",
+   "fact_id": "f_client_old"
+  },
+  {
+   "date": "2025-09-01",
+   "event": "พักคอนโดแถวอ่อนนุช",
+   "fact_id": "f_home_old"
+  },
+  {
+   "date": "2025-12-01",
+   "event": "ใช้กล้อง Ricoh GR III ถ่ายรูปลงบทความ",
+   "fact_id": "f_cam"
+  },
+  {
+   "date": "2026-04-01",
+   "event": "เรียนปั้นเซรามิกที่ดินดีสตูดิโอ",
+   "fact_id": "f_studio"
+  },
+  {
+   "date": "2026-05-03",
+   "event": "ทริปทำคอนเทนต์ที่น่าน",
+   "fact_id": "f_trip1"
+  },
+  {
+   "date": "2026-05-09",
+   "event": "ช่างภาพในทริปใช้ Sony A7C",
+   "fact_id": "d_cam_photographer",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-05-09",
+   "event": "เพื่อนเรียนเซรามิกที่โคลนแลนด์",
+   "fact_id": "d_studio_friend",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-05-15",
+   "event": "เปลี่ยนลูกค้าหลักเป็นนิตยสารออนไลน์เดินทางไกล",
+   "fact_id": "f_client_new"
+  },
+  {
+   "date": "2026-05-24",
+   "event": "ย้ายไปห้องเช่าแถวจตุจักร",
+   "fact_id": "f_home_new"
+  },
+  {
+   "date": "2026-05-27",
+   "event": "ทริปทำคอนเทนต์ที่ตราด เกาะกูด",
+   "fact_id": "f_trip2"
+  },
+  {
+   "date": "2026-05-30",
+   "event": "โฆษณากล้อง Fujifilm X100VI",
+   "fact_id": "d_cam_ad",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-05-30",
+   "event": "เพื่อนย้ายไปคอนโดแถวบางนา",
+   "fact_id": "d_home_friend",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-06-13",
+   "event": "ทริปทำคอนเทนต์ที่แม่ฮ่องสอน",
+   "fact_id": "f_trip3"
+  },
+  {
+   "date": "2026-06-20",
+   "event": "เพื่อนนักเขียนเขียนให้เพจเที่ยวมูมู่เป็นหลัก",
+   "fact_id": "d_client_friend",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-06-20",
+   "event": "เพื่อนนักเขียนไปทริปภูเก็ต",
+   "fact_id": "d_trip_friend",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-06-20",
+   "event": "โฆษณาสตูดิโอมัดดี้มายด์",
+   "fact_id": "d_studio_ad",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-07-11",
+   "event": "เกือบซื้อกล้อง Canon R8 (ไม่ได้ซื้อ)",
+   "fact_id": "d_cam_plan",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-07-11",
+   "event": "เคยจองคอร์สเคลย์ทาวน์ (ยกเลิก)",
+   "fact_id": "d_studio_plan",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-07-11",
+   "event": "ลูกค้าเสนอทริปกระบี่ (ปฏิเสธ)",
+   "fact_id": "d_trip_offer",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-07-11",
+   "event": "เพื่อนชวนไปร้านสเต๊กเนื้อวัวร้านประจำของเพื่อน (กับดัก abstention)",
+   "fact_id": "d_trap_beef",
+   "kind": "decoy"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_cam",
+   "planned_mentions": 3,
+   "sessions": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_studio",
+   "planned_mentions": 3,
+   "sessions": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_trip1",
+   "planned_mentions": 2,
+   "sessions": [
+    1,
+    2
+   ]
+  },
+  {
+   "fact_id": "f_trip2",
+   "planned_mentions": 2,
+   "sessions": [
+    2,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_trip3",
+   "planned_mentions": 2,
+   "sessions": [
+    3,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_home_old",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_home_new",
+   "planned_mentions": 4,
+   "sessions": [
+    2,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_client_old",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_client_new",
+   "planned_mentions": 4,
+   "sessions": [
+    2,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "fact_id": "d_cam_photographer",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_studio_friend",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_cam_ad",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_home_friend",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_client_friend",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_trip_friend",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_studio_ad",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_cam_plan",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_studio_plan",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_trip_offer",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_trap_beef",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  }
+ ],
+ "ku_direction": "new_more",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-05-09",
+   "turns": [
+    {
+     "turn_id": "v04_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ เพิ่งส่งงานเสร็จ ขอพักสมองหน่อย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v04_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ส่งงานเสร็จแล้วพักให้เต็มที่นะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v04_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "ตอนนี้ฉันพักอยู่คอนโดแถวอ่อนนุชค่ะ ห้องเล็กแต่เดินไปบีทีเอสได้",
+     "facts": [
+      "f_home_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "ห้องใกล้รถไฟฟ้าสะดวกมากครับ โดยเฉพาะคนที่ต้องออกเดินทางบ่อยครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "งานหลักตอนนี้คือเขียนบทความให้เว็บเที่ยวไหนดี เดือนละแปดชิ้น",
+     "facts": [
+      "f_client_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "เดือนละแปดชิ้นถือว่าเยอะครับ ลองวางตารางเขียนล่วงหน้าเป็นสัปดาห์ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "อาทิตย์ที่แล้วเพิ่งกลับจากทริปน่าน ไปเก็บรูปร้านกาแฟกลางนาข้าวมาเขียน",
+     "facts": [
+      "f_trip1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "น่านช่วงนี้นาข้าวเขียวสวยครับ น่าจะได้รูปดีๆ เยอะครับ",
+     "facts": [
+      "f_trip1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "ใช้ Ricoh GR III ตัวเล็กๆ ถ่ายทั้งทริป พกใส่กระเป๋ากางเกงได้เลย",
+     "facts": [
+      "f_cam"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "GR III เลนส์คมและเล็กมากครับ เหมาะกับงานท่องเที่ยวที่ต้องเดินเยอะครับ",
+     "facts": [
+      "f_cam"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "ช่างภาพที่ไปทริปด้วยใช้กล้องรุ่น Sony A7C ถ่ายรูปลงบทความ ภาพชัดมาก",
+     "facts": [
+      "d_cam_photographer"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "Sony A7C เป็นฟูลเฟรมขนาดเล็กครับ ไฟล์มีรายละเอียดสูงครับ",
+     "facts": [
+      "d_cam_photographer"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "เย็นวันพุธฉันไปปั้นเซรามิกที่ดินดีสตูดิโอ ได้แก้วเบี้ยวๆ มาใบหนึ่ง",
+     "facts": [
+      "f_studio"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "แก้วใบแรกเบี้ยวเป็นเรื่องปกติครับ ฝึกตั้งศูนย์ดินบนแป้นหมุนบ่อยๆ จะดีขึ้นครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s1_t14",
+     "idx": 14,
+     "speaker": "user",
+     "text": "เพื่อนฉันเรียนปั้นเซรามิกที่สตูดิโอชื่อโคลนแลนด์แถวทองหล่อ เขาปั้นจานได้แล้ว",
+     "facts": [
+      "d_studio_friend"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s1_t15",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "แต่ละสตูดิโอสอนเทคนิคต่างกันครับ ลองแลกเปลี่ยนกับเพื่อนดูครับ",
+     "facts": [
+      "d_studio_friend"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s1_t16",
+     "idx": 16,
+     "speaker": "user",
+     "text": "เป็นวีแกนแล้วไปเที่ยวต่างจังหวัดหาอะไรกินยากมากค่ะ มีเทคนิคไหม",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s1_t17",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "ลองค้นร้านอาหารเจหรือมังสวิรัติล่วงหน้า และพกถั่วหรือขนมปังติดกระเป๋าไว้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s1_t18",
+     "idx": 18,
+     "speaker": "user",
+     "text": "ขอบคุณค่ะ ไปนอนก่อนนะคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v04_s1_t19",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "ฝันดีครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-05-30",
+   "turns": [
+    {
+     "turn_id": "v04_s2_t00",
+     "idx": 20,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ ช่วงนี้ยุ่งสุดๆ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v04_s2_t01",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ยุ่งเรื่องอะไรบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v04_s2_t02",
+     "idx": 22,
+     "speaker": "user",
+     "text": "ย้ายห้องแล้วค่ะ ตอนนี้เช่าห้องใหม่แถวจตุจักร ขนของเสร็จเมื่อวันอาทิตย์ที่แล้ว",
+     "facts": [
+      "f_home_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s2_t03",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ แถวจตุจักรมีของกินเยอะ ร้านวีแกนก็น่าจะหาง่ายครับ",
+     "facts": [
+      "f_home_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s2_t04",
+     "idx": 24,
+     "speaker": "user",
+     "text": "แล้วก็เปลี่ยนลูกค้าหลักด้วย ตอนนี้เขียนประจำให้นิตยสารออนไลน์เดินทางไกล เริ่มกลางเดือน",
+     "facts": [
+      "f_client_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s2_t05",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "นิตยสารออนไลน์มักต้องการบทความยาวและลึกขึ้นครับ ช่วงแรกลองถามบรรณาธิการเรื่องสไตล์ที่ต้องการครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s2_t06",
+     "idx": 26,
+     "speaker": "user",
+     "text": "เมื่อวันพุธไปทริปตราดสามวัน เก็บรูปเกาะกูดมาเพียบ",
+     "facts": [
+      "f_trip2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s2_t07",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "เกาะกูดน้ำใสมากครับ ช่วงนี้คนยังไม่เยอะ เหมาะถ่ายรูปครับ",
+     "facts": [
+      "f_trip2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s2_t08",
+     "idx": 28,
+     "speaker": "user",
+     "text": "บทความทริปน่านลงไปแล้ว คนแชร์เยอะกว่าที่คิด",
+     "facts": [
+      "f_trip1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s2_t09",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "ดีครับ ร้านกาแฟกลางนาข้าวเป็นมุมที่คนชอบครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s2_t10",
+     "idx": 30,
+     "speaker": "user",
+     "text": "ที่ตราดฝนตกตลอด GR III เปียกจนต้องเอาไปผึ่งในกล่องข้าวสาร",
+     "facts": [
+      "f_cam"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s2_t11",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "กล้อง GR III ไม่กันน้ำครับ ครั้งหน้าพกถุงกันน้ำหรือซองซิลิกาเจลไปด้วยครับ",
+     "facts": [
+      "f_cam"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s2_t12",
+     "idx": 32,
+     "speaker": "user",
+     "text": "เห็นโฆษณาบอกว่ากล้องรุ่น Fujifilm X100VI เหมาะกับคนถ่ายรูปลงบทความท่องเที่ยวที่สุด",
+     "facts": [
+      "d_cam_ad"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s2_t13",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "X100VI สีสวยและมีฟิล์มซิมูเลชันครับ แต่ราคาสูงและหาซื้อยากครับ",
+     "facts": [
+      "d_cam_ad"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s2_t14",
+     "idx": 34,
+     "speaker": "user",
+     "text": "เพื่อนสนิทฉันก็เพิ่งย้ายไปพักอยู่คอนโดแถวบางนา บอกว่าไกลแต่ห้องใหญ่",
+     "facts": [
+      "d_home_friend"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s2_t15",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "คอนโดแถวบางนาราคาย่อมเยากว่าในเมืองครับ ได้พื้นที่มากขึ้นครับ",
+     "facts": [
+      "d_home_friend"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s2_t16",
+     "idx": 36,
+     "speaker": "user",
+     "text": "ดินดีสตูดิโอเพิ่งเผาแก้วใบแรกของฉันออกมา สีเคลือบออกเขียวสวยมาก",
+     "facts": [
+      "f_studio"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s2_t17",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "ดีใจด้วยครับ แก้วใบแรกจากเตาเผาเป็นความภูมิใจครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s2_t18",
+     "idx": 38,
+     "speaker": "user",
+     "text": "ขอบคุณค่ะ ไปจัดห้องต่อ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v04_s2_t19",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "ได้ครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-06-20",
+   "turns": [
+    {
+     "turn_id": "v04_s3_t00",
+     "idx": 40,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ เพิ่งกลับจากภาคเหนือ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v04_s3_t01",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ไปไหนมาครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v04_s3_t02",
+     "idx": 42,
+     "speaker": "user",
+     "text": "เสาร์ที่แล้วไปทริปแม่ฮ่องสอน ปางอุ๋งหมอกหนามาก ได้รูปสวยสุดในปีนี้",
+     "facts": [
+      "f_trip3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s3_t03",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "ปางอุ๋งช่วงหน้าฝนหมอกลงสวยครับ น่าจะเป็นบทความที่คนชอบครับ",
+     "facts": [
+      "f_trip3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s3_t04",
+     "idx": 44,
+     "speaker": "user",
+     "text": "บทความเกาะกูดจากทริปตราดยังเขียนไม่เสร็จเลย ภาพเยอะจนเลือกไม่ถูก",
+     "facts": [
+      "f_trip2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s3_t05",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "ลองเลือกภาพที่เล่าเรื่องได้ครบตั้งแต่ต้นจนจบสักสิบภาพก่อนครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s3_t06",
+     "idx": 46,
+     "speaker": "user",
+     "text": "บรรณาธิการของเดินทางไกลขอให้บทความมีแผนที่เส้นทางประกอบทุกชิ้น",
+     "facts": [
+      "f_client_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s3_t07",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "แผนที่ช่วยให้ผู้อ่านวางแผนตามได้ง่ายครับ ใช้เครื่องมือทำแผนที่ออนไลน์ฟรีก็พอครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s3_t08",
+     "idx": 48,
+     "speaker": "user",
+     "text": "เพื่อนนักเขียนอีกคนเปลี่ยนไปเขียนบทความให้เพจเที่ยวมูมู่เป็นหลักแทน บอกว่ารายได้ดีกว่า",
+     "facts": [
+      "d_client_friend"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s3_t09",
+     "idx": 49,
+     "speaker": "assistant",
+     "text": "เพจท่องเที่ยวสายมูกำลังเป็นที่นิยมครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s3_t10",
+     "idx": 50,
+     "speaker": "user",
+     "text": "เพื่อนนักเขียนเพิ่งไปทริปทำคอนเทนต์ที่ภูเก็ตมา ได้พักวิลล่าฟรีด้วย",
+     "facts": [
+      "d_trip_friend"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s3_t11",
+     "idx": 51,
+     "speaker": "assistant",
+     "text": "งานรีวิวที่พักที่ภูเก็ตมักได้สิทธิพิเศษแบบนี้ครับ",
+     "facts": [
+      "d_trip_friend"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s3_t12",
+     "idx": 52,
+     "speaker": "user",
+     "text": "ในไอจีมีโฆษณาสตูดิโอปั้นเซรามิกชื่อมัดดี้มายด์ เปิดคอร์สแป้นหมุนใหม่",
+     "facts": [
+      "d_studio_ad"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s3_t13",
+     "idx": 53,
+     "speaker": "assistant",
+     "text": "ถ้าสนใจคอร์สของมัดดี้มายด์ลองดูรีวิวผู้เรียนก่อนครับ",
+     "facts": [
+      "d_studio_ad"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s3_t14",
+     "idx": 54,
+     "speaker": "user",
+     "text": "ห้องใหม่แถวจตุจักรใกล้สวนรถไฟ ตอนเช้าไปวิ่งได้",
+     "facts": [
+      "f_home_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s3_t15",
+     "idx": 55,
+     "speaker": "assistant",
+     "text": "สวนรถไฟใกล้จตุจักรร่มรื่นครับ วิ่งตอนเช้าอากาศดีครับ",
+     "facts": [
+      "f_home_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s3_t16",
+     "idx": 56,
+     "speaker": "user",
+     "text": "เสาร์อาทิตย์ตลาดนัดจตุจักรคนเยอะมาก เดินออกจากห้องลำบาก",
+     "facts": [
+      "f_home_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s3_t17",
+     "idx": 57,
+     "speaker": "assistant",
+     "text": "ช่วงตลาดนัดลองออกจากห้องเช้าหรือใช้ทางเลี่ยงครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s3_t18",
+     "idx": 58,
+     "speaker": "user",
+     "text": "สัปดาห์หน้าต้องส่งต้นฉบับให้เดินทางไกลสองชิ้น ยังเขียนไม่ถึงครึ่ง",
+     "facts": [
+      "f_client_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s3_t19",
+     "idx": 59,
+     "speaker": "assistant",
+     "text": "ลองแบ่งเขียนวันละชิ้นครับ จะไม่หนักเกินไปครับ",
+     "facts": [],
+     "filler": false
+    }
+   ]
+  },
+  {
+   "session_id": 4,
+   "date": "2026-07-11",
+   "turns": [
+    {
+     "turn_id": "v04_s4_t00",
+     "idx": 60,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ วันนี้ฝนตกทั้งวัน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v04_s4_t01",
+     "idx": 61,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ อยู่บ้านพักผ่อนก็ดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v04_s4_t02",
+     "idx": 62,
+     "speaker": "user",
+     "text": "ฝนตกทีไรซอยหน้าห้องแถวจตุจักรน้ำท่วมขังทุกที",
+     "facts": [
+      "f_home_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s4_t03",
+     "idx": 63,
+     "speaker": "assistant",
+     "text": "ลองหารองเท้ากันน้ำไว้ใส่ช่วงหน้าฝนครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s4_t04",
+     "idx": 64,
+     "speaker": "user",
+     "text": "บรรณาธิการเดินทางไกลชอบงานล่าสุด ขอให้เขียนซีรีส์ภาคเหนือต่ออีกสามตอน",
+     "facts": [
+      "f_client_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s4_t05",
+     "idx": 65,
+     "speaker": "assistant",
+     "text": "ได้งานต่อเนื่องแบบนี้ดีมากครับ แสดงว่าบรรณาธิการไว้ใจฝีมือครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s4_t06",
+     "idx": 66,
+     "speaker": "user",
+     "text": "รูปหมอกที่แม่ฮ่องสอนถูกเลือกไปขึ้นปกออนไลน์ด้วย ดีใจมาก",
+     "facts": [
+      "f_trip3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s4_t07",
+     "idx": 67,
+     "speaker": "assistant",
+     "text": "ภาพปกจากแม่ฮ่องสอนเป็นการยอมรับฝีมือที่ดีครับ ยินดีด้วยครับ",
+     "facts": [
+      "f_trip3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s4_t08",
+     "idx": 68,
+     "speaker": "user",
+     "text": "รูปปกนั่นถ่ายด้วย GR III ตัวเดิม คนไม่เชื่อว่าถ่ายจากกล้องเล็กขนาดนี้",
+     "facts": [
+      "f_cam"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s4_t09",
+     "idx": 69,
+     "speaker": "assistant",
+     "text": "GR III เซนเซอร์ใหญ่กว่าที่หน้าตากล้องบอกครับ ภาพจึงออกมาดีครับ",
+     "facts": [
+      "f_cam"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s4_t10",
+     "idx": 70,
+     "speaker": "user",
+     "text": "เคยเกือบซื้อกล้องรุ่น Canon R8 มาถ่ายรูปลงบทความ แต่สุดท้ายไม่ได้ซื้อ",
+     "facts": [
+      "d_cam_plan"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s4_t11",
+     "idx": 71,
+     "speaker": "assistant",
+     "text": "R8 เป็นฟูลเฟรมที่เบาครับ แต่ถ้ากล้องเดิมยังตอบโจทย์ก็ไม่จำเป็นต้องเปลี่ยนครับ",
+     "facts": [
+      "d_cam_plan"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s4_t12",
+     "idx": 72,
+     "speaker": "user",
+     "text": "ที่ดินดีสตูดิโอครูให้ลองปั้นจานแบนใบใหญ่ ยากกว่าแก้วเยอะ",
+     "facts": [
+      "f_studio"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s4_t13",
+     "idx": 73,
+     "speaker": "assistant",
+     "text": "จานแบนต้องคุมความหนาให้เท่ากันทั้งใบครับ ไม่อย่างนั้นจะแตกตอนเผาครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s4_t14",
+     "idx": 74,
+     "speaker": "user",
+     "text": "เคยจองคอร์สปั้นเซรามิกที่สตูดิโอชื่อเคลย์ทาวน์ไว้ แต่ยกเลิกก่อนเริ่มเรียน",
+     "facts": [
+      "d_studio_plan"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s4_t15",
+     "idx": 75,
+     "speaker": "assistant",
+     "text": "ยกเลิกแล้วได้ที่เรียนที่ถูกใจก็ดีครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s4_t16",
+     "idx": 76,
+     "speaker": "user",
+     "text": "ลูกค้ารายหนึ่งเสนอทริปทำคอนเทนต์ที่กระบี่มาให้ แต่ฉันปฏิเสธไปเพราะชนกับงานเดิม",
+     "facts": [
+      "d_trip_offer"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s4_t17",
+     "idx": 77,
+     "speaker": "assistant",
+     "text": "การเลือกงานที่ไม่ชนกันช่วยรักษาคุณภาพงานได้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s4_t18",
+     "idx": 78,
+     "speaker": "user",
+     "text": "เพื่อนชวนไปร้านสเต๊กเนื้อวัวที่เป็นร้านประจำของเขาแถวเอกมัย ฉันเลยสั่งแค่สลัด",
+     "facts": [
+      "d_trap_beef"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v04_s4_t19",
+     "idx": 79,
+     "speaker": "assistant",
+     "text": "หลายร้านสเต๊กมีเมนูผักให้เลือกครับ ลองถามว่าน้ำสลัดมีส่วนผสมจากสัตว์ไหมครับ",
+     "facts": [
+      "d_trap_beef"
+     ],
+     "filler": false
+    }
+   ]
+  }
+ ]
+}

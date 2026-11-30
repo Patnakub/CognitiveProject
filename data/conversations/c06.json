@@ -1,0 +1,628 @@
+{
+ "conv_id": "c06",
+ "split": "test",
+ "persona": {
+  "name": "บอส",
+  "age": 26,
+  "job": "นักออกแบบกราฟิกฟรีแลนซ์",
+  "notes": "พูดกันเอง ชอบเล่นเกม ดื่มกาแฟเยอะ"
+ },
+ "timeline": [
+  {
+   "date": "2025-11-01",
+   "event": "ใช้ไอโฟน 13",
+   "fact_id": "f_phone_old"
+  },
+  {
+   "date": "2026-04-20",
+   "event": "รับงานออกแบบโลโก้ร้านชานมเจ้าแรกของปี",
+   "fact_id": "f_job1"
+  },
+  {
+   "date": "2026-05-15",
+   "event": "รับงานออกแบบโลโก้คลินิกทันตกรรม",
+   "fact_id": "f_job2"
+  },
+  {
+   "date": "2026-06-01",
+   "event": "ซื้อแท็บเล็ตวาดรูป Wacom Intuos Pro",
+   "fact_id": "f_tablet"
+  },
+  {
+   "date": "2026-06-05",
+   "event": "รับงานออกแบบโลโก้ร้านกาแฟ",
+   "fact_id": "f_job3"
+  },
+  {
+   "date": "2026-06-28",
+   "event": "เปลี่ยนมือถือเป็น Pixel 9",
+   "fact_id": "f_phone_new"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_phone_old",
+   "planned_mentions": 4,
+   "sessions": [
+    1,
+    2,
+    2,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_phone_new",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  }
+ ],
+ "ku_direction": "old_more",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-05-02",
+   "turns": [
+    {
+     "turn_id": "c06_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "หวัดดีครับ นั่งปั่นงานอยู่ร้านกาแฟ เลยมาคุยแก้เบื่อ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ปั่นงานอะไรอยู่ครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "โลโก้ร้านชานมครับ เป็นงานโลโก้งานแรกของปีที่รับมาเมื่อปลายเดือนก่อน ลูกค้าอยากได้มาสคอตเป็นหมีถือแก้วชานม",
+     "facts": [
+      "f_job1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "โจทย์น่ารักครับ ลองร่างหมีให้เส้นเรียบง่าย ย่อเหลือขนาดเล็กบนแก้วแล้วยังดูออกครับ",
+     "facts": [
+      "f_job1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "ร่างเสร็จแล้วถ่ายรูปส่งลูกค้าด้วยไอโฟน 13 แต่สีเพี้ยนไปหมด ลูกค้าว่าหมีออกเขียว",
+     "facts": [
+      "f_phone_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "ภาพถ่ายจากกระดาษมักสีเพี้ยนตามแสงครับ ส่งเป็นไฟล์ดิจิทัลจากโปรแกรมโดยตรงจะได้สีตรงกว่าครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "กาแฟวันนี้แก้วที่สามแล้ว ใจสั่นนิดๆ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "สามแก้วอาจมากไปครับ ลองสลับเป็นน้ำเปล่าหรือชาไม่มีคาเฟอีนบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "เมื่อคืนเล่นเกมจนตีสามด้วย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "นอนน้อยบวกกาแฟเยอะจะยิ่งใจสั่นครับ คืนนี้ลองเข้านอนเร็วขึ้นนะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "ฟรีแลนซ์ควรตั้งราคาโลโก้ประมาณเท่าไหร่ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "ขึ้นกับประสบการณ์และขอบเขตงานครับ ควรระบุจำนวนรอบแก้ไขและไฟล์ที่ส่งมอบให้ชัดตั้งแต่แรกครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "ร้านเบเกอรี่ข้างคอนโดชื่อบัตเตอร์ฮักครับ ครัวซองต์อร่อยมาก ผมแวะซื้อทุกเช้า",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "ร้านเบเกอรี่ใกล้บ้านอร่อยๆ หายากครับ แต่กาแฟกับขนมทุกเช้าอาจหวานเกินไปนะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s1_t14",
+     "idx": 14,
+     "speaker": "user",
+     "text": "ฮ่าๆ ครับ ไปทำงานต่อละ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s1_t15",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "สู้ๆ ครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-05-23",
+   "turns": [
+    {
+     "turn_id": "c06_s2_t00",
+     "idx": 16,
+     "speaker": "user",
+     "text": "หวัดดีครับ วันนี้ฝนตกทั้งวัน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s2_t01",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ฝนตกแบบนี้นั่งทำงานในบ้านสบายดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s2_t02",
+     "idx": 18,
+     "speaker": "user",
+     "text": "พอดีมีงานใหม่เข้ามาเมื่ออาทิตย์ที่แล้ว เป็นโลโก้คลินิกทันตกรรม ลูกค้าอยากได้ฟันยิ้มแต่ไม่อยากให้ดูเป็นการ์ตูน",
+     "facts": [
+      "f_job2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s2_t03",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "ลองใช้รูปทรงฟันแบบเรขาคณิตเรียบๆ กับโทนสีฟ้าขาว จะดูสะอาดและน่าเชื่อถือครับ",
+     "facts": [
+      "f_job2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s2_t04",
+     "idx": 20,
+     "speaker": "user",
+     "text": "ไอโฟน 13 แบตเสื่อมแล้ว คุยกับลูกค้าแป๊บเดียวเหลือยี่สิบเปอร์เซ็นต์",
+     "facts": [
+      "f_phone_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s2_t05",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "แบตเตอรี่ที่สุขภาพต่ำกว่าแปดสิบเปอร์เซ็นต์ควรเปลี่ยนครับ เปลี่ยนแบตที่ศูนย์ถูกกว่าซื้อเครื่องใหม่เยอะครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s2_t06",
+     "idx": 22,
+     "speaker": "user",
+     "text": "ช่วงนี้เล่นเกมแนวโรกไลต์ ติดมาก",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s2_t07",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "เกมแนวนี้เล่นทีละรอบสั้นๆ แต่หยุดยากครับ ตั้งเวลาเล่นไว้จะช่วยได้ครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s2_t08",
+     "idx": 24,
+     "speaker": "user",
+     "text": "ว่าจะเอาไอโฟน 13 ไปเปลี่ยนแบตอาทิตย์หน้า ระหว่างนี้พกพาวเวอร์แบงก์ไปก่อน",
+     "facts": [
+      "f_phone_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s2_t09",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "ดีครับ ก่อนส่งซ่อมอย่าลืมสำรองข้อมูลขึ้นคลาวด์ก่อนนะครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s2_t10",
+     "idx": 26,
+     "speaker": "user",
+     "text": "ลูกค้าบางคนทักมาตอนตีหนึ่ง ควรตอบไหมครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s2_t11",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "ลองกำหนดเวลาทำการและแจ้งลูกค้าตั้งแต่แรกครับ จะได้ไม่ต้องรู้สึกว่าต้องตอบตลอดเวลาครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s2_t12",
+     "idx": 28,
+     "speaker": "user",
+     "text": "จริงครับ เดี๋ยวเขียนไว้ในใบเสนอราคาเลย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s2_t13",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "ดีครับ ชัดเจนตั้งแต่ต้นจะลดปัญหาทีหลังครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s2_t14",
+     "idx": 30,
+     "speaker": "user",
+     "text": "ไปละครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s2_t15",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "ได้เลยครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-06-13",
+   "turns": [
+    {
+     "turn_id": "c06_s3_t00",
+     "idx": 32,
+     "speaker": "user",
+     "text": "หวัดดีครับ ช่วงนี้งานเข้าเยอะดี",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s3_t01",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ดีใจด้วยครับ มีงานอะไรบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s3_t02",
+     "idx": 34,
+     "speaker": "user",
+     "text": "ก่อนอื่นเลย ต้นเดือนเพิ่งถอยแท็บเล็ตวาดรูป Wacom Intuos Pro มา วาดเส้นลื่นกว่าเมาส์เยอะ",
+     "facts": [
+      "f_tablet"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s3_t03",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "แท็บเล็ตรุ่นนี้ไวต่อแรงกดดีครับ ลองตั้งค่าแรงกดให้เข้ากับมือตัวเองก่อนใช้งานจริงครับ",
+     "facts": [
+      "f_tablet"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s3_t04",
+     "idx": 36,
+     "speaker": "user",
+     "text": "เพิ่งได้ใช้กับงานโลโก้ร้านกาแฟที่รับมาเมื่อวันศุกร์ก่อน ลูกค้าอยากได้ลายเส้นแบบวาดมือ",
+     "facts": [
+      "f_job3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s3_t05",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "ลายเส้นวาดมือกับร้านกาแฟเข้ากันดีครับ ลองทำเวอร์ชันขาวดำไว้ด้วยสำหรับปั๊มบนแก้วกระดาษครับ",
+     "facts": [
+      "f_job3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s3_t06",
+     "idx": 38,
+     "speaker": "user",
+     "text": "ร้านนี้คั่วเมล็ดเองด้วย เลยได้กาแฟฟรีเป็นของแถม",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s3_t07",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "ได้กาแฟดีๆ ฟรีถือว่าคุ้มครับ แต่อย่าลืมเรื่องจำนวนแก้วต่อวันนะครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s3_t08",
+     "idx": 40,
+     "speaker": "user",
+     "text": "ไอโฟน 13 เปลี่ยนแบตแล้วยังร้อนเวลาเปิดแอปวาดรูป ไม่รู้จะทนได้อีกนานแค่ไหน",
+     "facts": [
+      "f_phone_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s3_t09",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "ถ้าเครื่องร้อนบ่อยลองปิดแอปเบื้องหลังและอัปเดตระบบดูก่อนครับ ถ้ายังไม่ดีขึ้นอาจถึงเวลาพิจารณาเครื่องใหม่ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s3_t10",
+     "idx": 42,
+     "speaker": "user",
+     "text": "อยากหาเก้าอี้ทำงานดีๆ นั่งนานแล้วปวดหลัง",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s3_t11",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "เลือกเก้าอี้ที่ปรับรองรับหลังส่วนล่างและที่วางแขนได้ครับ ลองนั่งจริงก่อนซื้อจะดีที่สุดครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s3_t12",
+     "idx": 44,
+     "speaker": "user",
+     "text": "งบไม่เกินหมื่นพอมีไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s3_t13",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "ในงบนี้มีหลายรุ่นที่ปรับได้ครบครับ ลองดูรุ่นพนักพิงตาข่ายจะไม่ร้อนหลังครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s3_t14",
+     "idx": 46,
+     "speaker": "user",
+     "text": "โอเคครับ ขอบคุณครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s3_t15",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "ยินดีครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 4,
+   "date": "2026-07-04",
+   "turns": [
+    {
+     "turn_id": "c06_s4_t00",
+     "idx": 48,
+     "speaker": "user",
+     "text": "หวัดดีครับ เพิ่งส่งงานครบทุกเจ้า โล่งมาก",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s4_t01",
+     "idx": 49,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ยินดีด้วยครับ ได้พักบ้างหรือยังครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s4_t02",
+     "idx": 50,
+     "speaker": "user",
+     "text": "ได้ให้รางวัลตัวเองครับ เปลี่ยนมือถือเป็น Pixel 9 เมื่อวันอาทิตย์ที่แล้ว ถ่ายงานส่งลูกค้าสีตรงขึ้นเยอะ",
+     "facts": [
+      "f_phone_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s4_t03",
+     "idx": 51,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ ช่วงแรกที่ย้ายระบบอาจต้องปรับตัวกับการตั้งค่าใหม่ ลองย้ายรูปและรายชื่อผ่านสายเชื่อมโดยตรงครับ",
+     "facts": [
+      "f_phone_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s4_t04",
+     "idx": 52,
+     "speaker": "user",
+     "text": "ย้ายแชตไลน์ข้ามระบบยากมากเลยครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s4_t05",
+     "idx": 53,
+     "speaker": "assistant",
+     "text": "ไลน์มีระบบสำรองแชตผ่านบัญชีครับ ลองสำรองไว้ก่อนแล้วกู้คืนในเครื่องใหม่ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c06_s4_t06",
+     "idx": 54,
+     "speaker": "user",
+     "text": "ช่วงนี้อยากพักงานไปเที่ยวทะเลสักสองสามวัน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s4_t07",
+     "idx": 55,
+     "speaker": "assistant",
+     "text": "ดีครับ ลองไปช่วงวันธรรมดาจะได้ที่พักถูกและคนน้อยกว่าครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s4_t08",
+     "idx": 56,
+     "speaker": "user",
+     "text": "แนะนำทะเลที่นั่งทำงานได้ด้วยไหมครับ เผื่อลูกค้าทัก",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s4_t09",
+     "idx": 57,
+     "speaker": "assistant",
+     "text": "หัวหินหรือบางแสนมีคาเฟ่ที่มีไวไฟดีหลายร้านครับ เดินทางจากกรุงเทพฯ ไม่ไกลด้วยครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s4_t10",
+     "idx": 58,
+     "speaker": "user",
+     "text": "งั้นไปหัวหินดีกว่า",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s4_t11",
+     "idx": 59,
+     "speaker": "assistant",
+     "text": "ขอให้เที่ยวสนุกครับ อย่าลืมพักจริงๆ บ้างนะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s4_t12",
+     "idx": 60,
+     "speaker": "user",
+     "text": "ครึ่งปีหลังอยากรับงานแบรนด์ใหญ่ขึ้นด้วย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s4_t13",
+     "idx": 61,
+     "speaker": "assistant",
+     "text": "ลองรวมผลงานที่ดีที่สุดทำพอร์ตออนไลน์ครับ จะช่วยให้แบรนด์ใหญ่เห็นงานได้ง่ายขึ้นครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s4_t14",
+     "idx": 62,
+     "speaker": "user",
+     "text": "ขอบคุณครับ ไปเก็บกระเป๋าละ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c06_s4_t15",
+     "idx": 63,
+     "speaker": "assistant",
+     "text": "เดินทางปลอดภัยครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1049 @@
+{
+ "conv_id": "v03",
+ "split": "test",
+ "persona": {
+  "name": "ก้อง",
+  "age": 36,
+  "job": "เจ้าของร้านซ่อมมือถือในนครราชสีมา",
+  "notes": "พูดสุภาพ ลงท้ายครับ เลี้ยงปลาตู้ มีลูกชายหนึ่งคน"
+ },
+ "timeline": [
+  {
+   "date": "2020-06-01",
+   "event": "เปิดร้านซ่อมมือถือชื่อก้องโฟนแคร์",
+   "fact_id": "f_shopname"
+  },
+  {
+   "date": "2020-06-01",
+   "event": "ร้านตั้งอยู่ในตลาดเซฟวัน",
+   "fact_id": "f_loc_old"
+  },
+  {
+   "date": "2025-10-01",
+   "event": "ลูกชายเรียนว่ายน้ำที่สระในหมู่บ้าน",
+   "fact_id": "f_swim_old"
+  },
+  {
+   "date": "2025-11-15",
+   "event": "เลี้ยงปลาปอมปาดัวร์สามตัวในตู้หลังร้าน",
+   "fact_id": "f_fish"
+  },
+  {
+   "date": "2026-02-02",
+   "event": "ซื้อเครื่องเป่าลมร้อนตัวใหม่",
+   "fact_id": "f_tool1"
+  },
+  {
+   "date": "2026-02-07",
+   "event": "ร้านคู่แข่งฝั่งตรงข้ามชื่อโฟนด็อกเตอร์",
+   "fact_id": "d_name_rival",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-02-07",
+   "event": "เพื่อนเลี้ยงปลาอะโรวาน่า",
+   "fact_id": "d_fish_friend",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-02-20",
+   "event": "ย้ายร้านไปตึกแถวริมถนนมิตรภาพ",
+   "fact_id": "f_loc_new"
+  },
+  {
+   "date": "2026-02-22",
+   "event": "ย้ายลูกไปเรียนว่ายน้ำที่สระ มทส.",
+   "fact_id": "f_swim_new"
+  },
+  {
+   "date": "2026-02-24",
+   "event": "ซื้อกล้องจุลทรรศน์สำหรับงานบัดกรี",
+   "fact_id": "f_tool2"
+  },
+  {
+   "date": "2026-02-28",
+   "event": "เพื่อนช่างย้ายร้านไปเดอะมอลล์โคราช",
+   "fact_id": "d_loc_friend",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-02-28",
+   "event": "เพจโฆษณาปลาหมอสี",
+   "fact_id": "d_fish_ad",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-03-16",
+   "event": "ซื้อเครื่องแยกจอแบบสุญญากาศ",
+   "fact_id": "f_tool3"
+  },
+  {
+   "date": "2026-03-21",
+   "event": "ช่างร้านข้างๆ ซื้อสถานีบัดกรีดิจิทัล",
+   "fact_id": "d_tool_friend",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-03-21",
+   "event": "ลูกพี่ลูกน้องเปิดร้านชื่อไอฟิกซ์",
+   "fact_id": "d_name_cousin",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-03-21",
+   "event": "ลูกเพื่อนบ้านย้ายไปเรียนว่ายน้ำสระเทศบาล",
+   "fact_id": "d_swim_friend",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-04-11",
+   "event": "ลูกค้าเสนอขายเครื่องชาร์จกระตุ้นแบต (ไม่ได้ซื้อ)",
+   "fact_id": "d_tool_offer",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-04-11",
+   "event": "เกือบตั้งชื่อร้านว่าโคราชโมบาย (ไม่ได้ใช้)",
+   "fact_id": "d_name_plan",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-04-11",
+   "event": "เคยคิดจะเลี้ยงปลาทอง (เปลี่ยนใจ)",
+   "fact_id": "d_fish_plan",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-04-11",
+   "event": "ลูกค้าเลี้ยงปลาคาร์ปในบ่อ (กับดัก abstention)",
+   "fact_id": "d_trap_koi",
+   "kind": "decoy"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_fish",
+   "planned_mentions": 3,
+   "sessions": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_shopname",
+   "planned_mentions": 3,
+   "sessions": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_tool1",
+   "planned_mentions": 2,
+   "sessions": [
+    1,
+    2
+   ]
+  },
+  {
+   "fact_id": "f_tool2",
+   "planned_mentions": 2,
+   "sessions": [
+    2,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_tool3",
+   "planned_mentions": 2,
+   "sessions": [
+    3,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_loc_old",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_loc_new",
+   "planned_mentions": 4,
+   "sessions": [
+    2,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_swim_old",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_swim_new",
+   "planned_mentions": 4,
+   "sessions": [
+    2,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "fact_id": "d_name_rival",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_fish_friend",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_loc_friend",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_fish_ad",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_tool_friend",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_name_cousin",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_swim_friend",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_tool_offer",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_name_plan",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_fish_plan",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_trap_koi",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  }
+ ],
+ "ku_direction": "new_more",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-02-07",
+   "turns": [
+    {
+     "turn_id": "v03_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "สวัสดีครับ วันเสาร์ร้านคนน้อย เลยมานั่งคุยด้วย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v03_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ วันนี้มีอะไรให้ช่วยไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v03_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "ร้านซ่อมมือถือของผมตั้งอยู่ในตลาดเซฟวันครับ เดือนนี้ค่าเช่าแผงขึ้นอีกแล้ว ปวดหัว",
+     "facts": [
+      "f_loc_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "ค่าเช่าในตลาดใหญ่มักขึ้นทุกปีครับ ลองคำนวณดูว่ายอดลูกค้าคุ้มกับค่าเช่าใหม่ไหมครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "ป้ายไฟหน้าร้านก้องโฟนแคร์ก็เสีย ตัวอักษรดับไปครึ่งหนึ่ง ลูกค้าอ่านไม่ออก",
+     "facts": [
+      "f_shopname"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "ป้ายไฟเป็นหน้าตาของร้านครับ ลองเปลี่ยนเป็นไฟ LED จะประหยัดไฟและทนกว่าครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "แล้วร้านซ่อมมือถือฝั่งตรงข้ามที่เพิ่งเปิดใหม่ชื่อร้านโฟนด็อกเตอร์ ติดป้ายใหญ่กว่าผมอีก",
+     "facts": [
+      "d_name_rival"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "มีคู่แข่งเปิดใกล้ๆ ลองเน้นจุดเด่นของร้านคุณ เช่นความเร็วหรือการรับประกันครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "ต้นอาทิตย์เพิ่งซื้อเครื่องเป่าลมร้อนตัวใหม่มาใช้ถอดจอ ตัวเก่าลมไม่แรงแล้ว",
+     "facts": [
+      "f_tool1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "เครื่องเป่าลมร้อนที่ปรับอุณหภูมิได้ละเอียดจะช่วยไม่ให้จอเสียหายครับ",
+     "facts": [
+      "f_tool1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "เลิกงานก็นั่งดูปอมปาดัวร์สามตัวในตู้หลังร้าน เพิ่งยอมกินอาหารเม็ดแล้ว",
+     "facts": [
+      "f_fish"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "ปลาปอมปาดัวร์ชอบน้ำสะอาดและอุณหภูมิคงที่ครับ เปลี่ยนน้ำบ่อยๆ จะช่วยให้กินอาหารดีครับ",
+     "facts": [
+      "f_fish"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "เพื่อนสนิทผมเลี้ยงปลาพันธุ์อะโรวาน่าในตู้ยาวสองเมตรที่บ้าน ตัวใหญ่มาก",
+     "facts": [
+      "d_fish_friend"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "อะโรวาน่าต้องใช้ตู้ใหญ่และฝาปิดแน่นครับ เพราะชอบกระโดดครับ",
+     "facts": [
+      "d_fish_friend"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s1_t14",
+     "idx": 14,
+     "speaker": "user",
+     "text": "ลูกชายผมเรียนว่ายน้ำที่สระในหมู่บ้านทุกวันเสาร์ครับ วันนี้แม่เขาพาไป",
+     "facts": [
+      "f_swim_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s1_t15",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "เรียนว่ายน้ำตั้งแต่เด็กดีมากครับ ช่วยเรื่องความปลอดภัยและสุขภาพครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s1_t16",
+     "idx": 16,
+     "speaker": "user",
+     "text": "มีวิธีให้เด็กไม่กลัวน้ำเข้าหูไหมครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s1_t17",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "ลองใช้ที่อุดหูสำหรับว่ายน้ำ หรือฝึกให้เขาหายใจออกทางจมูกตอนอยู่ใต้น้ำครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s1_t18",
+     "idx": 18,
+     "speaker": "user",
+     "text": "ขอบคุณครับ เดี๋ยวไปทำงานต่อ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v03_s1_t19",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "ได้ครับ ขอให้ขายดีครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-02-28",
+   "turns": [
+    {
+     "turn_id": "v03_s2_t00",
+     "idx": 20,
+     "speaker": "user",
+     "text": "สวัสดีครับ สามอาทิตย์ที่ผ่านมาวุ่นมาก",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v03_s2_t01",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ มีอะไรเปลี่ยนไปบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v03_s2_t02",
+     "idx": 22,
+     "speaker": "user",
+     "text": "ย้ายร้านแล้วครับ ตอนนี้เป็นตึกแถวริมถนนมิตรภาพ เปิดวันแรกเมื่อศุกร์ที่ 20",
+     "facts": [
+      "f_loc_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s2_t03",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ ร้านริมถนนมิตรภาพน่าจะมีคนผ่านเยอะ ช่วงแรกลองทำป้ายบอกทางให้ลูกค้าเก่าครับ",
+     "facts": [
+      "f_loc_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s2_t04",
+     "idx": 24,
+     "speaker": "user",
+     "text": "เพื่อนช่างอีกคนก็เพิ่งย้ายร้านไปตั้งอยู่ในเดอะมอลล์โคราช ค่าเช่าแพงมากเลย",
+     "facts": [
+      "d_loc_friend"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s2_t05",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "ร้านในห้างคนเดินเยอะแต่ค่าใช้จ่ายสูงครับ แต่ละทำเลมีข้อดีต่างกันครับ",
+     "facts": [
+      "d_loc_friend"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s2_t06",
+     "idx": 26,
+     "speaker": "user",
+     "text": "ป้ายใหม่ก้องโฟนแคร์ทำเป็นกล่องไฟสีฟ้า ลูกค้าบอกมองเห็นจากไกลๆ",
+     "facts": [
+      "f_shopname"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s2_t07",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "สีฟ้าดูสะอาดและน่าเชื่อถือครับ เหมาะกับร้านซ่อมอุปกรณ์อิเล็กทรอนิกส์ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s2_t08",
+     "idx": 28,
+     "speaker": "user",
+     "text": "เครื่องเป่าลมร้อนตัวใหม่ใช้ดีมาก ถอดกาวฝาหลังได้เร็วขึ้นเยอะ",
+     "facts": [
+      "f_tool1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s2_t09",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "ดีครับ อย่าลืมพักเครื่องเป็นระยะ จะช่วยยืดอายุฮีตเตอร์ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s2_t10",
+     "idx": 30,
+     "speaker": "user",
+     "text": "แล้วเมื่อวันอังคารสั่งกล้องจุลทรรศน์สำหรับงานบัดกรีบอร์ดมาอีกตัว",
+     "facts": [
+      "f_tool2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s2_t11",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "กล้องจุลทรรศน์ช่วยงานบัดกรีจุดเล็กๆ ได้แม่นขึ้นมากครับ",
+     "facts": [
+      "f_tool2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s2_t12",
+     "idx": 32,
+     "speaker": "user",
+     "text": "อีกเรื่องคือย้ายลูกไปเรียนว่ายน้ำกับโค้ชที่สระ มทส. ตั้งแต่วันอาทิตย์ที่แล้ว",
+     "facts": [
+      "f_swim_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s2_t13",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "สระของมหาวิทยาลัยมักมีโค้ชที่ได้มาตรฐานครับ น้องคงได้พัฒนาเร็วครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s2_t14",
+     "idx": 34,
+     "speaker": "user",
+     "text": "ตอนขนของปอมปาดัวร์ตัวใหญ่สุดเครียดจนสีซีด ตอนนี้เริ่มกลับมาสีสดแล้ว",
+     "facts": [
+      "f_fish"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s2_t15",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "ปลาปอมปาดัวร์ไวต่อการเปลี่ยนแปลงครับ ช่วงนี้ปิดไฟตู้ให้มืดลงบ้างจะช่วยลดเครียดครับ",
+     "facts": [
+      "f_fish"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s2_t16",
+     "idx": 36,
+     "speaker": "user",
+     "text": "เห็นเพจขายปลาโพสต์ว่าเลี้ยงปลาพันธุ์หมอสีในตู้เดียวก็สวยแล้ว ลดราคาครึ่งหนึ่งด้วย",
+     "facts": [
+      "d_fish_ad"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s2_t17",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "ปลาหมอสีเลี้ยงง่ายและสีสวยครับ แต่ค่อนข้างหวงถิ่น ไม่ควรเลี้ยงรวมกับปลาตัวเล็กครับ",
+     "facts": [
+      "d_fish_ad"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s2_t18",
+     "idx": 38,
+     "speaker": "user",
+     "text": "ขอบคุณครับ ไปจัดของต่อละ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v03_s2_t19",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "ได้เลยครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-03-21",
+   "turns": [
+    {
+     "turn_id": "v03_s3_t00",
+     "idx": 40,
+     "speaker": "user",
+     "text": "สวัสดีครับ วันนี้ฝนตกลูกค้าน้อย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v03_s3_t01",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ได้พักบ้างก็ดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v03_s3_t02",
+     "idx": 42,
+     "speaker": "user",
+     "text": "ห้องแถวบนถนนมิตรภาพแดดบ่ายส่องเข้าหน้าร้านเต็มๆ จอโชว์มือถือร้อนจนต้องติดม่าน",
+     "facts": [
+      "f_loc_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s3_t03",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "ลองติดฟิล์มกันความร้อนที่กระจกหน้าร้านครับ จะช่วยลดความร้อนได้มาก",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s3_t04",
+     "idx": 44,
+     "speaker": "user",
+     "text": "วันจันทร์ที่แล้วซื้อเครื่องแยกจอแบบสุญญากาศเพิ่มอีกเครื่อง งานเปลี่ยนจอเยอะขึ้น",
+     "facts": [
+      "f_tool3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s3_t05",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "เครื่องแยกจอแบบสุญญากาศช่วยลดความเสี่ยงจอแตกระหว่างแกะครับ",
+     "facts": [
+      "f_tool3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s3_t06",
+     "idx": 46,
+     "speaker": "user",
+     "text": "ส่องกล้องจุลทรรศน์ทั้งวันตาล้ามาก มีวิธีถนอมสายตาไหมครับ",
+     "facts": [
+      "f_tool2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s3_t07",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "พักสายตาทุกยี่สิบนาทีด้วยการมองไกลๆ ครับ และปรับแสงกล้องจุลทรรศน์ไม่ให้จ้าเกินไปครับ",
+     "facts": [
+      "f_tool2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s3_t08",
+     "idx": 48,
+     "speaker": "user",
+     "text": "ช่างร้านข้างๆ ก็ซื้อเครื่องมือซ่อมใหม่มาเป็นสถานีบัดกรีดิจิทัล อวดผมทั้งวัน",
+     "facts": [
+      "d_tool_friend"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s3_t09",
+     "idx": 49,
+     "speaker": "assistant",
+     "text": "สถานีบัดกรีดิจิทัลคุมอุณหภูมิได้แม่นครับ ถ้ามีงบค่อยพิจารณาครับ",
+     "facts": [
+      "d_tool_friend"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s3_t10",
+     "idx": 50,
+     "speaker": "user",
+     "text": "ลูกพี่ลูกน้องผมก็เปิดร้านซ่อมมือถือชื่อร้านไอฟิกซ์ที่ขอนแก่น โทรมาขอคำปรึกษาบ่อย",
+     "facts": [
+      "d_name_cousin"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s3_t11",
+     "idx": 51,
+     "speaker": "assistant",
+     "text": "ดีครับ แลกเปลี่ยนประสบการณ์กันช่วยได้ทั้งสองร้านครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s3_t12",
+     "idx": 52,
+     "speaker": "user",
+     "text": "สระ มทส. น้ำเย็นกว่าที่คิด ลูกขึ้นจากสระตัวสั่นทุกครั้ง",
+     "facts": [
+      "f_swim_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s3_t13",
+     "idx": 53,
+     "speaker": "assistant",
+     "text": "ลองเตรียมผ้าขนหนูผืนใหญ่กับเสื้อคลุมไว้ให้น้องทันทีหลังขึ้นจากน้ำครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s3_t14",
+     "idx": 54,
+     "speaker": "user",
+     "text": "ลูกของเพื่อนบ้านย้ายไปเรียนว่ายน้ำที่สระเทศบาลแทน บอกว่าน้ำอุ่นกว่า",
+     "facts": [
+      "d_swim_friend"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s3_t15",
+     "idx": 55,
+     "speaker": "assistant",
+     "text": "สระแต่ละที่อุณหภูมิน้ำต่างกันครับ สระเทศบาลบางแห่งมีระบบทำน้ำอุ่นครับ",
+     "facts": [
+      "d_swim_friend"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s3_t16",
+     "idx": 56,
+     "speaker": "user",
+     "text": "ช่วงเย็นรถติดหน้าร้านแถวมิตรภาพ ลูกค้าจอดรถลำบาก",
+     "facts": [
+      "f_loc_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s3_t17",
+     "idx": 57,
+     "speaker": "assistant",
+     "text": "ลองทำป้ายบอกที่จอดใกล้ๆ หรือรับส่งเครื่องถึงรถลูกค้าก็ได้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s3_t18",
+     "idx": 58,
+     "speaker": "user",
+     "text": "โค้ชที่ มทส. ให้ลูกฝึกท่ากบเพิ่ม บอกว่าขาเตะดีแล้ว",
+     "facts": [
+      "f_swim_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s3_t19",
+     "idx": 59,
+     "speaker": "assistant",
+     "text": "ดีครับ ท่ากบช่วยเรื่องการทรงตัวในน้ำได้ดีครับ",
+     "facts": [],
+     "filler": false
+    }
+   ]
+  },
+  {
+   "session_id": 4,
+   "date": "2026-04-11",
+   "turns": [
+    {
+     "turn_id": "v03_s4_t00",
+     "idx": 60,
+     "speaker": "user",
+     "text": "สวัสดีครับ ใกล้สงกรานต์แล้ว งานเข้าเยอะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v03_s4_t01",
+     "idx": 61,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ช่วงก่อนเทศกาลคนมักรีบซ่อมเครื่องครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v03_s4_t02",
+     "idx": 62,
+     "speaker": "user",
+     "text": "ลูกค้าเก่าตามมาหาที่ร้านใหม่ริมถนนมิตรภาพเยอะกว่าที่คิด",
+     "facts": [
+      "f_loc_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s4_t03",
+     "idx": 63,
+     "speaker": "assistant",
+     "text": "แสดงว่าลูกค้าเชื่อใจฝีมือครับ ร้านริมถนนมิตรภาพจะได้ลูกค้าขาจรเพิ่มด้วยครับ",
+     "facts": [
+      "f_loc_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s4_t04",
+     "idx": 64,
+     "speaker": "user",
+     "text": "เครื่องแยกจอช่วยให้งานเปลี่ยนจอเร็วขึ้นเท่าตัว คุ้มมาก",
+     "facts": [
+      "f_tool3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s4_t05",
+     "idx": 65,
+     "speaker": "assistant",
+     "text": "ดีครับ ถ้างานเร็วขึ้นอาจรับคิวเพิ่มได้ช่วงสงกรานต์ครับ",
+     "facts": [
+      "f_tool3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s4_t06",
+     "idx": 66,
+     "speaker": "user",
+     "text": "ลูกค้าคนหนึ่งเสนอขายเครื่องมือซ่อมมือสองให้ เป็นเครื่องชาร์จกระตุ้นแบต แต่ผมไม่ได้ซื้อ",
+     "facts": [
+      "d_tool_offer"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s4_t07",
+     "idx": 67,
+     "speaker": "assistant",
+     "text": "เครื่องมือมือสองควรทดสอบก่อนซื้อครับ ไม่ซื้อก็ไม่เสียหายครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s4_t08",
+     "idx": 68,
+     "speaker": "user",
+     "text": "ลูกค้าแท็กเพจก้องโฟนแคร์รีวิวห้าดาวเยอะขึ้น ดีใจมาก",
+     "facts": [
+      "f_shopname"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s4_t09",
+     "idx": 69,
+     "speaker": "assistant",
+     "text": "รีวิวดีๆ ในเพจก้องโฟนแคร์ช่วยดึงลูกค้าใหม่ได้มากครับ ลองตอบขอบคุณทุกรีวิวครับ",
+     "facts": [
+      "f_shopname"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s4_t10",
+     "idx": 70,
+     "speaker": "user",
+     "text": "ตอนเปิดร้านใหม่ๆ ผมเกือบตั้งชื่อร้านซ่อมมือถือว่าร้านโคราชโมบาย แต่สุดท้ายไม่ได้ใช้ชื่อนั้น",
+     "facts": [
+      "d_name_plan"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s4_t11",
+     "idx": 71,
+     "speaker": "assistant",
+     "text": "ชื่อร้านที่มีชื่อเจ้าของช่วยให้ลูกค้าจำได้ง่ายครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s4_t12",
+     "idx": 72,
+     "speaker": "user",
+     "text": "ปอมปาดัวร์คู่หนึ่งวางไข่ติดกระถางในตู้แล้ว ตื่นเต้นมาก",
+     "facts": [
+      "f_fish"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s4_t13",
+     "idx": 73,
+     "speaker": "assistant",
+     "text": "ปอมปาดัวร์ดูแลลูกด้วยเมือกที่ตัวครับ ช่วงนี้อย่าเพิ่งย้ายพ่อแม่ปลาออกครับ",
+     "facts": [
+      "f_fish"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s4_t14",
+     "idx": 74,
+     "speaker": "user",
+     "text": "ตอนแรกผมว่าจะเลี้ยงปลาพันธุ์ปลาทองในตู้นี้ แต่สุดท้ายเปลี่ยนใจ",
+     "facts": [
+      "d_fish_plan"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s4_t15",
+     "idx": 75,
+     "speaker": "assistant",
+     "text": "ปลาทองขับถ่ายเยอะ ตู้จะสกปรกเร็วครับ",
+     "facts": [
+      "d_fish_plan"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s4_t16",
+     "idx": 76,
+     "speaker": "user",
+     "text": "วันอาทิตย์นี้ต้องพาลูกไปซ้อมที่ มทส. แต่เช้า มีแข่งภายในสระด้วย",
+     "facts": [
+      "f_swim_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s4_t17",
+     "idx": 77,
+     "speaker": "assistant",
+     "text": "ขอให้น้องสนุกกับการแข่งครับ สระ มทส. คงมีเด็กมาแข่งเยอะครับ",
+     "facts": [
+      "f_swim_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s4_t18",
+     "idx": 78,
+     "speaker": "user",
+     "text": "วันนี้ลูกค้าที่เลี้ยงปลาคาร์ปในบ่อที่บ้านเป็นสิบตัว ทำมือถือตกบ่อ เอามาให้ผมซ่อม",
+     "facts": [
+      "d_trap_koi"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v03_s4_t19",
+     "idx": 79,
+     "speaker": "assistant",
+     "text": "มือถือตกน้ำควรรีบปิดเครื่องและห้ามชาร์จครับ ยิ่งมาเร็วยิ่งมีโอกาสซ่อมได้ครับ",
+     "facts": [
+      "d_trap_koi"
+     ],
+     "filler": false
+    }
+   ]
+  }
+ ]
+}

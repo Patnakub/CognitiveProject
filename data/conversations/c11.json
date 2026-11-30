@@ -1,0 +1,609 @@
+{
+ "conv_id": "c11",
+ "split": "test",
+ "persona": {
+  "name": "จูน",
+  "age": 27,
+  "job": "พนักงานต้อนรับบนเครื่องบิน",
+  "notes": "ร่าเริง เดินทางบ่อย สะสมแม่เหล็กติดตู้เย็น"
+ },
+ "timeline": [
+  {
+   "date": "2024-02-01",
+   "event": "ทำงานกับสายการบินนกแอร์",
+   "fact_id": "f_air_old"
+  },
+  {
+   "date": "2026-08-30",
+   "event": "บินไปโตเกียวซื้อแม่เหล็กมาหนึ่งอัน",
+   "fact_id": "f_mag1"
+  },
+  {
+   "date": "2026-09-19",
+   "event": "บินไปโซลซื้อแม่เหล็กมาอีกอัน",
+   "fact_id": "f_mag2"
+  },
+  {
+   "date": "2026-10-01",
+   "event": "ย้ายไปทำงานกับการบินไทย",
+   "fact_id": "f_air_new"
+  },
+  {
+   "date": "2026-10-12",
+   "event": "ซื้อกระเป๋าเดินทาง Samsonite ใบใหม่",
+   "fact_id": "f_bag"
+  },
+  {
+   "date": "2026-11-01",
+   "event": "บินไปซิดนีย์ซื้อแม่เหล็กอีกอัน",
+   "fact_id": "f_mag3"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_air_old",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_air_new",
+   "planned_mentions": 3,
+   "sessions": [
+    3,
+    3,
+    4
+   ]
+  }
+ ],
+ "ku_direction": "new_more",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-09-05",
+   "turns": [
+    {
+     "turn_id": "c11_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "สวัสดีค่าา เพิ่งลงเครื่องมาเมื่อเช้า ยังงงเวลาอยู่เลย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ คงเพลียน่าดู พักให้เต็มที่ก่อนนะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "เป็นอาชีพค่ะ เป็นแอร์ของนกแอร์มาสองปีกว่าแล้ว ยังไม่ชินกับการนอนกลางวันสักที",
+     "facts": [
+      "f_air_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "ลองใช้ผ้าปิดตากับที่อุดหูและทำห้องให้มืดสนิทครับ จะช่วยให้นอนกลางวันได้ลึกขึ้นครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "ปลายเดือนที่แล้วลาพักร้อนไปเที่ยวโตเกียวมาค่ะ ได้แม่เหล็กรูปภูเขาไฟฟูจิมาติดตู้เย็น เป็นอันแรกของคอลเลกชันเลย",
+     "facts": [
+      "f_mag1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "สะสมแม่เหล็กเป็นงานอดิเรกที่น่ารักครับ แต่ละอันจะเป็นความทรงจำของแต่ละทริปครับ",
+     "facts": [
+      "f_mag1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "ตั้งใจว่าไปเมืองไหนต้องได้มาอันนึงค่ะ ตู้เย็นคงเต็มเร็วแน่ๆ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "ถ้าตู้เย็นเต็มลองใช้แผ่นเหล็กติดผนังเป็นบอร์ดโชว์ก็ได้ครับ จัดเป็นแผนที่โลกก็สวยครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "ช่วงนี้ผิวแห้งมากเพราะอยู่บนเครื่องนาน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "อากาศบนเครื่องแห้งมากครับ ทามอยส์เจอไรเซอร์และดื่มน้ำบ่อยๆ ระหว่างบินจะช่วยได้ครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "แล้วสเปรย์น้ำแร่ช่วยไหมคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "ช่วยได้ชั่วคราวครับ แต่ควรทาครีมทับหลังฉีด ไม่งั้นผิวอาจแห้งกว่าเดิมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "ว้าว ไม่เคยรู้เลย ขอบคุณค่า",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "ยินดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s1_t14",
+     "idx": 14,
+     "speaker": "user",
+     "text": "ไปนอนก่อนนะคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s1_t15",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "ฝันดีครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-09-26",
+   "turns": [
+    {
+     "turn_id": "c11_s2_t00",
+     "idx": 16,
+     "speaker": "user",
+     "text": "หวัดดีค่า วันนี้ว่างทั้งวัน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s2_t01",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ วันว่างแบบนี้มีแผนทำอะไรไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s2_t02",
+     "idx": 18,
+     "speaker": "user",
+     "text": "จะจัดตู้เย็นค่ะ เสาร์ที่แล้วได้แวะโซลมา ได้แม่เหล็กรูปพระราชวังเคียงบกกุงมาอีกอัน",
+     "facts": [
+      "f_mag2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s2_t03",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "แม่เหล็กจากโซลน่าจะสีสันสวยครับ พระราชวังเคียงบกกุงเป็นที่เที่ยวยอดนิยมเลยครับ",
+     "facts": [
+      "f_mag2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s2_t04",
+     "idx": 20,
+     "speaker": "user",
+     "text": "ใส่ชุดฮันบกเดินในวังด้วยค่ะ ได้รูปสวยมาก",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s2_t05",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "ใส่ฮันบกเข้าวังได้ฟรีด้วยครับ ถือว่าคุ้มทั้งรูปทั้งประสบการณ์ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s2_t06",
+     "idx": 22,
+     "speaker": "user",
+     "text": "ตอนนี้ตู้เย็นเริ่มมีของแล้ว จัดเรียงยังไงดีคะ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s2_t07",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "จัดตามลำดับเวลาที่ไปก็สวยครับ ดูแล้วจะเห็นเส้นทางการเดินทางของตัวเองครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s2_t08",
+     "idx": 24,
+     "speaker": "user",
+     "text": "เพื่อนร่วมงานเพิ่งบินปารีสมา ฝากให้ช่วยหิ้วแม่เหล็กหอไอเฟลแต่เขาลืม อดเลย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s2_t09",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "น่าเสียดายครับ ไว้วันหนึ่งได้ไปเองคงได้เลือกแบบที่ชอบครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s2_t10",
+     "idx": 26,
+     "speaker": "user",
+     "text": "ช่วงนี้ซ้อมภาษาเกาหลีอยู่ค่ะ อยากสั่งอาหารเองได้",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s2_t11",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "เริ่มจากวลีสั่งอาหารและตัวเลขก่อนครับ ใช้บ่อยและจำง่ายครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s2_t12",
+     "idx": 28,
+     "speaker": "user",
+     "text": "มีซีรีส์เกาหลีที่ภาษาไม่ยากแนะนำไหมคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s2_t13",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "ซีรีส์แนวชีวิตประจำวันหรือโรแมนติกคอมเมดี้ใช้ภาษาพูดง่ายกว่าแนวย้อนยุคครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s2_t14",
+     "idx": 30,
+     "speaker": "user",
+     "text": "โอเคค่ะ จะลองหาดู",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s2_t15",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "ขอให้สนุกกับการเรียนครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-10-17",
+   "turns": [
+    {
+     "turn_id": "c11_s3_t00",
+     "idx": 32,
+     "speaker": "user",
+     "text": "หวัดดีค่า ช่วงนี้วุ่นมาก",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s3_t01",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ วุ่นเรื่องอะไรบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s3_t02",
+     "idx": 34,
+     "speaker": "user",
+     "text": "ย้ายงานค่ะ ตอนนี้บินกับการบินไทยแล้ว เริ่มงานตั้งแต่ต้นเดือน ต้องเทรนใหม่หลายอย่างเลย",
+     "facts": [
+      "f_air_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s3_t03",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ การบินไทยมีเส้นทางบินระยะไกลเยอะ น่าจะได้ไปหลายประเทศขึ้นครับ",
+     "facts": [
+      "f_air_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s3_t04",
+     "idx": 36,
+     "speaker": "user",
+     "text": "ใช่ค่ะ ต้องท่องขั้นตอนความปลอดภัยของเครื่องลำใหญ่ใหม่หมด",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s3_t05",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "ลองทำแฟลชการ์ดขั้นตอนของแต่ละแบบเครื่องแล้วทวนก่อนนอนครับ จะจำได้เร็วขึ้นครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s3_t06",
+     "idx": 38,
+     "speaker": "user",
+     "text": "เลยถือโอกาสซื้อกระเป๋าเดินทางใบใหม่ด้วยค่ะ ได้ Samsonite มาเมื่อวันจันทร์ ใบเก่าล้อพังไปแล้ว",
+     "facts": [
+      "f_bag"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s3_t07",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "ยี่ห้อนี้ล้อลากดีและทนครับ เหมาะกับคนที่เดินทางบ่อยครับ",
+     "facts": [
+      "f_bag"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s3_t08",
+     "idx": 40,
+     "speaker": "user",
+     "text": "แล้วรองเท้าใส่ยืนนานๆ เลือกยังไงดีคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s3_t09",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "เลือกรุ่นที่พื้นนุ่มรองรับอุ้งเท้าและส้นไม่สูงเกินไปครับ ไปลองใส่ตอนบ่ายที่เท้าบวมนิดหน่อยจะได้ขนาดพอดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s3_t10",
+     "idx": 42,
+     "speaker": "user",
+     "text": "ชุดยูนิฟอร์มการบินไทยสวยมากเลยค่ะ ใส่ครั้งแรกตื่นเต้นจนถ่ายรูปส่งให้แม่",
+     "facts": [
+      "f_air_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s3_t11",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "แม่คงภูมิใจมากครับ เก็บรูปวันแรกไว้เป็นที่ระลึกดีครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s3_t12",
+     "idx": 44,
+     "speaker": "user",
+     "text": "ช่วงนี้กินข้าวไม่ตรงเวลาเลยค่ะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s3_t13",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "ลองพกของว่างที่มีโปรตีนอย่างถั่วหรือโยเกิร์ตติดไว้ครับ จะช่วยไม่ให้หิวจนเกินไปครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s3_t14",
+     "idx": 46,
+     "speaker": "user",
+     "text": "ขอบคุณค่า บายย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s3_t15",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "บายครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 4,
+   "date": "2026-11-07",
+   "turns": [
+    {
+     "turn_id": "c11_s4_t00",
+     "idx": 48,
+     "speaker": "user",
+     "text": "หวัดดีค่า กลับมาแล้ว",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s4_t01",
+     "idx": 49,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ไปไหนมาครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s4_t02",
+     "idx": 50,
+     "speaker": "user",
+     "text": "ได้บินไฟลท์ยาวครั้งแรกค่ะ ไปซิดนีย์เมื่อวันอาทิตย์ แวะซื้อแม่เหล็กรูปโอเปร่าเฮาส์มาด้วย",
+     "facts": [
+      "f_mag3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s4_t03",
+     "idx": 51,
+     "speaker": "assistant",
+     "text": "ไฟลท์ยาวครั้งแรกน่าตื่นเต้นครับ โอเปร่าเฮาส์เป็นสัญลักษณ์ของซิดนีย์เลยครับ",
+     "facts": [
+      "f_mag3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s4_t04",
+     "idx": 52,
+     "speaker": "user",
+     "text": "ไฟลท์ยาวของการบินไทยมีช่วงพักให้ลูกเรือนอนด้วยค่ะ แต่ตื่นเต้นจนนอนไม่หลับ",
+     "facts": [
+      "f_air_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s4_t05",
+     "idx": 53,
+     "speaker": "assistant",
+     "text": "ครั้งแรกตื่นเต้นเป็นเรื่องปกติครับ ครั้งหน้าลองปรับเวลานอนให้ใกล้เวลาปลายทางก่อนบินสักวันสองวันครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s4_t06",
+     "idx": 54,
+     "speaker": "user",
+     "text": "กระเป๋าใบใหม่ใช้ดีมากค่ะ ลากในสนามบินลื่นสุดๆ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s4_t07",
+     "idx": 55,
+     "speaker": "assistant",
+     "text": "ดีใจด้วยครับ ล้อดีช่วยประหยัดแรงได้เยอะเวลาต้องเดินในสนามบินใหญ่ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c11_s4_t08",
+     "idx": 56,
+     "speaker": "user",
+     "text": "อากาศที่นั่นเย็นกว่าที่คิดค่ะ ลมแรงมาก",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s4_t09",
+     "idx": 57,
+     "speaker": "assistant",
+     "text": "ช่วงนี้ทางนั้นเป็นปลายฤดูใบไม้ผลิครับ อากาศเปลี่ยนเร็ว ควรพกเสื้อคลุมบางๆ ไปด้วยครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s4_t10",
+     "idx": 58,
+     "speaker": "user",
+     "text": "อยากเริ่มออกกำลังกายแต่ตารางบินไม่แน่นอน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s4_t11",
+     "idx": 59,
+     "speaker": "assistant",
+     "text": "ลองท่าบอดี้เวทในห้องพักโรงแรมวันละยี่สิบนาทีครับ ไม่ต้องใช้อุปกรณ์และทำได้ทุกที่ครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s4_t12",
+     "idx": 60,
+     "speaker": "user",
+     "text": "ดีเลยค่ะ ขอบคุณนะคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c11_s4_t13",
+     "idx": 61,
+     "speaker": "assistant",
+     "text": "ยินดีครับ ขอให้บินปลอดภัยครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  }
+ ]
+}

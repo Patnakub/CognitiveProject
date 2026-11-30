@@ -1,0 +1,631 @@
+{
+ "conv_id": "c02",
+ "split": "dev",
+ "persona": {
+  "name": "ต้น",
+  "age": 34,
+  "job": "โปรแกรมเมอร์",
+  "notes": "พูดกันเอง ลงท้ายครับ ชอบวิ่งและถ่ายรูป"
+ },
+ "timeline": [
+  {
+   "date": "2023-06-01",
+   "event": "ทำงานเป็นโปรแกรมเมอร์ที่ธนาคารกรุงศรี",
+   "fact_id": "f_job_old"
+  },
+  {
+   "date": "2026-02-01",
+   "event": "วิ่งฮาล์ฟมาราธอนรายการแรกที่บางแสน",
+   "fact_id": "f_run1"
+  },
+  {
+   "date": "2026-02-01",
+   "event": "เริ่มเรียนภาษาญี่ปุ่นคอร์สเย็นวันอังคาร",
+   "fact_id": "f_jp"
+  },
+  {
+   "date": "2026-02-15",
+   "event": "วิ่งฮาล์ฟมาราธอนรายการที่สองที่เชียงราย",
+   "fact_id": "f_run2"
+  },
+  {
+   "date": "2026-02-28",
+   "event": "เจ็บเข่าตอนซ้อมวิ่ง พักสองอาทิตย์",
+   "fact_id": "f_knee"
+  },
+  {
+   "date": "2026-03-05",
+   "event": "ซื้อกล้อง Fujifilm X-T5",
+   "fact_id": "f_cam"
+  },
+  {
+   "date": "2026-03-29",
+   "event": "วิ่งฮาล์ฟมาราธอนรายการที่สามที่หัวหิน",
+   "fact_id": "f_run3"
+  },
+  {
+   "date": "2026-04-01",
+   "event": "ย้ายไปทำงานที่สตาร์ทอัพฟินเทคชื่อเพย์ดี",
+   "fact_id": "f_job_new"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_job_old",
+   "planned_mentions": 4,
+   "sessions": [
+    1,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_job_new",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "f_run1",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_run2",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "f_run3",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "f_cam",
+   "planned_mentions": 2,
+   "sessions": [
+    3,
+    4
+   ]
+  }
+ ],
+ "ku_direction": "old_more",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-02-07",
+   "turns": [
+    {
+     "turn_id": "c02_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "หวัดดีครับ วันเสาร์ว่างๆ เลยมาลองคุยดู",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ยินดีที่ได้คุยครับ วันนี้มีอะไรให้ช่วยไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "ขาเพิ่งหายระบมครับ อาทิตย์ก่อนไปวิ่งฮาล์ฟมาราธอนที่บางแสนมา เป็นฮาล์ฟรายการแรกในชีวิตเลย",
+     "facts": [
+      "f_run1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ ฮาล์ฟแรกถือว่าเก่งมากครับ หลังแข่งควรวิ่งเบาๆ หรือพักสักหนึ่งถึงสองสัปดาห์ให้กล้ามเนื้อฟื้นตัวครับ",
+     "facts": [
+      "f_run1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "ปกติซ้อมได้แค่เช้าวันหยุด เพราะงานโปรแกรมเมอร์ที่กรุงศรีเลิกดึกเกือบทุกวัน",
+     "facts": [
+      "f_job_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "งานไอทีในธนาคารช่วงขึ้นระบบมักเลิกดึกครับ ลองซ้อมสั้นๆ วันธรรมดาสักสองวัน วันละสามสิบนาทีก็ช่วยได้มากครับ",
+     "facts": [
+      "f_job_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "แถมเพิ่งสมัครคอร์สภาษาญี่ปุ่นตอนเย็นวันอังคารด้วยครับ เพิ่งเรียนไปครั้งเดียว",
+     "facts": [
+      "f_jp"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "เรียนภาษาตอนโตต้องอาศัยความสม่ำเสมอครับ ลองใช้แอปทบทวนคำศัพท์วันละสิบนาทีควบคู่ไปด้วยครับ",
+     "facts": [
+      "f_jp"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "มีแอปท่องศัพท์ญี่ปุ่นแนะนำไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "แอปแบบแฟลชการ์ดที่มีระบบทบทวนเว้นระยะใช้ได้ดีครับ จะช่วยให้จำคันจิได้นานขึ้นครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "ว่าแต่กินอะไรก่อนวิ่งยาวดีครับ ผมชอบท้องอืด",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "ลองกินคาร์บย่อยง่ายอย่างกล้วยหรือขนมปังก่อนวิ่งสักชั่วโมงครับ เลี่ยงของมันและนมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "โอเคครับ เดี๋ยวลองดู",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "ได้เลยครับ ถ้าลองแล้วยังอืดอยู่ค่อยปรับกันครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s1_t14",
+     "idx": 14,
+     "speaker": "user",
+     "text": "ไปละครับ ขอบคุณครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s1_t15",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "ยินดีครับ พักขาให้ดีนะครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-02-21",
+   "turns": [
+    {
+     "turn_id": "c02_s2_t00",
+     "idx": 16,
+     "speaker": "user",
+     "text": "หวัดดีครับ กลับมาแล้ว",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s2_t01",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ช่วงนี้เป็นยังไงบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s2_t02",
+     "idx": 18,
+     "speaker": "user",
+     "text": "เพิ่งกลับจากเชียงรายครับ ไปลงฮาล์ฟมาราธอนรายการที่สอง ทางขึ้นเนินเยอะกว่าบางแสนมาก",
+     "facts": [
+      "f_run2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s2_t03",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "สนามที่มีเนินจะช่วยฝึกความแข็งแรงของขาได้ดีครับ เวลาเป็นยังไงบ้างครับ",
+     "facts": [
+      "f_run2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s2_t04",
+     "idx": 20,
+     "speaker": "user",
+     "text": "ช้ากว่าเดิมห้านาทีครับ แต่วิวสวยมาก ได้เห็นทะเลหมอกตอนเช้า",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s2_t05",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "ห้านาทีบนสนามเนินถือว่าทำได้ดีมากครับ บรรยากาศแบบนั้นคุ้มค่าการเดินทางครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s2_t06",
+     "idx": 22,
+     "speaker": "user",
+     "text": "กลับมาก็เจอโปรเจกต์ที่กรุงศรีรอเลย ทีมต้องย้ายระบบหลังบ้านให้เสร็จก่อนสิ้นเดือน",
+     "facts": [
+      "f_job_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s2_t07",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "ช่วงย้ายระบบแบบนี้กดดันครับ แบ่งงานเป็นชิ้นเล็กๆ แล้วทดสอบทีละส่วนจะช่วยลดความเสี่ยงได้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s2_t08",
+     "idx": 24,
+     "speaker": "user",
+     "text": "หลานชายผมชื่อภูมิ เพิ่งเจ็ดขวบ ขอให้ช่วยสอนเขียนโปรแกรมด้วยครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s2_t09",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "เด็กเจ็ดขวบเริ่มจากเกมลากบล็อกอย่าง Scratch ได้ครับ เห็นผลเร็วและสนุกครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s2_t10",
+     "idx": 26,
+     "speaker": "user",
+     "text": "เดี๋ยวลองโหลดให้เขาเล่น",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s2_t11",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "ดีเลยครับ ลองตั้งโจทย์ให้เขาทำตัวการ์ตูนเดินได้ก่อนครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s2_t12",
+     "idx": 28,
+     "speaker": "user",
+     "text": "ขอบคุณครับ ไว้คุยกันใหม่",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s2_t13",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "ได้เลยครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-03-14",
+   "turns": [
+    {
+     "turn_id": "c02_s3_t00",
+     "idx": 30,
+     "speaker": "user",
+     "text": "หวัดดีครับ ช่วงนี้ไม่ค่อยดีเท่าไหร่",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s3_t01",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ เกิดอะไรขึ้นครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s3_t02",
+     "idx": 32,
+     "speaker": "user",
+     "text": "เจ็บเข่าตอนซ้อมวิ่งเมื่อปลายเดือนก่อนครับ หมอสั่งพักสองอาทิตย์ เพิ่งกลับมาเดินได้ปกติ",
+     "facts": [
+      "f_knee"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s3_t03",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "ขอให้หายเร็วๆ นะครับ ช่วงกลับมาวิ่งควรเริ่มจากระยะสั้นและเสริมกล้ามเนื้อต้นขาไปด้วยครับ",
+     "facts": [
+      "f_knee"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s3_t04",
+     "idx": 34,
+     "speaker": "user",
+     "text": "พักวิ่งก็เลยนั่งทำงานที่กรุงศรีทั้งวันจนปวดหลังแทน",
+     "facts": [
+      "f_job_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s3_t05",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "นั่งนานๆ ลองลุกเดินทุกชั่วโมงและปรับเก้าอี้ให้ได้ระดับครับ จะช่วยทั้งหลังและเข่าครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s3_t06",
+     "idx": 36,
+     "speaker": "user",
+     "text": "ระหว่างพักเลยหางานอดิเรกใหม่ ซื้อกล้อง Fujifilm X-T5 มาเมื่อต้นเดือน กำลังหัดถ่ายสตรีท",
+     "facts": [
+      "f_cam"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s3_t07",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "กล้องรุ่นนี้สีสวยและมีฟิล์มซิมูเลชันให้เล่นเยอะครับ ถ่ายสตรีทลองตั้งโหมดโฟกัสโซนไว้จะเก็บจังหวะได้ไวขึ้นครับ",
+     "facts": [
+      "f_cam"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s3_t08",
+     "idx": 38,
+     "speaker": "user",
+     "text": "มีเทคนิคถ่ายคนแปลกหน้าไม่ให้เขินไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s3_t09",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "ลองยืนนิ่งๆ ในจุดที่คนเดินผ่านเยอะ ให้คนชินกับเราก่อน แล้วค่อยกดชัตเตอร์ครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s3_t10",
+     "idx": 40,
+     "speaker": "user",
+     "text": "วันจันทร์ต้องกลับไปเข้าออฟฟิศกรุงศรีเต็มสัปดาห์ ผมว่าจะพกกล้องไปถ่ายตอนพักเที่ยง",
+     "facts": [
+      "f_job_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s3_t11",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "ไอเดียดีครับ ช่วงเที่ยงแสงแข็งหน่อย ลองหาเงาตึกหรือแสงลอดหน้าต่างมาเล่นครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s3_t12",
+     "idx": 42,
+     "speaker": "user",
+     "text": "ไปละครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s3_t13",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "ดูแลเข่าด้วยนะครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 4,
+   "date": "2026-04-04",
+   "turns": [
+    {
+     "turn_id": "c02_s4_t00",
+     "idx": 44,
+     "speaker": "user",
+     "text": "หวัดดีครับ มีข่าวมาเล่า",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s4_t01",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ข่าวอะไรครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s4_t02",
+     "idx": 46,
+     "speaker": "user",
+     "text": "กลับมาวิ่งได้แล้วครับ เมื่อวันอาทิตย์ที่แล้วไปลงฮาล์ฟที่หัวหิน เข่าไม่เจ็บเลย",
+     "facts": [
+      "f_run3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s4_t03",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ กลับมาวิ่งจบโดยไม่เจ็บถือว่าฟื้นตัวได้ดีมากครับ",
+     "facts": [
+      "f_run3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s4_t04",
+     "idx": 48,
+     "speaker": "user",
+     "text": "เอากล้องฟูจิไปถ่ายบรรยากาศตอนเช้าที่หัวหินด้วย ได้รูปพระอาทิตย์ขึ้นสวยมาก",
+     "facts": [
+      "f_cam"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s4_t05",
+     "idx": 49,
+     "speaker": "assistant",
+     "text": "ถ่ายตอนแสงเช้าสีจะนุ่มครับ ลองเลือกฟิล์มซิมูเลชันโทนอุ่นจะเข้ากับบรรยากาศทะเลครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s4_t06",
+     "idx": 50,
+     "speaker": "user",
+     "text": "อีกเรื่องคือย้ายงานแล้วครับ ตอนนี้อยู่สตาร์ทอัพฟินเทคชื่อเพย์ดี เพิ่งเริ่มวันพุธ",
+     "facts": [
+      "f_job_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s4_t07",
+     "idx": 51,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ สตาร์ทอัพมักได้ลองอะไรหลากหลายกว่า ช่วงแรกเป็นยังไงบ้างครับ",
+     "facts": [
+      "f_job_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c02_s4_t08",
+     "idx": 52,
+     "speaker": "user",
+     "text": "ยังงงๆ อยู่ครับ เครื่องมือที่ใช้ต่างจากเดิมเยอะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s4_t09",
+     "idx": 53,
+     "speaker": "assistant",
+     "text": "ช่วงแรกจดคำถามไว้แล้วถามพี่เลี้ยงทีเดียวครับ จะได้ไม่รบกวนบ่อยและเรียนรู้เร็วขึ้นครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s4_t10",
+     "idx": 54,
+     "speaker": "user",
+     "text": "ปีหน้าอยากลองวิ่งฟูลมาราธอนที่ญี่ปุ่นด้วย จะได้ใช้ภาษาญี่ปุ่นที่เรียนมา",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s4_t11",
+     "idx": 55,
+     "speaker": "assistant",
+     "text": "เป้าหมายดีครับ ฟูลมาราธอนควรเตรียมตัวอย่างน้อยสี่ถึงหกเดือนครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s4_t12",
+     "idx": 56,
+     "speaker": "user",
+     "text": "ขอบคุณครับ ไว้คุยใหม่",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c02_s4_t13",
+     "idx": 57,
+     "speaker": "assistant",
+     "text": "ได้เลยครับ ขอให้สนุกกับงานใหม่ครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  }
+ ]
+}

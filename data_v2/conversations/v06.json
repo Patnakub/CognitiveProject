@@ -1,0 +1,1101 @@
+{
+ "conv_id": "v06",
+ "split": "test",
+ "persona": {
+  "name": "ไนท์",
+  "age": 22,
+  "job": "นักศึกษาสถาปัตย์ปี 4 ที่เชียงใหม่ ทำพาร์ทไทม์บาริสต้า",
+  "notes": "สะสมแผ่นเสียง พูดกันเอง ลงท้ายครับ นอนดึกเพราะทำโมเดล"
+ },
+ "timeline": [
+  {
+   "date": "2023-06-01",
+   "event": "อยู่หอบ้านสวนใกล้มหาวิทยาลัย",
+   "fact_id": "f_dorm_old"
+  },
+  {
+   "date": "2025-12-01",
+   "event": "ใช้เครื่องเล่นแผ่นเสียง Audio-Technica",
+   "fact_id": "f_tt"
+  },
+  {
+   "date": "2026-06-01",
+   "event": "ทำพาร์ทไทม์ที่ร้านกาแฟดริปดี",
+   "fact_id": "f_cafe_old"
+  },
+  {
+   "date": "2026-07-20",
+   "event": "เลือกหัวข้อวิทยานิพนธ์ออกแบบห้องสมุดชุมชน",
+   "fact_id": "f_thesis"
+  },
+  {
+   "date": "2026-07-25",
+   "event": "ได้แผ่นเสียง Abbey Road มือสอง",
+   "fact_id": "f_rec1"
+  },
+  {
+   "date": "2026-08-08",
+   "event": "ไปดูคอนเสิร์ตวงอินดี้ที่ข่วงท่าแพ",
+   "fact_id": "f_concert"
+  },
+  {
+   "date": "2026-08-10",
+   "event": "ย้ายไปทำพาร์ทไทม์ที่ร้านกาแฟเมฆ",
+   "fact_id": "f_cafe_new"
+  },
+  {
+   "date": "2026-08-12",
+   "event": "ได้แผ่นเสียงสุนทราภรณ์จากตลาดนัด",
+   "fact_id": "f_rec2"
+  },
+  {
+   "date": "2026-09-01",
+   "event": "ส่งโมเดลวิทยานิพนธ์รอบแรก",
+   "fact_id": "f_model"
+  },
+  {
+   "date": "2026-09-03",
+   "event": "สั่งแผ่นเสียง folklore ของ Taylor Swift",
+   "fact_id": "f_rec3"
+  },
+  {
+   "date": "2026-09-13",
+   "event": "ย้ายเข้าคอนโดพฤกษ์",
+   "fact_id": "f_dorm_new"
+  },
+  {
+   "date": "2026-08-01",
+   "event": "เพื่อนอวดเครื่องเล่น Pro-Ject",
+   "fact_id": "d_tt1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-09-05",
+   "event": "ร้านแนะนำให้อัปเกรดเป็น Rega",
+   "fact_id": "d_tt2",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-09-19",
+   "event": "เห็นโฆษณาเครื่องเล่น Technics",
+   "fact_id": "d_tt3",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-08-15",
+   "event": "เพื่อนทำวิทยานิพนธ์ศูนย์ผู้สูงอายุ",
+   "fact_id": "d_th1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-08-01",
+   "event": "อาจารย์เคยเสนอหัวข้อตลาดน้ำแต่ไม่เอา",
+   "fact_id": "d_th2",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-09-05",
+   "event": "รุ่นพี่ทำวิทยานิพนธ์โรงเรียนอนุบาล",
+   "fact_id": "d_th3",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-08-15",
+   "event": "เพื่อนซื้อแผ่นเสียงห้าแผ่น",
+   "fact_id": "d_rec1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-09-19",
+   "event": "ร้านจัดโปรซื้อสามแถมหนึ่ง ยังไม่ได้ไป",
+   "fact_id": "d_rec2",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-09-05",
+   "event": "เพื่อนทำพาร์ทไทม์ร้านกาแฟลมหนาว",
+   "fact_id": "d_cafe",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-08-01",
+   "event": "เพื่อนอยู่หอพิมาน ชวนให้ย้าย",
+   "fact_id": "d_dorm",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-09-19",
+   "event": "เพื่อนได้รางวัลประกวดแบบศาลาริมน้ำ ตัวเองไม่ได้ส่ง",
+   "fact_id": "d_trap",
+   "kind": "decoy"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_tt",
+   "planned_mentions": 3,
+   "sessions": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_thesis",
+   "planned_mentions": 3,
+   "sessions": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_rec1",
+   "planned_mentions": 2,
+   "sessions": [
+    1,
+    2
+   ]
+  },
+  {
+   "fact_id": "f_rec2",
+   "planned_mentions": 2,
+   "sessions": [
+    2,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_rec3",
+   "planned_mentions": 2,
+   "sessions": [
+    3,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_cafe_old",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_cafe_new",
+   "planned_mentions": 4,
+   "sessions": [
+    2,
+    3,
+    4,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_dorm_old",
+   "planned_mentions": 4,
+   "sessions": [
+    1,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_dorm_new",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "f_concert",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "f_model",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_tt1",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_tt2",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_tt3",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_th1",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_th2",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_th3",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_rec1",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_rec2",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_cafe",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_dorm",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_trap",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  }
+ ],
+ "ku_direction": "mixed",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-08-01",
+   "turns": [
+    {
+     "turn_id": "v06_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "หวัดดีครับ เพิ่งตื่น เมื่อคืนทำโมเดลถึงตีสาม",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v06_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ นอนน้อยแบบนี้วันนี้พักบ้างนะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v06_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "ตื่นมาเปิดเพลงจากเครื่อง Audio-Technica ที่ห้องก่อนเลยครับ ช่วยให้หัวโล่ง",
+     "facts": [
+      "f_tt"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "ฟังเพลงตอนเช้าช่วยปรับอารมณ์ได้ดีครับ อย่าลืมทำความสะอาดหัวเข็มบ้างนะครับ",
+     "facts": [
+      "f_tt"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "เพื่อนในคณะบอกว่าเครื่องเล่นแผ่นเสียงยี่ห้อ Pro-Ject ที่เขาใช้เสียงดีที่สุดแล้ว อวดทุกวันเลย",
+     "facts": [
+      "d_tt1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "เครื่องเล่นแต่ละยี่ห้อให้เสียงต่างกันครับ สุดท้ายขึ้นกับหูและงบของแต่ละคนครับ",
+     "facts": [
+      "d_tt1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "เสาร์ที่แล้วได้แผ่น Abbey Road ของ The Beatles มือสองมาจากร้านแถวนิมมานครับ",
+     "facts": [
+      "f_rec1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "อัลบั้มนี้เป็นงานคลาสสิกครับ แผ่นมือสองลองเช็กรอยขีดข่วนก่อนเล่นนะครับ",
+     "facts": [
+      "f_rec1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "เทอมนี้ต้องเริ่มโปรเจกต์จบแล้วครับ ผมเลือกทำห้องสมุดชุมชนให้ชุมชนริมคลองแม่ข่า",
+     "facts": [
+      "f_thesis"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "หัวข้อนี้มีประโยชน์กับชุมชนครับ ลองลงพื้นที่คุยกับคนในชุมชนก่อนเริ่มร่างแบบครับ",
+     "facts": [
+      "f_thesis"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "อาจารย์ที่ปรึกษาเคยเสนอให้ทำวิทยานิพนธ์ออกแบบตลาดน้ำแทน แต่ผมไม่เอาครับ",
+     "facts": [
+      "d_th2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "เลือกหัวข้อที่ตัวเองอินจะทำได้ต่อเนื่องกว่าครับ",
+     "facts": [
+      "d_th2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "ตอนนี้ผมทำงานพาร์ทไทม์ที่ร้านกาแฟดริปดีครับ เข้ากะเสาร์อาทิตย์",
+     "facts": [
+      "f_cafe_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "ทำงานร้านกาแฟวันหยุดได้ทั้งรายได้และได้พักจากงานออกแบบครับ",
+     "facts": [
+      "f_cafe_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s1_t14",
+     "idx": 14,
+     "speaker": "user",
+     "text": "เลิกงานก็ขี่มอไซค์กลับหอบ้านสวนครับ ใกล้มอดี",
+     "facts": [
+      "f_dorm_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s1_t15",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "ใกล้มหาวิทยาลัยแบบนี้สะดวกมากครับ ช่วงทำโมเดลดึกๆ จะได้ไม่ต้องเดินทางไกลครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s1_t16",
+     "idx": 16,
+     "speaker": "user",
+     "text": "แต่หอบ้านสวนเน็ตช้ามาก อัปโหลดไฟล์โมเดลไม่ขึ้นเลยครับ",
+     "facts": [
+      "f_dorm_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s1_t17",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "ลองต่อสายแลนตรงหรือใช้เน็ตมือถือแชร์ช่วงที่ต้องอัปโหลดไฟล์ใหญ่ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s1_t18",
+     "idx": 18,
+     "speaker": "user",
+     "text": "เพื่อนที่อยู่หอพิมานบอกว่าหอที่ดีที่สุดคือหอเขา เน็ตเร็ว ชวนให้ย้ายไปอยู่ด้วย",
+     "facts": [
+      "d_dorm"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s1_t19",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "ก่อนย้ายลองไปดูห้องจริงและถามค่าใช้จ่ายทั้งหมดก่อนนะครับ",
+     "facts": [
+      "d_dorm"
+     ],
+     "filler": false
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-08-15",
+   "turns": [
+    {
+     "turn_id": "v06_s2_t00",
+     "idx": 20,
+     "speaker": "user",
+     "text": "หวัดดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v06_s2_t01",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ช่วงนี้เป็นยังไงบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v06_s2_t02",
+     "idx": 22,
+     "speaker": "user",
+     "text": "ย้ายมาทำพาร์ทไทม์ที่ร้านกาแฟเมฆตั้งแต่วันจันทร์ที่แล้วครับ ร้านเปิดเช้ากว่าเดิม",
+     "facts": [
+      "f_cafe_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s2_t03",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "ร้านใหม่ช่วงแรกต้องจำเมนูเยอะหน่อยครับ ลองจดสูตรไว้ในมือถือครับ",
+     "facts": [
+      "f_cafe_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s2_t04",
+     "idx": 24,
+     "speaker": "user",
+     "text": "เสาร์ที่แล้วไปดูคอนเสิร์ตวงอินดี้ที่ข่วงท่าแพมาครับ มันส์มาก",
+     "facts": [
+      "f_concert"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s2_t05",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "คอนเสิร์ตกลางแจ้งบรรยากาศดีครับ ได้พักสมองจากงานด้วยครับ",
+     "facts": [
+      "f_concert"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s2_t06",
+     "idx": 26,
+     "speaker": "user",
+     "text": "เมื่อวันพุธได้แผ่นเสียงสุนทราภรณ์รุ่นเก่ามาจากตลาดนัดครับ ปกสวยมาก",
+     "facts": [
+      "f_rec2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s2_t07",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "แผ่นเพลงไทยรุ่นเก่ามีคุณค่าทางประวัติศาสตร์ครับ เก็บในซองกันฝุ่นด้วยนะครับ",
+     "facts": [
+      "f_rec2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s2_t08",
+     "idx": 28,
+     "speaker": "user",
+     "text": "Abbey Road ที่ได้มาเดือนก่อน เล่นแล้วเสียงแตกนิดหน่อยตรงเพลงแรกครับ",
+     "facts": [
+      "f_rec1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s2_t09",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "ลองล้างแผ่นด้วยน้ำยาล้างแผ่นเสียงดูครับ เสียงแตกบางทีเกิดจากฝุ่นในร่องครับ",
+     "facts": [
+      "f_rec1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s2_t10",
+     "idx": 30,
+     "speaker": "user",
+     "text": "เพื่อนผมไปงานขายแผ่นเสียงแล้วซื้อมาทีเดียวห้าแผ่น ผมอิจฉามากครับ",
+     "facts": [
+      "d_rec1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s2_t11",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "สะสมทีละแผ่นก็สนุกไปอีกแบบครับ ได้ตั้งใจฟังทีละแผ่นครับ",
+     "facts": [
+      "d_rec1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s2_t12",
+     "idx": 32,
+     "speaker": "user",
+     "text": "เครื่อง Audio-Technica ของผมเริ่มมีเสียงหึ่งครับ",
+     "facts": [
+      "f_tt"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s2_t13",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "เสียงหึ่งมักเกิดจากสายดินไม่ได้ต่อครับ ลองเช็กสายดินที่ต่อกับแอมป์ครับ",
+     "facts": [
+      "f_tt"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s2_t14",
+     "idx": 34,
+     "speaker": "user",
+     "text": "วันนี้วาดผังพื้นห้องสมุดชุมชนไปสามเวอร์ชันแล้วครับ",
+     "facts": [
+      "f_thesis"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s2_t15",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "ลองให้คนในชุมชนดูผังแล้วเลือกครับ จะได้แบบที่ใช้งานจริงได้ครับ",
+     "facts": [
+      "f_thesis"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s2_t16",
+     "idx": 36,
+     "speaker": "user",
+     "text": "เพื่อนสนิทผมทำวิทยานิพนธ์ออกแบบศูนย์ผู้สูงอายุ ขอให้ผมช่วยทำโมเดลด้วยครับ",
+     "facts": [
+      "d_th1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s2_t17",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "ช่วยเพื่อนได้แต่อย่าลืมแบ่งเวลาให้งานของตัวเองด้วยนะครับ",
+     "facts": [
+      "d_th1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s2_t18",
+     "idx": 38,
+     "speaker": "user",
+     "text": "คืนนี้ต้องนั่งทำงานที่หอบ้านสวนต่อ ไฟดับบ่อยด้วยครับ",
+     "facts": [
+      "f_dorm_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s2_t19",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "เวลาไฟดับบ่อยควรเซฟงานถี่ๆ และพกพาวเวอร์แบงก์ไว้ครับ",
+     "facts": [],
+     "filler": false
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-09-05",
+   "turns": [
+    {
+     "turn_id": "v06_s3_t00",
+     "idx": 40,
+     "speaker": "user",
+     "text": "หวัดดีครับ โล่งขึ้นมาหน่อย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v06_s3_t01",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ มีเรื่องอะไรดีๆ ครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v06_s3_t02",
+     "idx": 42,
+     "speaker": "user",
+     "text": "เมื่อวันอังคารส่งโมเดลวิทยานิพนธ์รอบแรกไปแล้วครับ อาจารย์ยังไม่ตอบกลับ",
+     "facts": [
+      "f_model"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s3_t03",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "ส่งรอบแรกได้ถือว่าผ่านด่านใหญ่แล้วครับ ระหว่างรอพักผ่อนบ้างนะครับ",
+     "facts": [
+      "f_model"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s3_t04",
+     "idx": 44,
+     "speaker": "user",
+     "text": "เมื่อวันพฤหัสสั่งแผ่นเสียง folklore ของ Taylor Swift ทางออนไลน์ครับ รอของอยู่",
+     "facts": [
+      "f_rec3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s3_t05",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "แผ่นนี้เพลงเพราะครับ ตอนแกะกล่องลองเช็กว่าแผ่นไม่บิดด้วยนะครับ",
+     "facts": [
+      "f_rec3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s3_t06",
+     "idx": 46,
+     "speaker": "user",
+     "text": "เปิดแผ่นสุนทราภรณ์ให้แม่ฟังตอนวิดีโอคอล แม่ร้องตามได้ทุกเพลงเลยครับ",
+     "facts": [
+      "f_rec2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s3_t07",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "น่ารักมากครับ เพลงเก่าทำให้คนต่างวัยมีเรื่องคุยกันได้ครับ",
+     "facts": [
+      "f_rec2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s3_t08",
+     "idx": 48,
+     "speaker": "user",
+     "text": "ต่อสายดินแล้วครับ ตอนนี้ Audio-Technica เสียงเงียบสนิท",
+     "facts": [
+      "f_tt"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s3_t09",
+     "idx": 49,
+     "speaker": "assistant",
+     "text": "ดีใจด้วยครับ ฟังเพลงได้เต็มอรรถรสแล้วครับ",
+     "facts": [
+      "f_tt"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s3_t10",
+     "idx": 50,
+     "speaker": "user",
+     "text": "ร้านแผ่นเสียงแนะนำให้อัปเกรดเป็นเครื่องเล่นแผ่นเสียงยี่ห้อ Rega บอกว่าเสียงดีกว่าเยอะ",
+     "facts": [
+      "d_tt2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s3_t11",
+     "idx": 51,
+     "speaker": "assistant",
+     "text": "ถ้ายังพอใจเครื่องเดิมก็ไม่ต้องรีบอัปเกรดครับ เก็บเงินซื้อแผ่นเพิ่มก็ได้ครับ",
+     "facts": [
+      "d_tt2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s3_t12",
+     "idx": 52,
+     "speaker": "user",
+     "text": "รุ่นพี่ที่จบไปแล้วทำวิทยานิพนธ์ออกแบบโรงเรียนอนุบาล เอาเล่มมาให้ดูเป็นตัวอย่างครับ",
+     "facts": [
+      "d_th3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s3_t13",
+     "idx": 53,
+     "speaker": "assistant",
+     "text": "ดูเล่มของรุ่นพี่ช่วยให้เห็นโครงสร้างการเขียนได้ดีครับ",
+     "facts": [
+      "d_th3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s3_t14",
+     "idx": 54,
+     "speaker": "user",
+     "text": "ที่ร้านกาแฟเมฆให้ผมลองทำลาเต้อาร์ตแล้วครับ ได้รูปหัวใจเบี้ยวๆ",
+     "facts": [
+      "f_cafe_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s3_t15",
+     "idx": 55,
+     "speaker": "assistant",
+     "text": "ลาเต้อาร์ตต้องฝึกบ่อยครับ ค่อยๆ ทำจะสวยขึ้นเองครับ",
+     "facts": [
+      "f_cafe_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s3_t16",
+     "idx": 56,
+     "speaker": "user",
+     "text": "เพื่อนผมทำงานพาร์ทไทม์ที่ร้านกาแฟลมหนาว บอกว่าที่นั่นได้ทิปเยอะกว่าครับ",
+     "facts": [
+      "d_cafe"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s3_t17",
+     "idx": 57,
+     "speaker": "assistant",
+     "text": "ทิปขึ้นกับลูกค้าแต่ละร้านครับ ดูความสบายใจในการทำงานประกอบด้วยครับ",
+     "facts": [
+      "d_cafe"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s3_t18",
+     "idx": 58,
+     "speaker": "user",
+     "text": "หอบ้านสวนจะขึ้นค่าเช่าเดือนหน้าอีกห้าร้อยครับ",
+     "facts": [
+      "f_dorm_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s3_t19",
+     "idx": 59,
+     "speaker": "assistant",
+     "text": "ลองเทียบค่าใช้จ่ายรวมกับที่พักแถวนั้นดูครับ จะได้ตัดสินใจง่ายขึ้นครับ",
+     "facts": [],
+     "filler": false
+    }
+   ]
+  },
+  {
+   "session_id": 4,
+   "date": "2026-09-19",
+   "turns": [
+    {
+     "turn_id": "v06_s4_t00",
+     "idx": 60,
+     "speaker": "user",
+     "text": "หวัดดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v06_s4_t01",
+     "idx": 61,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ช่วงนี้เป็นยังไงบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v06_s4_t02",
+     "idx": 62,
+     "speaker": "user",
+     "text": "เพิ่งย้ายเข้าคอนโดพฤกษ์เมื่อวันอาทิตย์ครับ เน็ตเร็วมาก อัปไฟล์ทีเดียวขึ้นเลย",
+     "facts": [
+      "f_dorm_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s4_t03",
+     "idx": 63,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ ที่พักที่เน็ตดีช่วยงานออกแบบได้เยอะครับ",
+     "facts": [
+      "f_dorm_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s4_t04",
+     "idx": 64,
+     "speaker": "user",
+     "text": "กะเช้าที่ร้านกาแฟเมฆคนเยอะมากครับ นักศึกษามานั่งทำงานกันเต็มร้าน",
+     "facts": [
+      "f_cafe_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s4_t05",
+     "idx": 65,
+     "speaker": "assistant",
+     "text": "ร้านที่มีคนมานั่งทำงานมักขายดีช่วงเช้าครับ เหนื่อยหน่อยแต่ได้ประสบการณ์ครับ",
+     "facts": [
+      "f_cafe_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s4_t06",
+     "idx": 66,
+     "speaker": "user",
+     "text": "เจ้าของร้านกาแฟเมฆชวนให้ผมคิดเมนูพิเศษประจำเดือนด้วยครับ",
+     "facts": [
+      "f_cafe_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s4_t07",
+     "idx": 67,
+     "speaker": "assistant",
+     "text": "เป็นโอกาสดีครับ ลองใช้วัตถุดิบท้องถิ่นของเชียงใหม่ดูครับ",
+     "facts": [
+      "f_cafe_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s4_t08",
+     "idx": 68,
+     "speaker": "user",
+     "text": "แผ่น folklore มาส่งแล้วครับ เปิดฟังวนทั้งคืนเลย",
+     "facts": [
+      "f_rec3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s4_t09",
+     "idx": 69,
+     "speaker": "assistant",
+     "text": "ได้ฟังแผ่นที่รอคอยคงฟินมากครับ",
+     "facts": [
+      "f_rec3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s4_t10",
+     "idx": 70,
+     "speaker": "user",
+     "text": "ร้านแผ่นเสียงจะจัดงานลดราคา ซื้อสามแผ่นแถมหนึ่ง เพื่อนชวนไปแต่ยังไม่แน่ใจครับ",
+     "facts": [
+      "d_rec2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s4_t11",
+     "idx": 71,
+     "speaker": "assistant",
+     "text": "ลองทำลิสต์แผ่นที่อยากได้ไว้ก่อนครับ จะได้ไม่ซื้อเกินงบครับ",
+     "facts": [
+      "d_rec2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s4_t12",
+     "idx": 72,
+     "speaker": "user",
+     "text": "อาจารย์ชมผังห้องสมุดชุมชนว่าแบ่งโซนเด็กกับผู้ใหญ่ได้ดีครับ",
+     "facts": [
+      "f_thesis"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s4_t13",
+     "idx": 73,
+     "speaker": "assistant",
+     "text": "ดีใจด้วยครับ ฟีดแบ็กแบบนี้ช่วยให้มั่นใจทำต่อได้ครับ",
+     "facts": [
+      "f_thesis"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s4_t14",
+     "idx": 74,
+     "speaker": "user",
+     "text": "เห็นโฆษณาเครื่องเล่นแผ่นเสียงยี่ห้อ Technics ลดราคาในแอป สวยมากแต่แพงครับ",
+     "facts": [
+      "d_tt3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s4_t15",
+     "idx": 75,
+     "speaker": "assistant",
+     "text": "ของสวยลดราคาน่าสนใจครับ แต่ถ้าเครื่องเดิมยังดีอยู่ก็ไม่จำเป็นครับ",
+     "facts": [
+      "d_tt3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s4_t16",
+     "idx": 76,
+     "speaker": "user",
+     "text": "เพื่อนในเซคได้รางวัลชนะเลิศประกวดแบบศาลาริมน้ำ ผมส่งงานไม่ทันเลยไม่ได้ส่งครับ",
+     "facts": [
+      "d_trap"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s4_t17",
+     "idx": 77,
+     "speaker": "assistant",
+     "text": "ไว้ปีหน้าลองวางแผนเวลาให้ทันส่งประกวดดูครับ",
+     "facts": [
+      "d_trap"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v06_s4_t18",
+     "idx": 78,
+     "speaker": "user",
+     "text": "โอเคครับ ไปทำงานต่อละ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v06_s4_t19",
+     "idx": 79,
+     "speaker": "assistant",
+     "text": "สู้ๆ ครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  }
+ ]
+}

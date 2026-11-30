@@ -1,0 +1,603 @@
+{
+ "conv_id": "c10",
+ "split": "test",
+ "persona": {
+  "name": "ภูมิ",
+  "age": 45,
+  "job": "วิศวกรโยธา",
+  "notes": "พูดน้อย เป็นกันเอง ชอบตกปลา"
+ },
+ "timeline": [
+  {
+   "date": "2025-10-01",
+   "event": "คุมไซต์ก่อสร้างโรงงานที่ระยอง",
+   "fact_id": "f_site_old"
+  },
+  {
+   "date": "2026-02-08",
+   "event": "ตกปลาได้ปลากะพงตัวใหญ่ที่บางปะกง",
+   "fact_id": "f_fish1"
+  },
+  {
+   "date": "2026-03-01",
+   "event": "ซื้อรอกตกปลายี่ห้อชิมาโน่",
+   "fact_id": "f_reel"
+  },
+  {
+   "date": "2026-03-21",
+   "event": "ตกปลาที่เขื่อนศรีนครินทร์",
+   "fact_id": "f_fish2"
+  },
+  {
+   "date": "2026-04-10",
+   "event": "ย้ายไปคุมไซต์ที่สระบุรี",
+   "fact_id": "f_site_new"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_site_old",
+   "planned_mentions": 4,
+   "sessions": [
+    1,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_site_new",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  }
+ ],
+ "ku_direction": "old_more",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-02-14",
+   "turns": [
+    {
+     "turn_id": "c10_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "สวัสดีครับ วันหยุดเลยว่างมาคุยหน่อย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ยินดีครับ วันนี้มีอะไรให้ช่วยไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "อาทิตย์ก่อนไปตกปลาที่บางปะกงมาครับ ได้ปลากะพงตัวเกือบสามโล ยังไม่รู้จะทำเมนูอะไรดี",
+     "facts": [
+      "f_fish1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "ปลากะพงตัวขนาดนั้นเหมาะทำนึ่งมะนาวหรือทอดน้ำปลาครับ เนื้อแน่นหวานกำลังดีครับ",
+     "facts": [
+      "f_fish1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "นึ่งมะนาวต้องใส่อะไรบ้างครับ แช่ช่องฟรีซไว้หลายวันแล้วยังใช้ได้ไหม",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "ถ้าแช่แข็งไว้ยังใช้ได้ครับ น้ำราดใช้กระเทียม พริก มะนาว น้ำปลา น้ำตาลนิดหน่อย ราดตอนปลาสุกแล้วครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "ต้องรีบทำครับ คืนวันอาทิตย์ต้องขับกลับไปคุมไซต์ก่อสร้างโรงงานที่ระยองแล้ว",
+     "facts": [
+      "f_site_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "ขับรถกลางคืนพักเป็นระยะด้วยนะครับ ถ้าง่วงแวะปั๊มงีบสักสิบห้านาทีจะช่วยได้มากครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "ช่วงนี้ปวดหลังเพราะยืนตากแดดทั้งวัน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "ลองยืดเหยียดหลังตอนเช้าและก่อนนอนวันละสิบนาทีครับ ถ้าปวดร้าวลงขาควรไปพบแพทย์ครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "ลูกชายอยากได้คอมเล่นเกม งบสามหมื่นพอไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "พอครับ เน้นการ์ดจอระดับกลางและแรมสิบหกกิกะไบต์ จะเล่นเกมทั่วไปได้ลื่นครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "เดี๋ยวพาไปดูที่ห้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "ดีครับ ให้ลูกได้ลองเล่นที่ร้านก่อนตัดสินใจครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s1_t14",
+     "idx": 14,
+     "speaker": "user",
+     "text": "ขอบคุณครับ ไปก่อน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s1_t15",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "ยินดีครับ ขอให้อร่อยกับมื้อปลานะครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-03-07",
+   "turns": [
+    {
+     "turn_id": "c10_s2_t00",
+     "idx": 16,
+     "speaker": "user",
+     "text": "สวัสดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s2_t01",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ช่วงนี้เป็นยังไงบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s2_t02",
+     "idx": 18,
+     "speaker": "user",
+     "text": "ไม่ได้ไปไหนครับ แต่เมื่อวันอาทิตย์ที่แล้วใจอ่อนซื้อรอกตกปลาชิมาโน่มาตัวนึง แพงกว่าที่ตั้งใจไว้เยอะ",
+     "facts": [
+      "f_reel"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s2_t03",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "รอกยี่ห้อนี้ทนและหมุนลื่นครับ ถ้าดูแลดีใช้ได้หลายปี ถือว่าคุ้มครับ",
+     "facts": [
+      "f_reel"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s2_t04",
+     "idx": 20,
+     "speaker": "user",
+     "text": "ต้องล้างหลังใช้ทุกครั้งไหมครับ ไปตกน้ำเค็มบ่อย",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s2_t05",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "ควรล้างด้วยน้ำจืดหลังตกน้ำเค็มทุกครั้งแล้วเช็ดให้แห้งครับ จะช่วยกันสนิมได้มากครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s2_t06",
+     "idx": 22,
+     "speaker": "user",
+     "text": "ช่วงนี้คงไม่ค่อยได้ใช้ งานที่ไซต์ระยองเร่งเทพื้นโรงงานให้ทันก่อนฝนมา",
+     "facts": [
+      "f_site_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s2_t07",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "ช่วงเร่งงานแบบนี้ระวังเรื่องความปลอดภัยของคนงานด้วยครับ โดยเฉพาะงานกลางแดดครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s2_t08",
+     "idx": 24,
+     "speaker": "user",
+     "text": "คนงานเป็นลมแดดไปคนนึงเมื่อวาน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s2_t09",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "ควรมีจุดพักในร่มและน้ำเกลือแร่ให้คนงานครับ และให้พักบ่อยขึ้นในช่วงบ่ายครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s2_t10",
+     "idx": 26,
+     "speaker": "user",
+     "text": "ภรรยาบ่นว่ากลับบ้านน้อย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s2_t11",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "ลองนัดกินข้าวด้วยกันทุกวันหยุดที่กลับบ้านดูครับ เวลาน้อยแต่สม่ำเสมอก็มีความหมายครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s2_t12",
+     "idx": 28,
+     "speaker": "user",
+     "text": "เพื่อนชวนไปตกปลาที่เขื่อนรัชชประภาปีหน้า ไกลไปหน่อย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s2_t13",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "ทางใต้ไกลจริงครับ ถ้าไปควรลาหลายวันจะได้คุ้มครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s2_t14",
+     "idx": 30,
+     "speaker": "user",
+     "text": "ไว้คิดอีกที ขอบคุณครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s2_t15",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "ยินดีครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-03-28",
+   "turns": [
+    {
+     "turn_id": "c10_s3_t00",
+     "idx": 32,
+     "speaker": "user",
+     "text": "สวัสดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s3_t01",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ช่วงนี้เป็นยังไงบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s3_t02",
+     "idx": 34,
+     "speaker": "user",
+     "text": "เสาร์ก่อนได้หยุดเลยไปตกปลาที่เขื่อนศรีนครินทร์ครับ ได้ลองรอกใหม่ด้วย ได้ปลากดมาสองตัว",
+     "facts": [
+      "f_fish2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s3_t03",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "เขื่อนศรีนครินทร์บรรยากาศดีมากครับ ได้ปลากดมาสองตัวถือว่าไม่เลวเลยครับ",
+     "facts": [
+      "f_fish2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s3_t04",
+     "idx": 36,
+     "speaker": "user",
+     "text": "ค้างแพที่นั่นคืนนึง กลางคืนหนาวกว่าที่คิด",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s3_t05",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "ค้างแพริมน้ำกลางคืนลมแรงครับ ครั้งหน้าพกเสื้อกันลมไปด้วยจะสบายขึ้นครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s3_t06",
+     "idx": 38,
+     "speaker": "user",
+     "text": "วันจันทร์กลับมาไซต์ระยองก็โดนเรียกประชุมแก้แบบโครงหลังคาทั้งวัน",
+     "facts": [
+      "f_site_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s3_t07",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "งานแก้แบบกลางทางเหนื่อยทั้งฝั่งออกแบบและหน้างานครับ จดสรุปประเด็นแต่ละครั้งไว้จะช่วยลดการเถียงกันทีหลังครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s3_t08",
+     "idx": 40,
+     "speaker": "user",
+     "text": "มีแอปจดบันทึกประชุมที่ใช้ง่ายๆ ไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s3_t09",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "แอปโน้ตในมือถือที่ซิงก์กับคอมได้ก็พอครับ หรือจะอัดเสียงแล้วถอดความอัตโนมัติก็สะดวกครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s3_t10",
+     "idx": 42,
+     "speaker": "user",
+     "text": "บ้านพักคนงานที่ไซต์ระยองน้ำไม่ค่อยไหลด้วย ต้องหาช่างมาดู",
+     "facts": [
+      "f_site_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s3_t11",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "ปั๊มน้ำหรือถังพักน้ำอาจมีปัญหาครับ ให้ช่างเช็กแรงดันก่อนจะได้รู้ว่าต้องเปลี่ยนอะไรครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s3_t12",
+     "idx": 44,
+     "speaker": "user",
+     "text": "ช่วงนี้นอนไม่ค่อยหลับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s3_t13",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "ลองงดกาแฟหลังบ่ายสองและวางมือถือก่อนนอนสักครึ่งชั่วโมงครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s3_t14",
+     "idx": 46,
+     "speaker": "user",
+     "text": "ขอบคุณครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s3_t15",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "ยินดีครับ พักผ่อนให้พอนะครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 4,
+   "date": "2026-04-18",
+   "turns": [
+    {
+     "turn_id": "c10_s4_t00",
+     "idx": 48,
+     "speaker": "user",
+     "text": "สวัสดีครับ หยุดสงกรานต์ยาวเลยได้พัก",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s4_t01",
+     "idx": 49,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ช่วงสงกรานต์ได้ไปไหนบ้างไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s4_t02",
+     "idx": 50,
+     "speaker": "user",
+     "text": "กลับบ้านต่างจังหวัดไปรดน้ำดำหัวพ่อแม่ครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s4_t03",
+     "idx": 51,
+     "speaker": "assistant",
+     "text": "ดีมากครับ ได้อยู่กับครอบครัวช่วงเทศกาลเป็นเวลาที่มีค่าครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s4_t04",
+     "idx": 52,
+     "speaker": "user",
+     "text": "หลังสงกรานต์ไม่ต้องขับไกลแล้วครับ บริษัทย้ายผมไปคุมไซต์ใหม่ที่สระบุรี เริ่มงานเมื่อวันศุกร์ก่อนหยุด",
+     "facts": [
+      "f_site_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s4_t05",
+     "idx": 53,
+     "speaker": "assistant",
+     "text": "ใกล้บ้านขึ้นน่าจะได้กลับบ้านบ่อยขึ้นครับ งานที่ไซต์ใหม่เป็นแบบไหนครับ",
+     "facts": [
+      "f_site_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s4_t06",
+     "idx": 54,
+     "speaker": "user",
+     "text": "เป็นโกดังสินค้าครับ งานไม่ยากเท่าโรงงาน แต่ฝุ่นปูนเยอะมาก",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s4_t07",
+     "idx": 55,
+     "speaker": "assistant",
+     "text": "ใส่หน้ากากกันฝุ่นตลอดเวลาที่อยู่หน้างานนะครับ ฝุ่นปูนละเอียดอันตรายต่อปอดครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s4_t08",
+     "idx": 56,
+     "speaker": "user",
+     "text": "ลูกชายได้คอมไปแล้ว เล่นเกมทั้งวันเลย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s4_t09",
+     "idx": 57,
+     "speaker": "assistant",
+     "text": "ลองตกลงเวลาเล่นกับลูกเป็นช่วงๆ เช่น เล่นได้หลังทำการบ้านเสร็จครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s4_t10",
+     "idx": 58,
+     "speaker": "user",
+     "text": "ใกล้ไซต์ใหม่มีแม่น้ำ ว่างๆ ว่าจะเอาคันเบ็ดไปลองดู",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s4_t11",
+     "idx": 59,
+     "speaker": "assistant",
+     "text": "ลองถามคนในพื้นที่เรื่องจุดที่ตกได้ก่อนครับ คนท้องถิ่นมักรู้ว่าช่วงไหนปลากินเหยื่อครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c10_s4_t12",
+     "idx": 60,
+     "speaker": "user",
+     "text": "ขอบคุณครับ ไปละ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c10_s4_t13",
+     "idx": 61,
+     "speaker": "assistant",
+     "text": "ยินดีครับ ขอให้สนุกกับงานใหม่ครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  }
+ ]
+}

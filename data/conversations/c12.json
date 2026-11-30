@@ -1,0 +1,589 @@
+{
+ "conv_id": "c12",
+ "split": "test",
+ "persona": {
+  "name": "ชัย",
+  "age": 63,
+  "job": "ข้าราชการเกษียณ",
+  "notes": "เรียกตัวเองว่าลุง ทำสวนที่ราชบุรี พูดช้าๆ"
+ },
+ "timeline": [
+  {
+   "date": "2024-01-01",
+   "event": "ปลูกมะนาวเป็นพืชหลักในสวน",
+   "fact_id": "f_crop_old"
+  },
+  {
+   "date": "2026-06-05",
+   "event": "ซื้อรถไถเดินตามคูโบต้า",
+   "fact_id": "f_tractor"
+  },
+  {
+   "date": "2026-07-02",
+   "event": "ไปตรวจสุขภาพประจำปีที่โรงพยาบาลราชบุรี",
+   "fact_id": "f_checkup"
+  },
+  {
+   "date": "2026-07-15",
+   "event": "รับลูกสุนัขพันธุ์ไทยหลังอานชื่อดำ",
+   "fact_id": "f_dog"
+  },
+  {
+   "date": "2026-08-08",
+   "event": "โค่นมะนาวแล้วเปลี่ยนมาปลูกทุเรียน",
+   "fact_id": "f_crop_new"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_crop_old",
+   "planned_mentions": 4,
+   "sessions": [
+    1,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_crop_new",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  }
+ ],
+ "ku_direction": "old_more",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-06-13",
+   "turns": [
+    {
+     "turn_id": "c12_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "สวัสดีหลาน ลุงเพิ่งหัดใช้มือถือคุยกับเอไอ ลูกสาวสอนให้",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับคุณลุง ยินดีมากครับ มีอะไรอยากคุยหรือให้ช่วยก็บอกได้เลยครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "ลุงเพิ่งซื้อรถไถเดินตามคูโบต้ามาคันนึงเมื่อสัปดาห์ก่อน ยังสตาร์ทไม่ค่อยติด",
+     "facts": [
+      "f_tractor"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "รถไถใหม่ลองเช็กว่าเติมน้ำมันถูกชนิดและเปิดวาล์วน้ำมันก่อนสตาร์ทครับ ถ้ายังติดยากให้ศูนย์ดูได้เลยเพราะยังอยู่ในประกันครับ",
+     "facts": [
+      "f_tractor"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "จะเอามาพรวนดินร่องมะนาวในสวน ปีนี้มะนาวราคาดี ลุงอยากขยายเพิ่ม",
+     "facts": [
+      "f_crop_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "พรวนดินก่อนใส่ปุ๋ยจะช่วยให้รากได้อากาศและดูดปุ๋ยได้ดีขึ้นครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "หน้าฝนนี้มะนาวในสวนลุงเป็นโรคแคงเกอร์ ใบเป็นจุดเหลือง แก้ยังไงดี",
+     "facts": [
+      "f_crop_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "โรคแคงเกอร์ในมะนาวควรตัดกิ่งที่เป็นโรคไปเผาทิ้ง แล้วพ่นสารประกอบทองแดงตามฉลากครับ",
+     "facts": [
+      "f_crop_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "ลุงความดันสูงนิดหน่อย กินเค็มน้อยลงแล้ว",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "ดีมากครับ ลดเค็มและเดินออกกำลังกายเบาๆ ทุกวันช่วยคุมความดันได้ครับ อย่าลืมกินยาตามหมอสั่งด้วยครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "ต้นมะม่วงหน้าบ้านลูกดกมาก ลุงเก็บแจกเพื่อนบ้านหมด",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "แบ่งปันแบบนี้น่ารักมากครับ ที่เหลือจะกวนหรือดองเก็บไว้ก็ได้ครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "ดีๆ เดี๋ยวให้ป้าเขาทำ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "ได้เลยครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s1_t14",
+     "idx": 14,
+     "speaker": "user",
+     "text": "ลุงไปก่อนนะหลาน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s1_t15",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "สวัสดีครับคุณลุง รักษาสุขภาพด้วยนะครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-07-04",
+   "turns": [
+    {
+     "turn_id": "c12_s2_t00",
+     "idx": 16,
+     "speaker": "user",
+     "text": "สวัสดีหลาน ฝนตกทั้งอาทิตย์เลย",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s2_t01",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "สวัสดีครับคุณลุง ช่วงหน้าฝนระวังลื่นในสวนด้วยนะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s2_t02",
+     "idx": 18,
+     "speaker": "user",
+     "text": "ลุงไปตรวจสุขภาพประจำปีที่โรงพยาบาลราชบุรีมาเมื่อวันพฤหัสก่อน หมอบอกไขมันสูงขึ้นนิดหน่อย",
+     "facts": [
+      "f_checkup"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s2_t03",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "ไขมันสูงเล็กน้อยปรับอาหารช่วยได้ครับ ลดของทอดและกะทิ เพิ่มผักและปลาครับ",
+     "facts": [
+      "f_checkup"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s2_t04",
+     "idx": 20,
+     "speaker": "user",
+     "text": "ลุงชอบแกงกะทิมาก ต้องตัดเลยไหม",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s2_t05",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "ไม่ต้องตัดทั้งหมดครับ ลดเหลือสัปดาห์ละครั้งสองครั้ง หรือใช้นมสดผสมแทนกะทิบางส่วนก็ได้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s2_t06",
+     "idx": 22,
+     "speaker": "user",
+     "text": "ช่วงนี้ลุงตัดแต่งกิ่งมะนาวทุกเช้า ได้ออกกำลังไปในตัว",
+     "facts": [
+      "f_crop_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s2_t07",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "ทำสวนตอนเช้าเป็นการออกกำลังกายที่ดีครับ แต่ควรดื่มน้ำบ่อยๆ และพักเมื่อเหนื่อยครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s2_t08",
+     "idx": 24,
+     "speaker": "user",
+     "text": "หลานสาวลุงสอบติดมหาวิทยาลัยที่กรุงเทพ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s2_t09",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับคุณลุง ช่วงแรกน้องคงต้องปรับตัวเรื่องที่พักและการเดินทางครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s2_t10",
+     "idx": 26,
+     "speaker": "user",
+     "text": "ลุงอยากโทรวิดีโอหาหลาน ต้องกดตรงไหน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s2_t11",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "ในแอปไลน์ให้เปิดแชทของหลาน แล้วกดรูปโทรศัพท์มุมขวาบน เลือกวิดีโอคอลครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s2_t12",
+     "idx": 28,
+     "speaker": "user",
+     "text": "ได้แล้ว เห็นหน้าหลานแล้ว",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s2_t13",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "ดีใจด้วยครับคุณลุง",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-07-25",
+   "turns": [
+    {
+     "turn_id": "c12_s3_t00",
+     "idx": 30,
+     "speaker": "user",
+     "text": "สวัสดีหลาน ลุงมีสมาชิกใหม่ในบ้าน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s3_t01",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "สวัสดีครับคุณลุง สมาชิกใหม่คือใครครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s3_t02",
+     "idx": 32,
+     "speaker": "user",
+     "text": "ลุงไปรับลูกหมาไทยหลังอานมาจากบ้านเพื่อนเมื่อสิบวันก่อน ตัวสีดำทั้งตัว เลยตั้งชื่อว่าดำ",
+     "facts": [
+      "f_dog"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s3_t03",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "หมาไทยหลังอานฉลาดและรักเจ้าของมากครับ ลูกหมาควรพาไปฉีดวัคซีนให้ครบตามกำหนดนะครับ",
+     "facts": [
+      "f_dog"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s3_t04",
+     "idx": 34,
+     "speaker": "user",
+     "text": "เจ้าตัวเล็กมันชอบวิ่งตามรถไถ ลุงกลัวมันโดนทับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s3_t05",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "ช่วงใช้รถไถควรผูกลูกหมาไว้ในที่ร่มหรือให้คนช่วยดูครับ ปลอดภัยทั้งคนทั้งหมาครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s3_t06",
+     "idx": 36,
+     "speaker": "user",
+     "text": "วันก่อนมันขุดดินโคนต้นมะนาวจนรากโผล่ ลุงต้องเอาดินกลบใหม่หลายต้น",
+     "facts": [
+      "f_crop_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s3_t07",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "ลูกหมาชอบขุดดินเวลาเบื่อครับ ลองหาของเล่นให้กัดหรือพาเดินเล่นทุกวันจะช่วยลดการขุดได้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s3_t08",
+     "idx": 38,
+     "speaker": "user",
+     "text": "ช่วงนี้ไฟดับบ่อย ตู้เย็นของเสียหมด",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s3_t09",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "ลองแจ้งการไฟฟ้าส่วนภูมิภาคในพื้นที่ครับ และอย่าเปิดตู้เย็นบ่อยตอนไฟดับจะเก็บความเย็นได้นานขึ้นครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s3_t10",
+     "idx": 40,
+     "speaker": "user",
+     "text": "ป้าเขาอยากได้หม้อทอดไร้น้ำมัน ดีจริงไหม",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s3_t11",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "ช่วยลดน้ำมันได้จริงครับ เหมาะกับคนที่ต้องคุมไขมัน ขนาดสี่ถึงห้าลิตรพอสำหรับสองคนครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s3_t12",
+     "idx": 42,
+     "speaker": "user",
+     "text": "งั้นซื้อให้เขาสักใบ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s3_t13",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "ป้าคงดีใจครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s3_t14",
+     "idx": 44,
+     "speaker": "user",
+     "text": "ไปละหลาน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s3_t15",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "สวัสดีครับคุณลุง",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 4,
+   "date": "2026-08-15",
+   "turns": [
+    {
+     "turn_id": "c12_s4_t00",
+     "idx": 46,
+     "speaker": "user",
+     "text": "สวัสดีหลาน ลุงเหนื่อยมาทั้งอาทิตย์",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s4_t01",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "สวัสดีครับคุณลุง ทำอะไรมาครับถึงเหนื่อยขนาดนั้น",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s4_t02",
+     "idx": 48,
+     "speaker": "user",
+     "text": "ลุงตัดสินใจเปลี่ยนสวนแล้ว ลงกล้าทุเรียนหมอนทองไปห้าสิบต้นเมื่อสัปดาห์ก่อน ลูกชายมาช่วยขุดหลุม",
+     "facts": [
+      "f_crop_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s4_t03",
+     "idx": 49,
+     "speaker": "assistant",
+     "text": "ทุเรียนต้องการน้ำสม่ำเสมอและร่มเงาช่วงต้นกล้าครับ ช่วงปีแรกควรทำร่มพรางแสงให้ด้วยครับ",
+     "facts": [
+      "f_crop_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s4_t04",
+     "idx": 50,
+     "speaker": "user",
+     "text": "ต้องรออีกกี่ปีถึงจะได้ผลหลาน",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s4_t05",
+     "idx": 51,
+     "speaker": "assistant",
+     "text": "ปกติประมาณห้าถึงหกปีถึงจะเริ่มให้ผลครับ ระหว่างนี้ปลูกพืชแซมอย่างกล้วยไว้ให้ร่มและมีรายได้ก็ได้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s4_t06",
+     "idx": 52,
+     "speaker": "user",
+     "text": "ดีเหมือนกัน ลุงมีหน่อกล้วยอยู่หลังบ้านเยอะ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s4_t07",
+     "idx": 53,
+     "speaker": "assistant",
+     "text": "ใช้หน่อที่มีอยู่ได้เลยครับ ประหยัดและได้ร่มเร็วครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s4_t08",
+     "idx": 54,
+     "speaker": "user",
+     "text": "ลูกหมาที่บ้านโตเร็วมาก ตอนนี้ตัวใหญ่ขึ้นเท่านึงแล้ว",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s4_t09",
+     "idx": 55,
+     "speaker": "assistant",
+     "text": "ช่วงโตเร็วควรให้อาหารลูกหมาที่มีโปรตีนและแคลเซียมพอครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "c12_s4_t10",
+     "idx": 56,
+     "speaker": "user",
+     "text": "ลุงเริ่มใช้แอปธนาคารโอนเงินเป็นแล้ว",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s4_t11",
+     "idx": 57,
+     "speaker": "assistant",
+     "text": "เก่งมากครับคุณลุง อย่ากดลิงก์แปลกๆ ที่ส่งมาทาง SMS นะครับ มิจฉาชีพเยอะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s4_t12",
+     "idx": 58,
+     "speaker": "user",
+     "text": "ขอบใจหลาน ลุงไปละ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "c12_s4_t13",
+     "idx": 59,
+     "speaker": "assistant",
+     "text": "สวัสดีครับคุณลุง",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  }
+ ]
+}

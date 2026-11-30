@@ -1,0 +1,1045 @@
+{
+ "conv_id": "v01",
+ "split": "test",
+ "persona": {
+  "name": "ปลา",
+  "age": 31,
+  "job": "ทันตแพทย์ในกรุงเทพฯ",
+  "notes": "พูดสุภาพ ลงท้ายค่ะ ชอบเดินป่าและสะสมอุปกรณ์ชงกาแฟ"
+ },
+ "timeline": [
+  {
+   "date": "2025-06-01",
+   "event": "ทำงานคลินิกทันตกรรมย่านสีลม",
+   "fact_id": "f_work_old"
+  },
+  {
+   "date": "2025-09-01",
+   "event": "ออกกำลังกายด้วยโยคะเป็นประจำ",
+   "fact_id": "f_ex_old"
+  },
+  {
+   "date": "2025-12-01",
+   "event": "มีดริปเปอร์ Hario V60",
+   "fact_id": "f_drip1"
+  },
+  {
+   "date": "2026-02-01",
+   "event": "ซื้อเครื่องบด Comandante C40",
+   "fact_id": "f_grind"
+  },
+  {
+   "date": "2026-02-02",
+   "event": "ไปเดินขึ้นภูกระดึง",
+   "fact_id": "f_hike"
+  },
+  {
+   "date": "2026-02-16",
+   "event": "ย้ายไปประจำคลินิกสาขาปิ่นเกล้า",
+   "fact_id": "f_work_new"
+  },
+  {
+   "date": "2026-02-20",
+   "event": "เริ่มปีนผาในร่มเป็นประจำ",
+   "fact_id": "f_ex_new"
+  },
+  {
+   "date": "2026-02-27",
+   "event": "ซื้อดริปเปอร์ Kalita Wave",
+   "fact_id": "f_drip2"
+  },
+  {
+   "date": "2026-03-15",
+   "event": "ได้ดริปเปอร์ Origami จากงานกาแฟ",
+   "fact_id": "f_drip3"
+  },
+  {
+   "date": "2026-02-07",
+   "event": "เพื่อนซื้อเครื่องบด Timemore C3",
+   "fact_id": "d_grind1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-02-28",
+   "event": "เห็นโฆษณา Baratza Encore แต่ไม่ได้ซื้อ",
+   "fact_id": "d_grind2",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-04-11",
+   "event": "แนะนำ 1Zpresso ให้พี่สาว",
+   "fact_id": "d_grind3",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-02-28",
+   "event": "น้องผู้ช่วยไปดอยหลวงเชียงดาว",
+   "fact_id": "d_hike1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-03-21",
+   "event": "แผนไปภูสอยดาวถูกยกเลิก",
+   "fact_id": "d_hike2",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-04-11",
+   "event": "เพื่อนชวนไปดอยม่อนจองปีหน้า",
+   "fact_id": "d_hike3",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-02-28",
+   "event": "เพื่อนมี Chemex สองใบ",
+   "fact_id": "d_drip1",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-04-11",
+   "event": "เจ้าของร้านกาแฟมีดริปเปอร์ April",
+   "fact_id": "d_drip2",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-03-21",
+   "event": "เพื่อนย้ายไปคลินิกย่านบางนา",
+   "fact_id": "d_work",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-03-21",
+   "event": "พี่สาวว่ายน้ำทุกเช้า",
+   "fact_id": "d_ex",
+   "kind": "decoy"
+  },
+  {
+   "date": "2026-04-11",
+   "event": "แมวของเจ้าของตึกชื่อส้มจี๊ด (กับดัก q7)",
+   "fact_id": "d_cat",
+   "kind": "decoy"
+  }
+ ],
+ "repetition_plan": [
+  {
+   "fact_id": "f_grind",
+   "planned_mentions": 3,
+   "sessions": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_hike",
+   "planned_mentions": 3,
+   "sessions": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_drip1",
+   "planned_mentions": 2,
+   "sessions": [
+    1,
+    2
+   ]
+  },
+  {
+   "fact_id": "f_drip2",
+   "planned_mentions": 2,
+   "sessions": [
+    2,
+    3
+   ]
+  },
+  {
+   "fact_id": "f_drip3",
+   "planned_mentions": 2,
+   "sessions": [
+    3,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_work_old",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_work_new",
+   "planned_mentions": 4,
+   "sessions": [
+    2,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "fact_id": "f_ex_old",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "f_ex_new",
+   "planned_mentions": 4,
+   "sessions": [
+    2,
+    3,
+    4,
+    4
+   ]
+  },
+  {
+   "fact_id": "d_grind1",
+   "planned_mentions": 1,
+   "sessions": [
+    1
+   ]
+  },
+  {
+   "fact_id": "d_grind2",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_grind3",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_hike1",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_hike2",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_hike3",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_drip1",
+   "planned_mentions": 1,
+   "sessions": [
+    2
+   ]
+  },
+  {
+   "fact_id": "d_drip2",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  },
+  {
+   "fact_id": "d_work",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_ex",
+   "planned_mentions": 1,
+   "sessions": [
+    3
+   ]
+  },
+  {
+   "fact_id": "d_cat",
+   "planned_mentions": 1,
+   "sessions": [
+    4
+   ]
+  }
+ ],
+ "ku_direction": "new_more",
+ "sessions": [
+  {
+   "session_id": 1,
+   "date": "2026-02-07",
+   "turns": [
+    {
+     "turn_id": "v01_s1_t00",
+     "idx": 0,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ เสาร์นี้คลินิกปิดเลยได้พักทั้งวัน",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v01_s1_t01",
+     "idx": 1,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ได้พักเต็มวันแบบนี้ดีมากครับ วันนี้อยากคุยเรื่องอะไรดีครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v01_s1_t02",
+     "idx": 2,
+     "speaker": "user",
+     "text": "ได้ของเล่นใหม่ค่ะ เมื่อวันอาทิตย์ซื้อเครื่องบด Comandante C40 มา หมุนมือทีละสามสิบวินาที ปวดแขนแต่หอมคุ้ม",
+     "facts": [
+      "f_grind"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s1_t03",
+     "idx": 3,
+     "speaker": "assistant",
+     "text": "Comandante C40 ขึ้นชื่อเรื่องบดได้สม่ำเสมอครับ ลองเริ่มที่ประมาณยี่สิบห้าคลิกสำหรับดริปแล้วค่อยปรับครับ",
+     "facts": [
+      "f_grind"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s1_t04",
+     "idx": 4,
+     "speaker": "user",
+     "text": "ตอนนี้ฉันทำงานอยู่คลินิกทันตกรรมย่านสีลม คนไข้เยอะจนแทบไม่ได้พักกินข้าวกลางวัน",
+     "facts": [
+      "f_work_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s1_t05",
+     "idx": 5,
+     "speaker": "assistant",
+     "text": "ลองพกของว่างโปรตีนสูงติดตัวไว้ครับ กินระหว่างคิวคนไข้ได้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s1_t06",
+     "idx": 6,
+     "speaker": "user",
+     "text": "ต้นสัปดาห์ลาไปภูกระดึงมาค่ะ เดินขึ้นเกือบห้าชั่วโมง ขายังลากอยู่เลย",
+     "facts": [
+      "f_hike"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s1_t07",
+     "idx": 7,
+     "speaker": "assistant",
+     "text": "ภูกระดึงทางชันช่วงซำแคร่ครับ หลังลงเขาลองยืดน่องและแช่น้ำอุ่นจะหายเร็วขึ้นครับ",
+     "facts": [
+      "f_hike"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s1_t08",
+     "idx": 8,
+     "speaker": "user",
+     "text": "กาแฟที่บ้านตอนนี้ชงด้วยดริปเปอร์ Hario V60 อันเดียวที่มี ยังคุมรสไม่ค่อยได้",
+     "facts": [
+      "f_drip1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s1_t09",
+     "idx": 9,
+     "speaker": "assistant",
+     "text": "V60 ไหลเร็วเลยไวต่อขนาดบดครับ ลองบดละเอียดขึ้นนิดและเทน้ำช้าลงครับ",
+     "facts": [
+      "f_drip1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s1_t10",
+     "idx": 10,
+     "speaker": "user",
+     "text": "ทุกวันนี้ฉันออกกำลังกายด้วยการเล่นโยคะเป็นประจำ สัปดาห์ละสามวันหลังเลิกงาน",
+     "facts": [
+      "f_ex_old"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s1_t11",
+     "idx": 11,
+     "speaker": "assistant",
+     "text": "ดีมากครับ ช่วยเรื่องหลังและคอซึ่งทันตแพทย์มักปวดจากท่าก้มทำงานครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s1_t12",
+     "idx": 12,
+     "speaker": "user",
+     "text": "เพื่อนทันตแพทย์ด้วยกันเพิ่งซื้อเครื่องบดกาแฟรุ่น Timemore C3 มา ส่งรูปมาอวดใหญ่เลย",
+     "facts": [
+      "d_grind1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s1_t13",
+     "idx": 13,
+     "speaker": "assistant",
+     "text": "รุ่นนั้นราคาเข้าถึงง่ายและบดได้ดีสำหรับมือใหม่ครับ",
+     "facts": [
+      "d_grind1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s1_t14",
+     "idx": 14,
+     "speaker": "user",
+     "text": "ช่วงนี้นอนไม่ค่อยหลับ คิดเรื่องงานตลอด",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v01_s1_t15",
+     "idx": 15,
+     "speaker": "assistant",
+     "text": "ลองวางมือถือก่อนนอนครึ่งชั่วโมงและจดเรื่องค้างในหัวลงกระดาษดูครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v01_s1_t16",
+     "idx": 16,
+     "speaker": "user",
+     "text": "ทำฟันให้เด็กนี่เหนื่อยใจกว่าผู้ใหญ่อีก",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v01_s1_t17",
+     "idx": 17,
+     "speaker": "assistant",
+     "text": "เด็กมักกลัวเสียงเครื่องครับ ลองให้เขาจับเครื่องมือดูก่อนจะช่วยลดความกลัวได้ครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v01_s1_t18",
+     "idx": 18,
+     "speaker": "user",
+     "text": "ขอบคุณค่ะ ไปชงกาแฟก่อนนะคะ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v01_s1_t19",
+     "idx": 19,
+     "speaker": "assistant",
+     "text": "ได้เลยครับ ขอให้ได้แก้วที่อร่อยครับ",
+     "facts": [],
+     "filler": true
+    }
+   ]
+  },
+  {
+   "session_id": 2,
+   "date": "2026-02-28",
+   "turns": [
+    {
+     "turn_id": "v01_s2_t00",
+     "idx": 20,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ กลับมาแล้ว",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v01_s2_t01",
+     "idx": 21,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ช่วงนี้เป็นยังไงบ้างครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v01_s2_t02",
+     "idx": 22,
+     "speaker": "user",
+     "text": "มีเรื่องเปลี่ยนค่ะ ตั้งแต่วันจันทร์ที่ 16 ย้ายมาประจำคลินิกสาขาปิ่นเกล้าแล้ว ใกล้คอนโดขึ้นเยอะ",
+     "facts": [
+      "f_work_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s2_t03",
+     "idx": 23,
+     "speaker": "assistant",
+     "text": "ยินดีด้วยครับ ใกล้บ้านขึ้นจะได้มีเวลาพักมากขึ้นครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s2_t04",
+     "idx": 24,
+     "speaker": "user",
+     "text": "เมื่อวานเพิ่งสอยดริปเปอร์ Kalita Wave มาเพิ่มอีกอัน",
+     "facts": [
+      "f_drip2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s2_t05",
+     "idx": 25,
+     "speaker": "assistant",
+     "text": "Kalita Wave ก้นแบนมีสามรู รสจะนิ่งกว่าครับ",
+     "facts": [
+      "f_drip2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s2_t06",
+     "idx": 26,
+     "speaker": "user",
+     "text": "ลองชงเทียบกับ V60 ตัวเดิม รสออกมาคนละแบบเลย",
+     "facts": [
+      "f_drip1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s2_t07",
+     "idx": 27,
+     "speaker": "assistant",
+     "text": "ดริปเปอร์ต่างทรงให้รสต่างกันจริงครับ ลองจดสูตรของแต่ละอันไว้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s2_t08",
+     "idx": 28,
+     "speaker": "user",
+     "text": "ช่วงนี้ติดปีนผาในร่มมากค่ะ ไปยิมปีนผาแถวบ้านสัปดาห์ละสามรอบแล้ว มือพองหมด",
+     "facts": [
+      "f_ex_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s2_t09",
+     "idx": 29,
+     "speaker": "assistant",
+     "text": "ปีนผาใช้แรงนิ้วและแกนกลางลำตัวเยอะครับ ทาครีมบำรุงมือหลังปีนด้วยครับ",
+     "facts": [
+      "f_ex_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s2_t10",
+     "idx": 30,
+     "speaker": "user",
+     "text": "น้องผู้ช่วยที่คลินิกเพิ่งไปเดินขึ้นเขาที่ดอยหลวงเชียงดาวมา เห็นรูปแล้วอยากไปบ้าง",
+     "facts": [
+      "d_hike1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s2_t11",
+     "idx": 31,
+     "speaker": "assistant",
+     "text": "ดอยหลวงเชียงดาวต้องจองล่วงหน้าและมีช่วงเปิดปิดครับ ถ้าสนใจต้องวางแผนเนิ่นๆ ครับ",
+     "facts": [
+      "d_hike1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s2_t12",
+     "idx": 32,
+     "speaker": "user",
+     "text": "รูปพระอาทิตย์ขึ้นที่ผาหล่มสักบนภูกระดึงที่ถ่ายไว้ ยังเป็นรูปโปรไฟล์อยู่เลย",
+     "facts": [
+      "f_hike"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s2_t13",
+     "idx": 33,
+     "speaker": "assistant",
+     "text": "ผาหล่มสักเป็นจุดถ่ายรูปยอดนิยมครับ ได้แสงเช้าคงสวยมากครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s2_t14",
+     "idx": 34,
+     "speaker": "user",
+     "text": "เพื่อนสมัยเรียนมีดริปเปอร์ Chemex ไว้สองใบ ขำดีที่ไม่เคยเอามาใช้สักครั้ง",
+     "facts": [
+      "d_drip1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s2_t15",
+     "idx": 35,
+     "speaker": "assistant",
+     "text": "Chemex สวยจนหลายคนตั้งโชว์ครับ",
+     "facts": [
+      "d_drip1"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s2_t16",
+     "idx": 36,
+     "speaker": "user",
+     "text": "ทุกเช้ายังหมุน Comandante บดเมล็ดเคนยาอยู่ ชินมือแล้ว",
+     "facts": [
+      "f_grind"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s2_t17",
+     "idx": 37,
+     "speaker": "assistant",
+     "text": "ดีครับ ใช้ทุกวันแบบนี้ลองถอดแปรงทำความสะอาดฟันบดเดือนละครั้งครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s2_t18",
+     "idx": 38,
+     "speaker": "user",
+     "text": "เห็นโฆษณาเครื่องบดกาแฟรุ่น Baratza Encore ลดราคาในแอป แต่ไม่ได้กดซื้อนะ",
+     "facts": [
+      "d_grind2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s2_t19",
+     "idx": 39,
+     "speaker": "assistant",
+     "text": "รุ่นไฟฟ้าสะดวกกว่า แต่ถ้ามือหมุนที่มีอยู่ยังดีก็ไม่จำเป็นครับ ไว้คุยกันใหม่นะครับ",
+     "facts": [
+      "d_grind2"
+     ],
+     "filler": false
+    }
+   ]
+  },
+  {
+   "session_id": 3,
+   "date": "2026-03-21",
+   "turns": [
+    {
+     "turn_id": "v01_s3_t00",
+     "idx": 40,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ วันนี้อากาศร้อนมาก",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v01_s3_t01",
+     "idx": 41,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ ช่วงนี้เข้าหน้าร้อนแล้วครับ ดื่มน้ำเยอะๆ นะครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v01_s3_t02",
+     "idx": 42,
+     "speaker": "user",
+     "text": "เมื่อวันอาทิตย์ที่แล้วได้ดริปเปอร์ Origami สีชมพูมาจากงานกาแฟ",
+     "facts": [
+      "f_drip3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s3_t03",
+     "idx": 43,
+     "speaker": "assistant",
+     "text": "Origami ใส่กระดาษได้ทั้งทรงกรวยและก้นแบนครับ ลองทั้งสองแบบดูครับ",
+     "facts": [
+      "f_drip3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s3_t04",
+     "idx": 44,
+     "speaker": "user",
+     "text": "Kalita Wave ที่ได้มาเดือนก่อนชงง่ายกว่าที่คิด ใช้บ่อยสุดตอนนี้",
+     "facts": [
+      "f_drip2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s3_t05",
+     "idx": 45,
+     "speaker": "assistant",
+     "text": "ทรงก้นแบนให้อภัยเรื่องการเทน้ำมากกว่าครับ เหมาะกับเช้าที่รีบครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s3_t06",
+     "idx": 46,
+     "speaker": "user",
+     "text": "ที่คลินิกปิ่นเกล้าคนไข้เด็กเยอะ ต้องใช้ความอดทนสูงมาก",
+     "facts": [
+      "f_work_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s3_t07",
+     "idx": 47,
+     "speaker": "assistant",
+     "text": "ลองติดสติกเกอร์รางวัลให้เด็กหลังทำฟันเสร็จครับ เด็กจะร่วมมือมากขึ้นครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s3_t08",
+     "idx": 48,
+     "speaker": "user",
+     "text": "หัวหน้าที่สาขาปิ่นเกล้าใจดี ให้เลือกวันหยุดเองได้",
+     "facts": [
+      "f_work_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s3_t09",
+     "idx": 49,
+     "speaker": "assistant",
+     "text": "ได้หัวหน้าที่ยืดหยุ่นถือว่าโชคดีครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s3_t10",
+     "idx": 50,
+     "speaker": "user",
+     "text": "เพื่อนร่วมรุ่นเพิ่งย้ายไปทำงานคลินิกทันตกรรมย่านบางนา บ่นว่ารถติดมาก",
+     "facts": [
+      "d_work"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s3_t11",
+     "idx": 51,
+     "speaker": "assistant",
+     "text": "ย่านนั้นช่วงเย็นรถติดหนักจริงครับ",
+     "facts": [
+      "d_work"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s3_t12",
+     "idx": 52,
+     "speaker": "user",
+     "text": "ปีนผาวันพุธได้ขึ้นเส้นสีเหลืองเป็นครั้งแรก ดีใจมาก",
+     "facts": [
+      "f_ex_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s3_t13",
+     "idx": 53,
+     "speaker": "assistant",
+     "text": "เก่งมากครับ ปีนผาเส้นใหม่ได้แปลว่าแรงนิ้วพัฒนาขึ้นแล้วครับ",
+     "facts": [
+      "f_ex_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s3_t14",
+     "idx": 54,
+     "speaker": "user",
+     "text": "พี่สาวออกกำลังกายด้วยการว่ายน้ำเป็นประจำทุกเช้า ชวนให้ไปด้วยตลอด",
+     "facts": [
+      "d_ex"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s3_t15",
+     "idx": 55,
+     "speaker": "assistant",
+     "text": "ว่ายน้ำช่วยเรื่องข้อต่อดีครับ ลองไปด้วยกันบ้างก็สนุกครับ",
+     "facts": [
+      "d_ex"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s3_t16",
+     "idx": 56,
+     "speaker": "user",
+     "text": "รองเท้าเดินป่าคู่ที่ใส่ขึ้นภูกระดึงพื้นเริ่มลอกแล้ว ต้องหาคู่ใหม่",
+     "facts": [
+      "f_hike"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s3_t17",
+     "idx": 57,
+     "speaker": "assistant",
+     "text": "ลองเลือกรุ่นที่พื้นยึดเกาะดีและหุ้มข้อครับ จะเดินทางชันได้มั่นใจกว่าครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s3_t18",
+     "idx": 58,
+     "speaker": "user",
+     "text": "ตอนแรกวางแผนจะไปเดินขึ้นเขาที่ภูสอยดาวเดือนหน้า แต่ยกเลิกแล้วเพราะลางานไม่ได้",
+     "facts": [
+      "d_hike2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s3_t19",
+     "idx": 59,
+     "speaker": "assistant",
+     "text": "น่าเสียดายครับ ไว้รอช่วงที่ลาได้ค่อยไปครับ",
+     "facts": [
+      "d_hike2"
+     ],
+     "filler": false
+    }
+   ]
+  },
+  {
+   "session_id": 4,
+   "date": "2026-04-11",
+   "turns": [
+    {
+     "turn_id": "v01_s4_t00",
+     "idx": 60,
+     "speaker": "user",
+     "text": "สวัสดีค่ะ สงกรานต์ใกล้แล้ว",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v01_s4_t01",
+     "idx": 61,
+     "speaker": "assistant",
+     "text": "สวัสดีครับ มีแผนไปไหนช่วงสงกรานต์ไหมครับ",
+     "facts": [],
+     "filler": true
+    },
+    {
+     "turn_id": "v01_s4_t02",
+     "idx": 62,
+     "speaker": "user",
+     "text": "ช่วงนี้หยิบ Origami มาชงบ่อยสุด สีสวยถ่ายรูปขึ้น",
+     "facts": [
+      "f_drip3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s4_t03",
+     "idx": 63,
+     "speaker": "assistant",
+     "text": "ทรงนี้ถ่ายรูปสวยจริงครับ ลองเมล็ดคั่วอ่อนจะได้รสผลไม้ชัดครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s4_t04",
+     "idx": 64,
+     "speaker": "user",
+     "text": "เดือนหน้าคลินิกปิ่นเกล้าจะเปิดห้องทำฟันเพิ่มอีกห้อง ต้องช่วยวางระบบ",
+     "facts": [
+      "f_work_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s4_t05",
+     "idx": 65,
+     "speaker": "assistant",
+     "text": "ช่วงวางระบบใหม่ลองทำเช็กลิสต์อุปกรณ์ต่อห้องไว้ครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s4_t06",
+     "idx": 66,
+     "speaker": "user",
+     "text": "ยิมปีนผาจัดแข่งเล็กๆ เดือนหน้า ว่าจะลองลงดู",
+     "facts": [
+      "f_ex_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s4_t07",
+     "idx": 67,
+     "speaker": "assistant",
+     "text": "ลองดูครับ แข่งรายการเล็กช่วยให้มีเป้าหมายในการซ้อมครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s4_t08",
+     "idx": 68,
+     "speaker": "user",
+     "text": "พอปีนผาบ่อย แขนแข็งแรงขึ้นจนหมุนเครื่องบดได้สบาย",
+     "facts": [
+      "f_ex_new"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s4_t09",
+     "idx": 69,
+     "speaker": "assistant",
+     "text": "ดีครับ ได้ประโยชน์สองต่อเลยครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s4_t10",
+     "idx": 70,
+     "speaker": "user",
+     "text": "พี่สาวถามว่าควรซื้อเครื่องบดกาแฟรุ่นไหน เลยแนะนำ 1Zpresso ไป เพราะราคาไม่แรง",
+     "facts": [
+      "d_grind3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s4_t11",
+     "idx": 71,
+     "speaker": "assistant",
+     "text": "เป็นตัวเลือกที่ดีสำหรับมือใหม่ครับ",
+     "facts": [
+      "d_grind3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s4_t12",
+     "idx": 72,
+     "speaker": "user",
+     "text": "เจ้าของร้านกาแฟประจำโชว์ดริปเปอร์ April ที่เพิ่งได้มา สวยมาก",
+     "facts": [
+      "d_drip2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s4_t13",
+     "idx": 73,
+     "speaker": "assistant",
+     "text": "April เป็นแบรนด์ดีไซน์สวยจากเดนมาร์กครับ",
+     "facts": [
+      "d_drip2"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s4_t14",
+     "idx": 74,
+     "speaker": "user",
+     "text": "แมวที่คลินิกชื่อส้มจี๊ด เป็นแมวของเจ้าของตึก มานอนหน้าห้องทำฟันทุกวัน",
+     "facts": [
+      "d_cat"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s4_t15",
+     "idx": 75,
+     "speaker": "assistant",
+     "text": "คนไข้เด็กคงชอบมากครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s4_t16",
+     "idx": 76,
+     "speaker": "user",
+     "text": "Comandante ที่ใช้มาสองเดือน ฟันบดยังคมเหมือนเดิม",
+     "facts": [
+      "f_grind"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s4_t17",
+     "idx": 77,
+     "speaker": "assistant",
+     "text": "ดูแลดีแบบนี้ใช้ได้อีกหลายปีครับ",
+     "facts": [],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s4_t18",
+     "idx": 78,
+     "speaker": "user",
+     "text": "เพื่อนชวนไปเดินขึ้นเขาที่ดอยม่อนจองปีหน้า ไว้ค่อยตัดสินใจค่ะ วันนี้แค่นี้ก่อนนะคะ",
+     "facts": [
+      "d_hike3"
+     ],
+     "filler": false
+    },
+    {
+     "turn_id": "v01_s4_t19",
+     "idx": 79,
+     "speaker": "assistant",
+     "text": "ไว้ตัดสินใจทีหลังได้ครับ สวัสดีครับ",
+     "facts": [
+      "d_hike3"
+     ],
+     "filler": false
+    }
+   ]
+  }
+ ]
+}
